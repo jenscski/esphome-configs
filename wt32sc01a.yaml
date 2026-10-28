@@ -10,9 +10,6 @@ packages:
 esp32:
   flash_size: 16MB
   variant: ESP32
-#  framework:
-#    sdkconfig_options:
-#      CONFIG_ESPTOOLPY_FLASHSIZE_4MB: y
 
 wifi:
   fast_connect: true
