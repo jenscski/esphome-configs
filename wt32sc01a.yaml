@@ -23,6 +23,11 @@ psram:
   mode: quad
   speed: 80MHz
 
+http_request:
+  
+ota:
+  - platform: http_request
+  
 output:
   - platform: ledc
     pin: GPIO23
