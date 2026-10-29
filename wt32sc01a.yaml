@@ -35,8 +35,8 @@ button:
     on_press:
       then:
         - ota.http_request.flash:
-            md5_url: http://example.com/firmware.md5
-            url: https://example.com/firmware.ota.bin
+            md5_url: https://www.dropbox.com/scl/fi/m45o5jjxqlsv53q8tf83t/wt32sc01a-firmware.ota.md5?rlkey=ktteih9hic826qmuemspbksnu&dl=1
+            url: https://www.dropbox.com/scl/fi/z4io0h178skiuplj7471k/wt32sc01a-firmware.ota.bin?rlkey=bl7vaoim3vjh0uqcesn26vrkc&dl=1
         - logger.log: "This message should be not displayed because the device reboots"
     
 output:
