@@ -31,7 +31,7 @@ ota:
 button:
   - platform: template
     name: OTA
-    entity_category: diagnostic
+    entity_category: config
     on_press:
       then:
         - ota.http_request.flash:
