@@ -48,6 +48,8 @@ light:
     output: gpio_23_backlight_pwm
     name: "${friendly_name} backlight"
     restore_mode: ALWAYS_ON
+    initial_state: 
+      brightness: 75%
 
 i2c:
   id: i2c_bus_intern
