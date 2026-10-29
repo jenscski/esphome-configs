@@ -31,6 +31,12 @@ ota:
 button:
   - platform: template
     name: OTA
+    on_press:
+      then:
+        - ota.http_request.flash:
+            md5_url: http://example.com/firmware.md5
+            url: https://example.com/firmware.ota.bin
+        - logger.log: "This message should be not displayed because the device reboots"
     
 output:
   - platform: ledc
