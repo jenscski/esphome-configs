@@ -27,7 +27,11 @@ http_request:
   
 ota:
   - platform: http_request
-  
+
+button:
+  - platform: template
+    name: OTA
+    
 output:
   - platform: ledc
     pin: GPIO23
