@@ -63,17 +63,6 @@ display:
     dc_pin: GPIO21
     reset_pin: GPIO22
 
-#  - platform: ili9xxx
-#    id: wt32sc01a_display
-#    model: ST7796
-#    cs_pin:
-#      number: GPIO15
-#      ignore_strapping_warning: true
-#    dc_pin: GPIO21
-#    reset_pin: GPIO22
-#    invert_colors: false
-#    auto_clear_enabled: False
-
 image:
   - platform: file
     file: images/img_water_180x320.jpg
