@@ -23,6 +23,20 @@ psram:
   mode: quad
   speed: 80MHz
 
+http_request:
+
+ota:
+  - platform: http_request
+
+button:
+  - platform: template
+    name: "${friendly_name} update"
+    on_press:
+      then:
+      - ota.http_request.flash:
+          md5_url: https://fw.skibakk.net/ota/${name}.md5
+          url: https://fw.skibakk.net/ota/${name}.bin
+
 output:
   - platform: ledc
     pin: GPIO23
