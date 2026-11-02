@@ -34,8 +34,8 @@ button:
     on_press:
       then:
       - ota.http_request.flash:
+          url:     https://fw.skibakk.net/ota/${name}.bin
           md5_url: https://fw.skibakk.net/ota/${name}.md5
-          url: https://fw.skibakk.net/ota/${name}.bin
 
 output:
   - platform: ledc
