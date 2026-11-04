@@ -15,16 +15,18 @@ http_request:
     verify_ssl: false
 
 ota:
+  - platform: esphome
+    encryption: !remove
   - platform: http_request
 
-button:
-  - platform: template
-    name: "${friendly_name} update"
-    on_press:
-      then:
-      - ota.http_request.flash:
-          url:     https://fw.skibakk.net/ota/${name}.bin
-          md5_url: https://fw.skibakk.net/ota/${name}.md5
+#button:
+#  - platform: template
+#    name: "${friendly_name} update"
+#    on_press:
+#      then:
+#      - ota.http_request.flash:
+#          url:     https://fw.skibakk.net/ota/${name}.bin
+#          md5_url: https://fw.skibakk.net/ota/${name}.md5
 
 mqtt:
   discovery_unique_id_generator: mac
