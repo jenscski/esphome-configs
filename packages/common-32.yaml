@@ -16,6 +16,11 @@ esp32:
 #    version: 5.3.1
 #    platform_version: 6.9.0
 
+ota:
+  - platform: esphome
+    allow_partition_access: True
+    encryption:
+
 sensor:
   - platform: template
     name: "Free heap"
