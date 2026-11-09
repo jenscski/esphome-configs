@@ -19,6 +19,10 @@ packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
 
+network:
+  enable_ipv6: true
+  min_ipv6_addr_count: 2
+  enable_high_performance: true
 #esphome:
 #  build_path: "/config/esphome/.esphome/build/${name}"
 
