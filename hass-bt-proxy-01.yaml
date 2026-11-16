@@ -35,22 +35,3 @@ light:
 api:
   encryption:
     key: !secret hass_bt_proxy_01__encryption_key
-
-
-espnow:
-  id: espnow_component
-  
-packet_transport:
-  - platform: espnow
-    id: transport_unicast
-    espnow_id: espnow_component
-    #peer_address: "AA:BB:CC:DD:EE:FF"
-    encryption:
-      key: "0123456789abcdef0123456789abcdef"
-    sensors:
-      - temp_sensor
-
-sensor:
-  - platform: internal_temperature
-    id: temp_sensor
-    name: "Test Temperature"
