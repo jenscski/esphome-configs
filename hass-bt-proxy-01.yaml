@@ -7,6 +7,9 @@ substitutions:
 packages:
   common: !include packages/common-32-api.yaml
 
+espnow:
+  id: espnow_component
+  
 esp32:
   flash_size: 8MB
   variant: ESP32S3
