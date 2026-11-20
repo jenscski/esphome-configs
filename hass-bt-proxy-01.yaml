@@ -35,3 +35,10 @@ light:
 api:
   encryption:
     key: !secret hass_bt_proxy_01__encryption_key
+
+espectre:
+
+binary_sensor:
+  - platform: espectre
+    motion:
+      name: "Motion"
