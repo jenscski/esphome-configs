@@ -5,7 +5,8 @@ substitutions:
   comment: D1 Mini - PT100 - OLED
 
 packages:
-  common: !include packages/common-8266.yaml
+  api: !include packages/common-base-api.yaml
+  cpu: !include packages/common-8266.yaml
 
 spi:
   clk_pin: D5
