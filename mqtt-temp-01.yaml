@@ -6,7 +6,7 @@ substitutions:
 
 packages:
   common: !include packages/common-8266.yaml
-  mqtt: !include packages/common/mqtt.yaml
+  mqtt: !include packages/common-base-mqtt.yaml
 
 api: !remove
 time: !remove
