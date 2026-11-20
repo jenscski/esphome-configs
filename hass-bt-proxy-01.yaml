@@ -5,7 +5,8 @@ substitutions:
   board: m5stack-atoms3
 
 packages:
-  common: !include packages/common-32-api.yaml
+  api: !include packages/common-base-api.yaml
+  cpu: !include packages/common-32.yaml
 
 esp32:
   flash_size: 8MB
