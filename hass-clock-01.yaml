@@ -6,7 +6,7 @@ substitutions:
 
 packages:
   common: !include packages/common-8266.yaml
-  common: !include packages/common-base-api.yaml
+  api: !include packages/common-base-api.yaml
   
 esp8266:
   restore_from_flash: true
