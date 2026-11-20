@@ -35,16 +35,3 @@ light:
 api:
   encryption:
     key: !secret hass_bt_proxy_01__encryption_key
-
-
-external_components:
-  - source: github://DavidvtWout/esphome-matter@main
-
-network:
-  enable_ipv6: true
-
-matter:
-  endpoints:
-    1:
-      on_off_light:
-        light_id: status_led
