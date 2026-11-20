@@ -26,14 +26,7 @@ number:
 uart:
   tx_pin: D8
   baud_rate: 9600
-  
-#i2c:
-  
-#time:
-#  - platform: ds1307
-#  - platform: sntp
-    
-# Example configuration entry
+
 interval:
   - interval: 1s
     then:
