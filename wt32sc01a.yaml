@@ -4,8 +4,12 @@ substitutions:
   comment: WT32-SC01 3.5"
   board: esp-wrover-kit
 
+#packages:
+#  common: !include packages/common-32-mqtt.yaml
+
 packages:
-  common: !include packages/common-32-mqtt.yaml
+  api: !include packages/common-base-mqtt.yaml
+  cpu: !include packages/common-32.yaml
 
 esp32:
   flash_size: 16MB
