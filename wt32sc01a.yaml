@@ -157,19 +157,19 @@ lvgl:
             width: 100%
             text_font: f_24
             long_mode: SCROLL_CIRCULAR
-            y: 0
+            y: 30
         - label:
             id: textarea_id_2
             width: 100%
             text_font: f_24
             long_mode: SCROLL_CIRCULAR 
-            y: 35
+            y: 65
         - label:
             id: textarea_id_3
             width: 100%
             text_font: f_24
             long_mode: SCROLL_CIRCULAR 
-            y: 70
+            y: 100
 
 font:
   - file: gfonts://Montserrat@Medium
