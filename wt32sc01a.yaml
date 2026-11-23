@@ -152,24 +152,24 @@ lvgl:
                   align: CENTER
                   text_align: CENTER
                   text_color: 0xFFFFFF
-              - label:
-                  id: textarea_id_1
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR
-                  y: 0
-              - label:
-                  id: textarea_id_2
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR 
-                  y: 35
-              - label:
-                  id: textarea_id_3
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR 
-                  y: 70
+        - label:
+            id: textarea_id_1
+            width: 100%
+            text_font: f_24
+            long_mode: SCROLL_CIRCULAR
+            y: 0
+        - label:
+            id: textarea_id_2
+            width: 100%
+            text_font: f_24
+            long_mode: SCROLL_CIRCULAR 
+            y: 35
+        - label:
+            id: textarea_id_3
+            width: 100%
+            text_font: f_24
+            long_mode: SCROLL_CIRCULAR 
+            y: 70
 
 font:
   - file: gfonts://Montserrat@Medium
