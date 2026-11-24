@@ -172,7 +172,8 @@ lvgl:
             y: 100
         - slider:
             align: BOTTOM_MID
-            width: 100%
+            width: 90%
+            y: -10
             id: slider_id
             value: 75
             min_value: 0
