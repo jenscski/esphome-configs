@@ -23,3 +23,13 @@ power_supply:
   - id: 'sensor_supply1'
     pin: GPIO18
     enable_on_boot: True
+
+output:
+  - platform: rp2040_pwm
+    pin: GPIO19
+    id: rtttl_out
+
+rtttl:
+  output: rtttl_out
+  on_finished_playback:
+    - logger.log: 'Song ended!'
