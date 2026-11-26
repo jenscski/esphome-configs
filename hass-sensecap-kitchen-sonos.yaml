@@ -86,12 +86,6 @@ binary_sensor:
   - platform: lvgl
     widget: button5
     name: 'Button #5'
-  - platform: lvgl
-    widget: btn_1floor_off
-    name: '1 Floor Off'
-  - platform: lvgl
-    widget: btn_2floor_off
-    name: '2 Floor Off'
 
 sensor:
   - platform: homeassistant
