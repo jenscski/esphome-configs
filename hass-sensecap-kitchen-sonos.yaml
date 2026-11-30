@@ -273,6 +273,7 @@ lvgl:
             id: button4
             clip_corner: true
             pad_all: 0
+            hidden: true
             width: 72
             height: 72
             styles: background
