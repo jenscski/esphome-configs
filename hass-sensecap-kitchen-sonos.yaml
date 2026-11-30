@@ -325,6 +325,7 @@ lvgl:
             align: BOTTOM_LEFT
             x: 92
             styles: background
+            y: -92
             widgets:
               - image:
                   align: CENTER
@@ -337,6 +338,7 @@ lvgl:
             height: 72
             align: BOTTOM_MID
             styles: background
+            y: -92
             widgets:
               - image:
                   align: CENTER
@@ -348,6 +350,7 @@ lvgl:
             width: 72
             height: 72
             styles: background
+            y: -92
             align: BOTTOM_MID
             x: 92
             widgets:
@@ -364,6 +367,7 @@ lvgl:
             height: 72
             align: BOTTOM_RIGHT
             styles: background
+            y: -92
             widgets:
               - label:
                   id: lbl_button10
