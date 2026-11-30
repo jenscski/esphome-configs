@@ -305,12 +305,68 @@ lvgl:
             id: button6
             width: 72
             height: 72
-            align: BOTTOM_RIGHT
+            align: BOTTOM_LEFT
             styles: background
             y: -92
             widgets:
               - label:
                   id: lbl_button6
+                  align: CENTER
+                  text_font: montserrat_34
+                  text: "\uF001" # Music
+                  checked:
+                    text_color: green
+        - button:
+            id: button7
+            clip_corner: true
+            pad_all: 0
+            width: 72
+            height: 72
+            align: BOTTOM_LEFT
+            x: 92
+            styles: background
+            widgets:
+              - image:
+                  align: CENTER
+                  src: img_nrk_p3_btn
+        - button:
+            id: button8
+            clip_corner: true
+            pad_all: 0
+            width: 72
+            height: 72
+            align: BOTTOM_MID
+            styles: background
+            widgets:
+              - image:
+                  align: CENTER
+                  src: img_nrk_p1_btn
+        - button:
+            id: button9
+            clip_corner: true
+            pad_all: 0
+            width: 72
+            height: 72
+            styles: background
+            align: BOTTOM_MID
+            x: 92
+            widgets:
+              - label:
+                  id: lbl_button9
+                  align: CENTER
+                  text_font: f_34
+                  text: "\uf048" # tree
+                  checked:
+                    text_color: gold
+        - button:
+            id: button10
+            width: 72
+            height: 72
+            align: BOTTOM_RIGHT
+            styles: background
+            widgets:
+              - label:
+                  id: lbl_button10
                   align: CENTER
                   text_font: montserrat_34
                   text: "\uf051" # mdi-lightbulb-outline
