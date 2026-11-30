@@ -18,8 +18,6 @@ substitutions:
 packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
-esp32:
-  variant: ESP32S3
   
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
