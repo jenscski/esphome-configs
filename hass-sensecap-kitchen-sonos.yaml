@@ -301,6 +301,21 @@ lvgl:
                   text: "\uf051" # mdi-lightbulb-outline
                   checked:
                     text_color: green
+        - button:
+            id: button6
+            width: 72
+            height: 72
+            align: BOTTOM_RIGHT
+            styles: background
+            y: -100
+            widgets:
+              - label:
+                  id: lbl_button6
+                  align: CENTER
+                  text_font: montserrat_34
+                  text: "\uf051" # mdi-lightbulb-outline
+                  checked:
+                    text_color: green
         - obj:
 #            y: 140
             height: SIZE_CONTENT
