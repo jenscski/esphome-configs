@@ -301,7 +301,7 @@ lvgl:
                   checked:
                     text_color: green
         - obj:
-            y: 140
+#            y: 140
             height: SIZE_CONTENT
             width: 100%
             widgets:
