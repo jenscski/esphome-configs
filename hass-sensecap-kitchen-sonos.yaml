@@ -170,9 +170,6 @@ lvgl:
     - id: info_box
       width: 210
       height: 120
-    - id: grid_cell_stretch
-      grid_cell_x_align: STRETCH
-      grid_cell_y_align: STRETCH
   top_layer:
     widgets:
       - label:
