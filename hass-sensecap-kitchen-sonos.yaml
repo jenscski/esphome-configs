@@ -86,6 +86,21 @@ binary_sensor:
   - platform: lvgl
     widget: button5
     name: 'Mext'
+  - platform: lvgl
+    widget: button6
+    name: '#6'
+  - platform: lvgl
+    widget: button7
+    name: '#7'
+  - platform: lvgl
+    widget: button8
+    name: '#8'
+  - platform: lvgl
+    widget: button9
+    name: '#9'
+  - platform: lvgl
+    widget: button10
+    name: '#10'
 
 text_sensor:
   - platform: homeassistant
