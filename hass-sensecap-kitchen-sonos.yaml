@@ -389,7 +389,7 @@ lvgl:
                   y: 70
         - slider:
             width: 100%
-            y: 100
+            y: 150
             id: slider_id
             value: 75
             min_value: 0
