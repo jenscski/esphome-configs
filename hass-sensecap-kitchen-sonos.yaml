@@ -208,6 +208,7 @@ lvgl:
         - obj:
             styles: info_box
             align: TOP_LEFT
+            hidden: true
             widgets:
               - label:
                   text: 'Utendørs'
@@ -218,8 +219,8 @@ lvgl:
                   align: BOTTOM_MID
                   text_font: f_48
         - obj:
-            styles:
-              - info_box
+            styles: info_box
+            hidden: true
             align: TOP_RIGHT
             widgets:
               - label:
