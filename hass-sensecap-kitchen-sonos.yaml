@@ -273,7 +273,6 @@ lvgl:
             id: button4
             clip_corner: true
             pad_all: 0
-            hidden: true
             width: 72
             height: 72
             styles: background
@@ -284,12 +283,11 @@ lvgl:
                   id: lbl_button4
                   align: CENTER
                   text_font: f_34
-                  text: "\uf1bb" # tree
+                  text: "\uf048" # tree
                   checked:
                     text_color: gold
         - button:
             id: button5
-            hidden: true
             width: 72
             height: 72
             align: BOTTOM_RIGHT
@@ -299,7 +297,7 @@ lvgl:
                   id: lbl_button5
                   align: CENTER
                   text_font: montserrat_34
-                  text: "\uF008" # mdi-lightbulb-outline
+                  text: "\uf051" # mdi-lightbulb-outline
                   checked:
                     text_color: green
         - obj:
