@@ -307,7 +307,7 @@ lvgl:
             height: 72
             align: BOTTOM_RIGHT
             styles: background
-            y: -100
+            y: -92
             widgets:
               - label:
                   id: lbl_button6
