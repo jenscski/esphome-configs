@@ -220,32 +220,6 @@ lvgl:
             text_font: f_44b
             align: TOP_MID
             y: -100
-        - obj:
-            styles: info_box
-            align: TOP_LEFT
-            hidden: true
-            widgets:
-              - label:
-                  text: 'Utendørs'
-                  text_font: f_24
-              - label:
-                  id: lbl_temperature_outdoor
-                  text: '--.-°C'
-                  align: BOTTOM_MID
-                  text_font: f_48
-        - obj:
-            styles: info_box
-            hidden: true
-            align: TOP_RIGHT
-            widgets:
-              - label:
-                  text: 'Kjøkken'
-                  text_font: f_24
-              - label:
-                  id: lbl_temperature_kitchen
-                  text: '--.-°C'
-                  align: BOTTOM_MID
-                  text_font: f_48
         - button:
             id: button1
             width: 72
@@ -392,7 +366,6 @@ lvgl:
                   checked:
                     text_color: green
         - obj:
-#            y: 140
             height: SIZE_CONTENT
             width: 100%
             widgets:
@@ -414,6 +387,14 @@ lvgl:
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
+              - slider:
+                  align: CENTER
+                  width: 100%
+                  y: 100
+                  id: slider_id
+                  value: 75
+                  min_value: 0
+                  max_value: 100                  
 
 font:
   - file: gfonts://Montserrat@Medium
