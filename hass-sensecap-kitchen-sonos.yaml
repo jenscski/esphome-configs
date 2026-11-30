@@ -387,14 +387,14 @@ lvgl:
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
-              - slider:
-                  align: CENTER
-                  width: 100%
-                  y: 100
-                  id: slider_id
-                  value: 75
-                  min_value: 0
-                  max_value: 100                  
+        - slider:
+            align: CENTER
+            width: 100%
+            y: 100
+            id: slider_id
+            value: 75
+            min_value: 0
+            max_value: 100                  
 
 font:
   - file: gfonts://Montserrat@Medium
