@@ -388,7 +388,6 @@ lvgl:
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
         - slider:
-            align: CENTER
             width: 100%
             y: 100
             id: slider_id
