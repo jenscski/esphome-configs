@@ -76,10 +76,10 @@ binary_sensor:
     name: 'Play/Pause'
   - platform: lvgl
     widget: button2
-    name: 'Button #2'
+    name: 'NRK P3'
   - platform: lvgl
     widget: button3
-    name: 'Button #3'
+    name: 'NRK P1'
   - platform: lvgl
     widget: button4
     name: 'Button #4'
