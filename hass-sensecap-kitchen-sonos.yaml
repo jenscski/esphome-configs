@@ -82,10 +82,10 @@ binary_sensor:
     name: 'NRK P1'
   - platform: lvgl
     widget: button4
-    name: 'Button #4'
+    name: 'Prev'
   - platform: lvgl
     widget: button5
-    name: 'Button #5'
+    name: 'Mext'
 
 text_sensor:
   - platform: homeassistant
