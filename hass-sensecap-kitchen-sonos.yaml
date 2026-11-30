@@ -73,7 +73,7 @@ binary_sensor:
         pullup: true
   - platform: lvgl
     widget: button1
-    name: 'Button #1'
+    name: 'Play/Pause'
   - platform: lvgl
     widget: button2
     name: 'Button #2'
