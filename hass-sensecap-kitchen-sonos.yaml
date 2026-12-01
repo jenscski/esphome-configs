@@ -395,7 +395,7 @@ lvgl:
                   bg_opa: COVER
                   y: 70
         - line:
-            width: 100%
+            width: 70%
             height: 8
             y: 135
             bg_color: 0x00ff00
