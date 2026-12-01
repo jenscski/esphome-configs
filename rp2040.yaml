@@ -38,3 +38,11 @@ output:
   - platform: rp2040_pwm
     id: buzzer_output
     pin: GPIO19
+
+interval:
+  - interval: 1s
+    then:
+      - logger.log:
+          level: DEBUG
+          tag: heartbeat
+          format: "RP2040 is running"
