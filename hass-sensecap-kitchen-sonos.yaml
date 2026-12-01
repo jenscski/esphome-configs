@@ -386,6 +386,15 @@ lvgl:
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
+        - line:
+            width: 100%
+            height: 3
+            bg_color: 0xffffff
+            points:
+              - 0%, 0%
+              - 100%, 100%
+            line_width: 1
+            line_color: 0xff0000
         - slider:
             width: 100%
             y: 150
