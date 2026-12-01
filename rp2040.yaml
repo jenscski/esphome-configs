@@ -11,6 +11,7 @@ rp2:
 
 logger:
   level: DEBUG
+  hardware_uart: USB_CDC
 
 # Communication with ESP32-S3
 uart:
