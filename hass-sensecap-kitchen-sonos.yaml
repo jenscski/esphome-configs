@@ -393,7 +393,15 @@ lvgl:
             id: slider_id
             value: 0
             min_value: 0
-            max_value: 100                  
+            max_value: 100                 
+            # Main track (background)
+            bg_color: 0x333333
+            # Filled portion of the slider
+            indicator:
+              bg_color: 0x00A8E8
+            # Draggable knob (setting bg_color overrides default knob fill)
+            knob:
+              bg_color: 0xFFFFFF
 
 font:
   - file: gfonts://Montserrat@Medium
