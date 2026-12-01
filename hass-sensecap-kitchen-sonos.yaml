@@ -411,6 +411,7 @@ lvgl:
             max_value: 100                 
             # Main track (background)
             bg_color: 0x333333
+            bg_opa: 50%
             # Filled portion of the slider
             indicator:
               bg_color: 0xcccccc
