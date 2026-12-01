@@ -1,25 +1,39 @@
 esphome:
-  name: d1-rp2040
-  friendly_name: d1-rp2040
+  name: sensecap-rp2040
+  friendly_name: SenseCAP RP2040
+  on_boot:
+    priority: 600
+    then:
+      - output.turn_on: grove_power
 
 rp2:
   board: rpipico
 
-# Enable logging
 logger:
+  level: DEBUG
 
+# Communication with ESP32-S3
 uart:
-  - id: esp32s3_serial
-    tx_pin: GPIO17
-    rx_pin: GPIO16
-    baud_rate: 115200
+  id: esp32_uart
+  tx_pin: GPIO16
+  rx_pin: GPIO17
+  baud_rate: 115200
 
+# Grove I2C bus
 i2c:
-  - sda: GPIO20
-    scl: GPIO21
-    scan: true
+  id: grove_i2c
+  sda: GPIO20
+  scl: GPIO21
+  scan: true
 
-power_supply:
-  - id: 'sensor_supply1'
+# GPIO outputs
+output:
+  # Grove connector power
+  - platform: gpio
+    id: grove_power
     pin: GPIO18
-    enable_on_boot: True
+
+  # Buzzer
+  - platform: rp2040_pwm
+    id: buzzer_output
+    pin: GPIO19
