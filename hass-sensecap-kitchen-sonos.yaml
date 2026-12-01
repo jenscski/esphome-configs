@@ -126,7 +126,7 @@ number:
           format: "Volume set to %.0f"
           args: [ 'x' ]
       - lvgl.slider.update:
-          id: dimmer_slider
+          id: volume_slider
           value: !lambda return x;
 text:
   - platform: lvgl
