@@ -112,22 +112,6 @@ text_sensor:
           id: lbl_button1
           state:
             checked: !lambda return x == "playing";
-number:
-  - platform: template
-    id: volume_control
-    name: "Volume"
-    icon: "mdi:volume-high"
-    min_value: 0
-    max_value: 100
-    step: 1
-    optimistic: true
-    set_action:
-      - logger.log:
-          format: "Volume set to %.0f"
-          args: [ 'x' ]
-      - lvgl.slider.update:
-          id: volume_slider
-          value: !lambda return x;
 text:
   - platform: lvgl
     name: "Textarea 1 text"
@@ -418,10 +402,6 @@ lvgl:
             # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
-            on_value:
-              - number.set: 
-                  id: volume_control
-                  value: !lambda return x;
 font:
   - file: gfonts://Montserrat@Medium
     size: 24
