@@ -388,6 +388,7 @@ lvgl:
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
         - line:
+            hidden: true
             width: 70%
             height: 8
             y: 131
