@@ -114,12 +114,11 @@ text_sensor:
             checked: !lambda return x == "playing";
 
 number:
-  - platform: template
-    name: Volume
-    step: 1
-    min_value: 0
-    max_value: 100
-    optimistic: true
+  - platform: lvgl
+    id: volume
+    name: "Volume"
+    widget: volume_slider
+    trigger: on_value
 
 text:
   - platform: lvgl
