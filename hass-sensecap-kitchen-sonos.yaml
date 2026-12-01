@@ -417,7 +417,10 @@ lvgl:
             # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
-
+            on_value:
+              - number.set: 
+                  id: volume_control
+                  value: !lambda return x;
 font:
   - file: gfonts://Montserrat@Medium
     size: 24
