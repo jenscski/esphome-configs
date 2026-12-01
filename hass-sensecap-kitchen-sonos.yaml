@@ -368,6 +368,7 @@ lvgl:
             height: SIZE_CONTENT
             width: 100%
             border_color: 0x0000ff
+            pad_all: 5
             widgets:
               - label:
                   id: textarea_id_1
