@@ -381,12 +381,16 @@ lvgl:
                   width: 100%
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
+                  bg_color: 0xff0000
+                  bg_opa: COVER
                   y: 35
               - label:
                   id: textarea_id_3
                   width: 100%
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
+                  bg_color: 0xff0000
+                  bg_opa: COVER
                   y: 70
         - line:
             width: 100%
