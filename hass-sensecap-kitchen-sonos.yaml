@@ -388,12 +388,13 @@ lvgl:
                   y: 70
         - line:
             width: 100%
-            height: 3
+            height: 8
+            y: 105
             bg_color: 0xffffff
             points:
               - 0%, 0%
               - 100%, 100%
-            line_width: 1
+            line_width: 4
             line_color: 0xff0000
         - slider:
             width: 100%
