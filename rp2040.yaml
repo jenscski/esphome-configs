@@ -1,27 +1,25 @@
-# Board: Raspberry Pi Pico W
-# Definition: definitions/boards/rpipicow/manifest.yaml
-
 esphome:
-  name: rp2040
-  friendly_name: rp2040
+  name: d1-rp2040
+  friendly_name: d1-rp2040
 
-rp2:
-  board: rpipicow
+rp2040:
+  board: rpipico
 
+# Enable logging
 logger:
 
-api:
-  encryption:
-    key: "iLMhOD+opa3sW2+mh9sgjTT8r9M1iax22nDAgpN1GS8="
+uart:
+  - id: esp32s3_serial
+    tx_pin: GPIO17
+    rx_pin: GPIO16
+    baud_rate: 115200
 
-ota:
-  - platform: esphome
+i2c:
+  - sda: GPIO20
+    scl: GPIO21
+    scan: true
 
-wifi:
-  ssid: !secret wifi_ssid
-  password: !secret wifi_password
-  ap:
-    ssid: rp2040 Fallback Hotspot
-    password: "HJSVlBjnclMK"
-
-captive_portal:
+power_supply:
+  - id: 'sensor_supply1'
+    pin: GPIO18
+    enable_on_boot: True
