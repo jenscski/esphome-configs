@@ -374,6 +374,7 @@ lvgl:
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR
                   bg_color: 0xff0000
+                  bg_opa: COVER
                   y: 0
               - label:
                   id: textarea_id_2
