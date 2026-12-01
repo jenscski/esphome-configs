@@ -413,7 +413,7 @@ lvgl:
             bg_color: 0x333333
             # Filled portion of the slider
             indicator:
-              bg_color: 0xffffff
+              bg_color: 0xcccccc
             # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
