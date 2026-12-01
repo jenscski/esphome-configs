@@ -5,6 +5,7 @@ esphome:
     priority: 600
     then:
       - output.turn_on: grove_power
+      - rtttl.play: 'startup:d=8,o=5,b=140:c,e,g,c6,4p,g,e,c'
 
 rp2:
   board: rpipico
@@ -46,3 +47,7 @@ interval:
           level: DEBUG
           tag: heartbeat
           format: "RP2040 is running"
+
+rtttl:
+  output: buzzer_output
+  id: buzzer
