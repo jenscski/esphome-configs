@@ -63,8 +63,8 @@ uart:
 
 binary_sensor:
   - platform: gpio
-    id: user_button
-    internal: true
+    name: Physical button
+#    internal: true
     pin:
       number: GPIO38
       inverted: true
