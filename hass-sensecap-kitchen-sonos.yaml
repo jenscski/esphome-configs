@@ -401,7 +401,7 @@ lvgl:
             line_color: 0xff0000
         - slider:
             width: 100%
-            y: 150
+            y: 160
             id: volume_slider
             value: 0
             min_value: 0
