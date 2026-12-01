@@ -125,6 +125,9 @@ number:
       - logger.log:
           format: "Volume set to %.0f"
           args: [ 'x' ]
+      - lvgl.slider.update:
+          id: dimmer_slider
+          value: !lambda return x;
 text:
   - platform: lvgl
     name: "Textarea 1 text"
@@ -402,7 +405,7 @@ lvgl:
         - slider:
             width: 100%
             y: 150
-            id: slider_id
+            id: volume_slider
             value: 0
             min_value: 0
             max_value: 100                 
