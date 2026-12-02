@@ -28,6 +28,7 @@ packet_transport:
     uart_id: esp32_uart
     providers:
       - name: d1-rp2040
+
 # Grove I2C bus
 i2c:
   id: grove_i2c
