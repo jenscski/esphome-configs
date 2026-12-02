@@ -13,7 +13,7 @@ rp2:
   board: rpipico
 
 logger:
-  level: DEBUG
+  level: VERY_VERBOSE
   hardware_uart: USB_CDC
 
 # Communication with ESP32-S3
