@@ -23,6 +23,10 @@ uart:
   rx_pin: GPIO17
   baud_rate: 115200
 
+binary_sensor:
+  - platform: template
+    id: binary1
+
 packet_transport:
   - platform: uart
     uart_id: esp32_uart
