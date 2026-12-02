@@ -23,6 +23,11 @@ uart:
   rx_pin: GPIO17
   baud_rate: 115200
 
+packet_transport:
+  - platform: uart
+    uart_id: esp32_uart
+    providers:
+      - name: d1-rp2040
 # Grove I2C bus
 i2c:
   id: grove_i2c
