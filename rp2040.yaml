@@ -59,6 +59,9 @@ interval:
           level: DEBUG
           tag: heartbeat
           format: "RP2040 is running"
+      - lambda: id(binary1).publish_state(false);
+      - delay: 250ms
+      - lambda: id(binary1).publish_state(true);
 
 rtttl:
   output: buzzer_output
