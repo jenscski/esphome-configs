@@ -30,8 +30,8 @@ binary_sensor:
 packet_transport:
   - platform: uart
     uart_id: esp32_uart
-    providers:
-      - name: d1-rp2040
+    binary_sensors:
+      - binary1
 
 # Grove I2C bus
 i2c:
