@@ -54,7 +54,11 @@ script:
           id: lbl_main_page_title
           text: !lambda |-
             return id(hass_time).now().strftime("%d.%m.%Y").c_str();
-
+  - id: hide_volume_overlay
+    mode: restart
+    then:
+      - delay: 3s
+      - lvgl.widget.hide: volume_overlay
 uart:
   tx_pin: GPIO19
   rx_pin: GPIO20
@@ -407,6 +411,25 @@ lvgl:
               - 100%, 50%
             line_width: 4
             line_color: 0xff0000
+        # Volume overlay
+        - obj:
+            id: volume_overlay
+            align: CENTER
+            width: 180
+            height: 120
+            bg_color: 0x202020
+            bg_opa: 90%
+            radius: 20
+            border_width: 0
+            hidden: true
+    
+            widgets:
+              - label:
+                  id: volume_overlay_label
+                  align: CENTER
+                  text: "50%"
+                  text_color: 0xFFFFFF
+                  text_font: montserrat_48
         - slider:
             width: 100%
             y: 160
@@ -423,6 +446,19 @@ lvgl:
             # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
+            on_value:
+              # Show overlay
+              - lvgl.widget.show: volume_overlay
+    
+              # Update displayed volume
+              - lvgl.label.update:
+                  id: volume_overlay_label
+                  text:
+                    format: "%d%%"
+                    args: [ '(int)x' ]
+    
+            on_release:
+              - script.execute: hide_volume_overlay
 font:
   - file: gfonts://Montserrat@Medium
     size: 24
