@@ -456,7 +456,6 @@ lvgl:
                   text:
                     format: "%d%%"
                     args: [ '(int)x' ]
-    
             on_release:
               - script.execute: hide_volume_overlay
 font:
