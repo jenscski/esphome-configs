@@ -421,8 +421,7 @@ lvgl:
             bg_opa: 90%
             radius: 20
             border_width: 0
-            hidden: true
-    
+#            hidden: true
             widgets:
               - label:
                   id: volume_overlay_label
