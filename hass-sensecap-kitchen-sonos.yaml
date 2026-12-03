@@ -19,12 +19,6 @@ packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
 
-logger:
-  level: VERY_VERBOSE
-  logs:
-    lvgl: ERROR
-    i2c: ERROR
-  
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
@@ -84,6 +78,8 @@ binary_sensor:
     provider: sensecap-rp2040
     id: binary1
     internal: true
+    on_state:
+      - logger.log: hello
   - platform: gpio
     name: Physical button
 #    internal: true
