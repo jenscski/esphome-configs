@@ -8,8 +8,8 @@ packages:
   common: !include packages/common-8266.yaml
   mqtt: !include packages/common-base-mqtt.yaml
 
-api: !remove
-time: !remove
+#api: !remove
+#time: !remove
 
 http_request:
     verify_ssl: false
