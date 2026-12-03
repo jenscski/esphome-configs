@@ -429,7 +429,7 @@ lvgl:
                   align: CENTER
                   text: "50%"
                   text_color: 0xFFFFFF
-                  text_font: montserrat_48
+                  text_font: f_48
         - slider:
             width: 100%
             y: 160
