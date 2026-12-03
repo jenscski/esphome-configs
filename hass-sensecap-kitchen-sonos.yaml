@@ -445,6 +445,9 @@ lvgl:
             # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
+            on_click:
+              then:
+                - logger.log: clicked
             on_value:
               # Show overlay
               - lvgl.widget.show: volume_overlay
