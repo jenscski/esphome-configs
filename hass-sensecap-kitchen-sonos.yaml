@@ -18,6 +18,9 @@ substitutions:
 packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
+
+logger:
+  level: DEBUG
   
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
