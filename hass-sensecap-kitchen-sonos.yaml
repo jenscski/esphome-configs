@@ -65,7 +65,6 @@ uart:
     tx_pin: GPIO20
     rx_pin: GPIO19
     baud_rate: 115200
-    debug:
 
 packet_transport:
   - platform: uart
