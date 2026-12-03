@@ -74,6 +74,11 @@ packet_transport:
       - name: sensecap-rp2040
     
 binary_sensor:
+  - platform: packet_transport
+    provider: sensecap-rp2040
+    id: binary1
+    name: binary1
+    internal: true
   - platform: gpio
     name: Physical button
 #    internal: true
