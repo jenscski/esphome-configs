@@ -77,8 +77,6 @@ binary_sensor:
     provider: sensecap-rp2040
     id: binary1
     internal: true
-    on_state:
-      - logger.log: hello
   - platform: gpio
     name: Physical button
 #    internal: true
