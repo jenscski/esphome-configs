@@ -57,7 +57,7 @@ script:
   - id: hide_volume_overlay
     mode: restart
     then:
-      - delay: 3s
+      - delay: 1s
       - lvgl.widget.hide: volume_overlay
 uart:
   tx_pin: GPIO19
