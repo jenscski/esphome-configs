@@ -21,6 +21,9 @@ packages:
 
 logger:
   level: VERY_VERBOSE
+  logs:
+    lvgl: ERROR
+    i2c: ERROR
   
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
