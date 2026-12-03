@@ -414,7 +414,7 @@ lvgl:
         # Volume overlay
         - obj:
             id: volume_overlay
-            align: CENTER
+            align: TOP_MID
             width: 180
             height: 120
             bg_color: 0x202020
