@@ -59,8 +59,6 @@ script:
     then:
       - delay: 1s
       - lvgl.widget.hide: volume_overlay
-logger:
-  level: VERY_VERBOSE
 
 uart:
   - id: rp2040_serial
