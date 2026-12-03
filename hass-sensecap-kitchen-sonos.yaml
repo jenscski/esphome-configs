@@ -71,7 +71,7 @@ packet_transport:
   - platform: uart
     uart_id: rp2040_serial
     providers:
-      - name: d1-rp2040
+      - name: sensecap-rp2040
     
 binary_sensor:
   - platform: gpio
