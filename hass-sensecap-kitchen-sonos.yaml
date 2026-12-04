@@ -196,7 +196,8 @@ text:
 
 image:
   - platform: file
-    file: images/bg_autumn_480x480.jpg
+    #file: images/bg_autumn_480x480.jpg
+    file: images/bg_jul.jpg
     id: img_bg
     type: RGB565
   - platform: file
