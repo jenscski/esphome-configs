@@ -490,7 +490,7 @@ lvgl:
             height: 24
             min_value: 0
             max_value: 100
-            value: 0
+            value: 50
 
 font:
   - file: gfonts://Montserrat@Medium
