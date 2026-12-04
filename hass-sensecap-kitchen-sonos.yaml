@@ -38,6 +38,9 @@ ota:
       - lvgl.page.show:
           id: ota_page
           animation: NONE
+      - lvgl.label.update:
+          id: ota_label
+          text: "Updating..."
       - lvgl.bar.update:
           id: ota_bar
           value: 0
