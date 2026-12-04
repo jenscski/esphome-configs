@@ -31,7 +31,16 @@ api:
               api.connected:
           then:
             - lvgl.widget.hide: lbl_hastatus
-
+ota:
+  - platform: esphome
+    # Keep your existing OTA password or encryption settings here.
+    on_begin:
+      - lvgl.page.show:
+          id: ota_page
+          animation: NONE
+      - lambda: 'id(my_lvgl).loop();'
+    on_error:
+      - lvgl.page.show: main_page
 time:
   - platform: homeassistant
     id: !extend hass_time
@@ -168,6 +177,7 @@ image:
     type: RGB565
 
 lvgl:
+  id: my_lvgl
   bottom_layer:
     widgets:
       - image:
@@ -464,6 +474,13 @@ lvgl:
               # Show overlay
               - lvgl.widget.show: volume_overlay
               - script.execute: hide_volume_overlay
+    - id: ota_page
+      skip: true
+      widgets:
+        - label:
+            align: CENTER
+            text: "Updating firmware..."
+
 font:
   - file: gfonts://Montserrat@Medium
     size: 24
