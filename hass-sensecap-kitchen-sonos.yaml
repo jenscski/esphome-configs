@@ -38,6 +38,9 @@ ota:
       - lvgl.page.show:
           id: ota_page
           animation: NONE
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 0
       - lambda: 'id(my_lvgl).loop();'
     on_error:
       - lvgl.page.show: main_page
