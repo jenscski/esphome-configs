@@ -476,7 +476,7 @@ lvgl:
               - script.execute: hide_volume_overlay
     - id: ota_page
       #skip: true
-      bg_color: 0x00000f
+      bg_color: 0x0000FF
       widgets:
         - label:
             text_color: 0xffffff
