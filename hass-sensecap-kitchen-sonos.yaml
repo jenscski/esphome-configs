@@ -178,7 +178,7 @@ number:
             id: volume_overlay_label
             text:
               format: "%.0f%%"
-              args: ["x * 100"]
+              args: [x]
 
 text:
   - platform: lvgl
