@@ -431,8 +431,9 @@ lvgl:
             bg_color: 0x202020
             bg_opa: 90%
             radius: 20
+            y: -20
             border_width: 0
-#            hidden: true
+            hidden: true
             widgets:
               - label:
                   id: volume_overlay_label
