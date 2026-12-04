@@ -511,7 +511,7 @@ lvgl:
               - lvgl.widget.show: volume_overlay
               - script.execute: hide_volume_overlay
     - id: ota_page
-      #skip: true
+      skip: true
       bg_color: 0x000000
       bg_opa: COVER
       widgets:
