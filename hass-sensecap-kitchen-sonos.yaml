@@ -463,7 +463,6 @@ lvgl:
             on_value:
               # Show overlay
               - lvgl.widget.show: volume_overlay
-            on_release:
               - script.execute: hide_volume_overlay
 font:
   - file: gfonts://Montserrat@Medium
