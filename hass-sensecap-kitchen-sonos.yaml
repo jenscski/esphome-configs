@@ -172,6 +172,13 @@ number:
     name: "Volume"
     widget: volume_slider
     trigger: on_value
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: volume_overlay_label
+            text:
+              format: "%.0f%%"
+              args: ["x * 100"]
 
 text:
   - platform: lvgl
