@@ -42,8 +42,31 @@ ota:
           id: ota_bar
           value: 0
       - lambda: 'id(my_lvgl).loop();'
+    on_progress:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: !lambda return x;
+      - lvgl.label.update:
+          id: ota_label
+          text:
+            format: "Updating... %.0f%%"
+            args: [x]
+      - lambda: id(my_lvgl).loop();
+    on_end:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 100
+      - lvgl.label.update:
+          id: ota_label
+          text: "Update complete, rebooting"
+      - lambda: id(my_lvgl).loop();
     on_error:
-      - lvgl.page.show: main_page
+      - lvgl.label.update:
+          id: ota_label
+          text:
+            format: "Update failed (error %u)"
+            args: [x]
+      - lambda: id(my_lvgl).loop();
 time:
   - platform: homeassistant
     id: !extend hass_time
@@ -483,6 +506,7 @@ lvgl:
       bg_opa: COVER
       widgets:
         - label:
+            id: ota_label
             text_color: 0xffffff
             align: CENTER
             text: "Updating firmware..."
