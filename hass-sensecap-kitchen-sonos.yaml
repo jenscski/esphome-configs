@@ -463,13 +463,6 @@ lvgl:
             on_value:
               # Show overlay
               - lvgl.widget.show: volume_overlay
-    
-              # Update displayed volume
-              - lvgl.label.update:
-                  id: volume_overlay_label
-                  text:
-                    format: "%d%%"
-                    args: [ '(int)x' ]
             on_release:
               - script.execute: hide_volume_overlay
 font:
