@@ -483,6 +483,14 @@ lvgl:
             text_color: 0xffffff
             align: CENTER
             text: "Updating firmware..."
+        - bar:
+            id: ota_bar
+            align: bottom_mid
+            width: 100%
+            height: 24
+            min_value: 0
+            max_value: 100
+            value: 0
 
 font:
   - file: gfonts://Montserrat@Medium
