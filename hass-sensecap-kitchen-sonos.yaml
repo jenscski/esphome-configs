@@ -166,20 +166,15 @@ text_sensor:
           state:
             checked: !lambda return x == "playing";
 
-number:
-  - platform: lvgl
-    id: volume
-    name: "Volume"
-    widget: volume_slider
-    trigger: on_value
+sensor:
+  - platform: homeassistant
+    id: media_player_volume
+    entity_id: media_player.your_room
+    attribute: volume_level
     on_value:
-      then:
-        - lvgl.label.update:
-            id: volume_overlay_label
-            text:
-              format: "%.0f%%"
-              args: [x]
-
+      - lvgl.slider.update:
+          id: slider_media_player
+          value: !lambda return (x * 100);
 text:
   - platform: lvgl
     name: "Textarea 1 text"
@@ -491,22 +486,17 @@ lvgl:
         - slider:
             width: 100%
             y: 160
-            id: volume_slider
+            id: slider_media_player
             value: 0
             min_value: 0
             max_value: 100                 
             # Main track (background)
             bg_color: 0x333333
             bg_opa: COVER
-            # Filled portion of the slider
             indicator:
               bg_color: 0xcccccc
-            # Draggable knob (setting bg_color overrides default knob fill)
             knob:
               bg_color: 0xFFFFFF
-            on_click:
-              then:
-                - logger.log: clicked
             on_value:
               # Show overlay
               - lvgl.widget.show: volume_overlay
