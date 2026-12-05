@@ -92,12 +92,6 @@ script:
           id: lbl_main_page_title
           text: !lambda |-
             return id(hass_time).now().strftime("%d.%m.%Y").c_str();
-  - id: hide_volume_overlay
-    mode: restart
-    then:
-      - delay: 1s
-      - lvgl.widget.hide: volume_overlay
-
 uart:
   - id: rp2040_serial
     tx_pin: GPIO20
@@ -171,15 +165,7 @@ sensor:
     id: media_player_volume
     entity_id: media_player.kjokken
     attribute: volume_level
-    on_value:
-      - lvgl.slider.update:
-          id: slider_media_player
-          value: !lambda return (x * 100);
-      - lvgl.label.update:
-          id: volume_overlay_label
-          text:
-            format: "%.0f%%"
-            args: [x]
+
 text:
   - platform: lvgl
     name: "Textarea 1 text"
@@ -490,6 +476,7 @@ lvgl:
                   text_font: f_48
         - slider:
             width: 100%
+            hidden: true
             y: 160
             id: slider_media_player
             value: 0
@@ -502,15 +489,6 @@ lvgl:
               bg_color: 0xcccccc
             knob:
               bg_color: 0xFFFFFF
-            on_value:
-              - homeassistant.action:
-                  action: media_player.volume_set
-                  data:
-                    entity_id: media_player.kjokken
-                    volume_level: !lambda return (x / 100);
-              # Show overlay
-              - lvgl.widget.show: volume_overlay
-              - script.execute: hide_volume_overlay
     - id: ota_page
       skip: true
       bg_color: 0x000000
