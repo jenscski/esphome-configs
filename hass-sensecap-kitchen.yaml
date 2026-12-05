@@ -222,7 +222,7 @@ text_sensor:
             checked: !lambda return x == "on";
   - platform: homeassistant
     id: light_juletre
-    entity_id: light.conecto_smart_plug_1_socket_1
+    entity_id: light.stue_stopsel
     on_value:
       - lvgl.label.update:
           id: lbl_button4
