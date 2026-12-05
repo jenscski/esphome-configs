@@ -187,7 +187,7 @@ sensor:
 text_sensor:
   - platform: homeassistant
     id: light_martin
-    entity_id: light.silicon_labs_ezsp_martin_taklys
+    entity_id: light.martin_taklys
     internal: true
     on_value:
       - lvgl.label.update:
@@ -710,7 +710,7 @@ lvgl:
               - homeassistant.action:
                   action: light.toggle
                   data:
-                    entity_id: light.silicon_labs_ezsp_martin_taklys
+                    entity_id: light.martin_taklys
     - id: page_eivind
       styles: page
       on_swipe_left:
