@@ -503,6 +503,11 @@ lvgl:
             knob:
               bg_color: 0xFFFFFF
             on_value:
+              - homeassistant.action:
+                  action: media_player.volume_set
+                  data:
+                    entity_id: media_player.kjokken
+                    volume_level: !lambda return (x / 100);
               # Show overlay
               - lvgl.widget.show: volume_overlay
               - script.execute: hide_volume_overlay
