@@ -175,6 +175,11 @@ sensor:
       - lvgl.slider.update:
           id: slider_media_player
           value: !lambda return (x * 100);
+      - lvgl.label.update:
+          id: volume_overlay_label
+          text:
+            format: "%.0f%%"
+            args: [x]
 text:
   - platform: lvgl
     name: "Textarea 1 text"
