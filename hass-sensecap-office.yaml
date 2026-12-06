@@ -34,7 +34,45 @@ api:
               api.connected:
           then:
             - lvgl.widget.hide: lbl_hastatus
-
+ota:
+  - platform: esphome
+    # Keep your existing OTA password or encryption settings here.
+    on_begin:
+      - lvgl.page.show:
+          id: ota_page
+          animation: NONE
+      - lvgl.label.update:
+          id: ota_label
+          text: "Updating..."
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 0
+      - lambda: 'id(my_lvgl).loop();'
+    on_progress:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: !lambda return x;
+      - lvgl.label.update:
+          id: ota_label
+          text:
+            format: "Updating... %.0f%%"
+            args: [x]
+      - lambda: id(my_lvgl).loop();
+    on_end:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 100
+      - lvgl.label.update:
+          id: ota_label
+          text: "Update complete, rebooting"
+      - lambda: id(my_lvgl).loop();
+    on_error:
+      - lvgl.label.update:
+          id: ota_label
+          text:
+            format: "Update failed (error %u)"
+            args: [x]
+      - lambda: id(my_lvgl).loop();
 time:
   - platform: homeassistant
     id: !extend hass_time
@@ -222,6 +260,7 @@ image:
     type: RGB565
 
 lvgl:
+  id: my_lvgl
   bottom_layer:
     widgets:
       - image:
