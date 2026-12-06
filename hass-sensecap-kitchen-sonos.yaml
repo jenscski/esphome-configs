@@ -13,6 +13,7 @@ substitutions:
       "\uf048", # backward-step
       "\uf051", # forward-step
       "\uf1bb", # tree
+      "\uf04b", # play
     ]
 
 packages:
