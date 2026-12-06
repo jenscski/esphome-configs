@@ -209,6 +209,7 @@ image:
 
 lvgl:
   id: my_lvgl
+  buffer_size: 100%
   bottom_layer:
     widgets:
       - image:
