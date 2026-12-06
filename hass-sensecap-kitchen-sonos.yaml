@@ -19,7 +19,14 @@ substitutions:
 packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [lvgl_screenshot]
 
+lvgl_screenshot:
+  port: 8080  # optional, default 8080
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
