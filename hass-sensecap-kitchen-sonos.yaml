@@ -286,7 +286,7 @@ lvgl:
                   id: lbl_button1
                   align: CENTER
                   text_font: montserrat_34
-                  text: "\uF001" # Music
+                  text: "\uf04b" # play
                   checked:
                     text_color: green
         - button:
