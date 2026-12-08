@@ -244,8 +244,7 @@ lvgl:
     widgets:
       - container:
           width: 100%
-          bg_color: 0x000000
-          bg_opa: 50%
+          outline_width: 1 # set this temporarily to see where it is
           widgets:
           - label:
               id: lbl_clock
@@ -513,6 +512,9 @@ lvgl:
             min_value: 0
             max_value: 100
             value: 0
+            bg_color: 0x00ff00
+            indicator:
+              bg_color: 0xff0000
 
 font:
   - file: gfonts://Montserrat@Medium
