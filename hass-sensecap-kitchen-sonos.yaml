@@ -343,11 +343,6 @@ lvgl:
             hidden: true
             widgets:
             - button:
-                align: BOTTOM_LEFT
-                styles:
-                  - background
-                  - style_btn
-            - button:
                 id: button2
                 clip_corner: true
                 pad_all: 0
