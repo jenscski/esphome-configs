@@ -301,7 +301,7 @@ lvgl:
                   width: 100%
                   height: 100%
                   bg_opa: COVER
-                  bg_color: 0xff000
+                  bg_color: 0xff0000
         - container:
             hidden: true
             widgets:
