@@ -362,6 +362,7 @@ lvgl:
                         text: "\uf051" # forward-step
               - button:
                   styles: style_btn
+                  hidden: true
         - obj:
             height: SIZE_CONTENT
             width: 100%
