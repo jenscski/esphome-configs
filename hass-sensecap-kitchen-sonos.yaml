@@ -372,7 +372,8 @@ lvgl:
                   styles: style_btn
                   widgets:
                     - label:
-                        text_font: montserrat_34
+                        align: CENTER
+                        text_font: f_34
                         text: "\uf051" # forward-step
               - button:
                   styles: style_btn
