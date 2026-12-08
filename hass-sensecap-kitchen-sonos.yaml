@@ -301,14 +301,19 @@ lvgl:
               pad_row: 20px
             widgets:
               - button:
-                  styles: style_btn
                   id: button2
+                  styles: style_btn
                   widgets:
                     - image:
                         align: CENTER
                         src: img_nrk_p3_btn
               - button:
+                  id: button3
                   styles: style_btn
+                  widgets:
+                    - image:
+                        align: CENTER
+                        src: img_nrk_p1_btn
               - button:
                   styles: style_btn
               - button:
@@ -349,18 +354,6 @@ lvgl:
             widgets:
             - button:
 
-            - button:
-                id: button3
-                clip_corner: true
-                pad_all: 0
-                width: 72
-                height: 72
-                align: BOTTOM_MID
-                styles: background
-                widgets:
-                  - image:
-                      align: CENTER
-                      src: img_nrk_p1_btn
             - button:
                 id: button4
                 clip_corner: true
