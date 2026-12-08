@@ -366,7 +366,7 @@ lvgl:
               - button:
                   styles: style_btn
         - container:
-            hidden: true
+            #hidden: true
             widgets:
             - button:
                 id: button4
