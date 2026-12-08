@@ -131,7 +131,7 @@ binary_sensor:
     widget: button3
     name: 'NRK P1'
   - platform: lvgl
-    widget: button4
+    widget: button_prev
     name: 'Prev'
   - platform: lvgl
     widget: button5
@@ -349,7 +349,7 @@ lvgl:
               - button:
                   styles: style_btn
               - button:
-                  id: button4
+                  id: button_prev
                   styles: style_btn
                   widgets:
                     - label:
