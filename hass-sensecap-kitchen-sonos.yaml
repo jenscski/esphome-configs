@@ -302,6 +302,11 @@ lvgl:
             widgets:
               - button:
                   styles: style_btn
+                  id: button2
+                  widgets:
+                    - image:
+                        align: CENTER
+                        src: img_nrk_p3_btn
               - button:
                   styles: style_btn
               - button:
@@ -343,18 +348,7 @@ lvgl:
             hidden: true
             widgets:
             - button:
-                id: button2
-                clip_corner: true
-                pad_all: 0
-                width: 72
-                height: 72
-                align: BOTTOM_LEFT
-                x: 92
-                styles: background
-                widgets:
-                  - image:
-                      align: CENTER
-                      src: img_nrk_p3_btn
+
             - button:
                 id: button3
                 clip_corner: true
