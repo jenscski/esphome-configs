@@ -450,18 +450,6 @@ lvgl:
                   text_font: f_24
                   long_mode: SCROLL_CIRCULAR 
                   y: 70
-        - line:
-            hidden: true
-            width: 70%
-            height: 8
-            y: 131
-            bg_color: 0x00ff00
-            bg_opa: COVER
-            points:
-              - 0%, 50%
-              - 100%, 50%
-            line_width: 4
-            line_color: 0xff0000
         # Volume overlay
         - obj:
             id: volume_overlay
