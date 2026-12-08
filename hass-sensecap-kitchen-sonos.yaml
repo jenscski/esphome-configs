@@ -513,6 +513,7 @@ lvgl:
             max_value: 100
             value: 0
             bg_color: 0x00ff00
+            bg_opa: COVER
             indicator:
               bg_color: 0xff0000
 
