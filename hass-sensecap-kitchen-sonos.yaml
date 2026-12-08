@@ -134,7 +134,7 @@ binary_sensor:
     widget: button_prev
     name: 'Prev'
   - platform: lvgl
-    widget: button5
+    widget: button_next
     name: 'Mext'
   - platform: lvgl
     widget: button6
@@ -368,7 +368,7 @@ lvgl:
                         checked:
                           text_color: green
               - button:
-                  id: button5
+                  id: button_next
                   styles: style_btn
                   widgets:
                     - label:
