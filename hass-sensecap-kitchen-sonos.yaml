@@ -289,8 +289,6 @@ lvgl:
             y: -75
         - button:
             id: button1
-            width: 72
-            height: 72
             align: BOTTOM_LEFT
             styles:
               - background
