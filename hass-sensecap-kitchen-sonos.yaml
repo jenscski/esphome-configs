@@ -303,9 +303,7 @@ lvgl:
               pad_row: 20px
             widgets:
               - button:
-                  styles:
-                    - background
-                    - style_btn
+                  styles: style_btn
               - container:
                   width: 72
                   height: 72
