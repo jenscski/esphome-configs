@@ -300,11 +300,10 @@ lvgl:
               pad_column: 20px
               pad_row: 20px
             widgets:
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
+              - button:
+                  styles:
+                    - background
+                    - style_btn
               - container:
                   width: 72
                   height: 72
