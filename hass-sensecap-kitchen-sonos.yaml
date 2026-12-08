@@ -242,21 +242,23 @@ lvgl:
       height: 120
   top_layer:
     widgets:
-      - label:
-          id: lbl_clock
-          text: '--:--'
-          text_font: f_24
-          x: 20
-          y: 20
-      - label:
-          text: "\uF1EB"
-          id: lbl_hastatus
-          align: top_right
-          text_font: montserrat_24 
-          x: -20
-          y: 20
-          text_align: right
-          hidden: true
+      - obj:
+          widgets:
+          - label:
+              id: lbl_clock
+              text: '--:--'
+              text_font: f_24
+              x: 20
+              y: 20
+          - label:
+              text: "\uF1EB"
+              id: lbl_hastatus
+              align: top_right
+              text_font: montserrat_24 
+              x: -20
+              y: 20
+              text_align: right
+              hidden: true
   on_idle:
     - timeout: 30s
       then:
