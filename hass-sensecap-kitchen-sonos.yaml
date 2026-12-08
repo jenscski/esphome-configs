@@ -349,7 +349,13 @@ lvgl:
               - button:
                   styles: style_btn
               - button:
+                  id: button4
                   styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf048" # backward-step
               - button:
                   id: button1
                   styles: style_btn
@@ -362,16 +368,7 @@ lvgl:
                         checked:
                           text_color: green
               - button:
-                  id: button4
                   styles: style_btn
-                  widgets:
-                    - label:
-                        id: lbl_button4
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf048" # tree
-                        checked:
-                          text_color: gold
               - button:
                   styles: style_btn
         - container:
