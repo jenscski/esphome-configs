@@ -288,10 +288,14 @@ lvgl:
               - button:
                   id: button_nrk_p3
                   styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
                   widgets:
-                    - image:
+                    - label:
                         align: CENTER
-                        src: img_nrk_p3_btn
+                        text_font: montserrat_34
+                        text_color: 0xfb84c1
+                        text: "P3"
               - button:
                   id: button_nrk_p1
                   styles: style_btn
