@@ -10,6 +10,7 @@ substitutions:
       "\uf048", # backward-step
       "\uf051", # forward-step
       "\uf04b", # play
+      "\uF1EB", # WiFi
     ]
 
 packages:
