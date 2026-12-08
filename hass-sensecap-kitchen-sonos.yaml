@@ -362,22 +362,21 @@ lvgl:
                         checked:
                           text_color: green
               - button:
+                  id: button4
                   styles: style_btn
+                  widgets:
+                    - label:
+                        id: lbl_button4
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf048" # tree
+                        checked:
+                          text_color: gold
               - button:
                   styles: style_btn
         - container:
             #hidden: true
             widgets:
-            - button:
-                id: button4
-                widgets:
-                  - label:
-                      id: lbl_button4
-                      align: CENTER
-                      text_font: f_34
-                      text: "\uf048" # tree
-                      checked:
-                        text_color: gold
             - button:
                 id: button5
                 width: 72
