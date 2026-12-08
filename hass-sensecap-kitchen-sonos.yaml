@@ -324,8 +324,18 @@ lvgl:
                         text: "?"
               - button:
                   styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: montserrat_34
+                        text: "?"
               - button:
                   styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: montserrat_34
+                        text: "?"
               - button:
                   styles: style_btn
               - button:
