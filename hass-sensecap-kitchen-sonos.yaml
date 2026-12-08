@@ -332,6 +332,7 @@ lvgl:
                   styles: style_btn
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   id: button_prev
                   styles: style_btn
