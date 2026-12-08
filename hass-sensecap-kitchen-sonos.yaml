@@ -136,9 +136,6 @@ binary_sensor:
   - platform: lvgl
     widget: button_next
     name: 'Mext'
-  - platform: lvgl
-    widget: button8
-    name: '#8'
 
 text_sensor:
   - platform: homeassistant
@@ -303,7 +300,6 @@ lvgl:
                         align: CENTER
                         src: img_nrk_p1_btn
               - button:
-                  id: button8
                   styles: style_btn
                   widgets:
                     - label:
