@@ -225,7 +225,7 @@ lvgl:
   style_definitions:
     - id: page
       bg_opa: TRANSP
-      pad_top: 50
+      pad_top: 75
       pad_left: 20
       pad_right: 20
       pad_bottom: 20
