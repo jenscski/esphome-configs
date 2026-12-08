@@ -511,10 +511,10 @@ lvgl:
             min_value: 0
             max_value: 100
             value: 0
-            bg_color: 0x00ff00
+            bg_color: 0xcccccc
             bg_opa: COVER
             indicator:
-              bg_color: 0xff0000
+              bg_color: 0xffffff
 
 font:
   - file: gfonts://Montserrat@Medium
