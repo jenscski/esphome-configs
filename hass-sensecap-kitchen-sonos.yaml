@@ -301,8 +301,8 @@ lvgl:
               pad_row: 20px
             widgets:
               - container:
-                  width: 100%
-                  height: 100%
+                  width: 72
+                  height: 72
                   bg_opa: COVER
                   bg_color: 0xff0000
               - container:
