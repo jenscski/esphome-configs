@@ -301,6 +301,8 @@ lvgl:
                         src: img_nrk_p1_btn
               - button:
                   styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
                   widgets:
                     - label:
                         align: CENTER
