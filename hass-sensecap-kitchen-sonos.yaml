@@ -302,40 +302,34 @@ lvgl:
             widgets:
               - button:
                   styles: style_btn
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-                  grid_cell_column_pos: 0
-                  grid_cell_row_pos: 1
-              - container:
-                  width: 72
-                  height: 72
-                  bg_opa: COVER
-                  bg_color: 0xff0000
-                  grid_cell_column_pos: 0
-                  grid_cell_row_pos: 2
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
+              - button:
+                  styles: style_btn
         - container:
             hidden: true
             widgets:
