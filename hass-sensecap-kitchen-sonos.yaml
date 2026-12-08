@@ -326,6 +326,14 @@ lvgl:
                   styles: style_btn
               - button:
                   styles: style_btn
+                  widgets:
+                    - label:
+                        id: lbl_button1
+                        align: CENTER
+                        text_font: montserrat_34
+                        text: "\uf04b" # play
+                        checked:
+                          text_color: green
               - button:
                   styles: style_btn
               - button:
@@ -339,14 +347,6 @@ lvgl:
                 styles:
                   - background
                   - style_btn
-                widgets:
-                  - label:
-                      id: lbl_button1
-                      align: CENTER
-                      text_font: montserrat_34
-                      text: "\uf04b" # play
-                      checked:
-                        text_color: green
             - button:
                 id: button2
                 clip_corner: true
