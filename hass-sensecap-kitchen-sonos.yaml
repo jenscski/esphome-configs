@@ -290,6 +290,8 @@ lvgl:
         - container:
             align: BOTTOM_MID
             width: 100%
+            bg_opa: COVER
+            bg_color: 0x00ff00
             layout: # enable the GRID layout for the children widgets
               type: GRID # split the rows and the columns proportionally
               grid_columns: [FR(1), FR(1), FR(1)] # equal
