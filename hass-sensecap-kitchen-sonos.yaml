@@ -295,8 +295,8 @@ lvgl:
             bg_color: 0x00ff00
             layout: # enable the GRID layout for the children widgets
               type: GRID # split the rows and the columns proportionally
-              grid_columns: [FR(1), FR(1), FR(1)] # equal
-              grid_rows: [FR(10), FR(30), FR(30), FR(30)] # like percents
+              grid_columns: [FR(1), FR(1), FR(1), FR(1), FR(1)] # equal
+              grid_rows: [FR(1), FR(1), FR(1)] # like percents
               pad_column: 20px
               pad_row: 20px
             widgets:
@@ -310,6 +310,8 @@ lvgl:
                   height: 72
                   bg_opa: COVER
                   bg_color: 0xff0000
+                  grid_cell_column_pos: 0
+                  grid_cell_row_pos: 1
         - container:
             hidden: true
             widgets:
