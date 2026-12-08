@@ -243,6 +243,7 @@ lvgl:
   top_layer:
     widgets:
       - obj:
+          width: 100%
           widgets:
           - label:
               id: lbl_clock
