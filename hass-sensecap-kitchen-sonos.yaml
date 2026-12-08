@@ -245,6 +245,7 @@ lvgl:
   top_layer:
     widgets:
       - container:
+          id: header
           width: 100%
           widgets:
           - label:
