@@ -336,14 +336,19 @@ lvgl:
                         text: "?"
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   styles: style_btn
+                  hidden: true
               - button:
                   styles: style_btn
                   hidden: true
