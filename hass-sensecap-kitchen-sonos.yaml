@@ -294,12 +294,12 @@ lvgl:
               type: GRID # split the rows and the columns proportionally
               grid_columns: [FR(1), FR(1), FR(1)] # equal
               grid_rows: [FR(10), FR(30), FR(30), FR(30)] # like percents
-              pad_row: 6
-              pad_column: 8
+              pad_column: 20px
+              pad_row: 20px
             widgets:
               - container:
-                  width: 100%
-                  height: 100%
+                  width: 72
+                  height: 72
                   bg_opa: COVER
                   bg_color: 0xff0000
         - container:
