@@ -353,8 +353,6 @@ lvgl:
             hidden: true
             widgets:
             - button:
-
-            - button:
                 id: button4
                 clip_corner: true
                 pad_all: 0
