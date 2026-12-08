@@ -502,8 +502,9 @@ lvgl:
         - bar:
             id: ota_bar
             align: bottom_mid
-            width: 100%
+            width: 440
             height: 24
+            y: -20
             min_value: 0
             max_value: 100
             value: 0
