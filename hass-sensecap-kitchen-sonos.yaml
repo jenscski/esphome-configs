@@ -373,7 +373,7 @@ lvgl:
                   widgets:
                     - label:
                         text_font: montserrat_34
-                        text: "\uf051" # mdi-lightbulb-outline
+                        text: "\uf051" # forward-step
               - button:
                   styles: style_btn
         - container:
