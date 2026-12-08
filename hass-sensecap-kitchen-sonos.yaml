@@ -326,11 +326,7 @@ lvgl:
                         text: "P1+"
               - button:
                   styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "?"
+                  hidden: true
               - button:
                   styles: style_btn
                   hidden: true
