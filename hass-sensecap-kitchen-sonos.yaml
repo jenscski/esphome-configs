@@ -308,6 +308,8 @@ lvgl:
                         text: "?"
               - button:
                   styles: style_btn
+                  bg_color: 0x85e6d6
+                  
                   widgets:
                     - label:
                         align: CENTER
