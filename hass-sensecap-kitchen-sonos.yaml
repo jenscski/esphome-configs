@@ -368,26 +368,17 @@ lvgl:
                         checked:
                           text_color: green
               - button:
+                  id: button5
                   styles: style_btn
+                  widgets:
+                    - label:
+                        text_font: montserrat_34
+                        text: "\uf051" # mdi-lightbulb-outline
               - button:
                   styles: style_btn
         - container:
             #hidden: true
             widgets:
-            - button:
-                id: button5
-                width: 72
-                height: 72
-                align: BOTTOM_RIGHT
-                styles: background
-                widgets:
-                  - label:
-                      id: lbl_button5
-                      align: CENTER
-                      text_font: montserrat_34
-                      text: "\uf051" # mdi-lightbulb-outline
-                      checked:
-                        text_color: green
             - button:
                 id: button6
                 width: 72
