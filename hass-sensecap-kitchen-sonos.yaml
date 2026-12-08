@@ -315,7 +315,12 @@ lvgl:
                         align: CENTER
                         src: img_nrk_p1_btn
               - button:
+                  id: button8
                   styles: style_btn
+                  widgets:
+                    - image:
+                        align: CENTER
+                        src: img_nrk_p1_btn
               - button:
                   styles: style_btn
               - button:
@@ -405,19 +410,6 @@ lvgl:
                   - image:
                       align: CENTER
                       src: img_nrk_p3_btn
-            - button:
-                id: button8
-                clip_corner: true
-                pad_all: 0
-                width: 72
-                height: 72
-                align: BOTTOM_MID
-                styles: background
-                y: -92
-                widgets:
-                  - image:
-                      align: CENTER
-                      src: img_nrk_p1_btn
             - button:
                 id: button9
                 clip_corner: true
