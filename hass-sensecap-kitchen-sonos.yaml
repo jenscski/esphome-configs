@@ -3,7 +3,6 @@ substitutions:
   friendly_name: "SenseCAP Kitchen Sonos"
   comment: Seeed SenseCap D1 Indicator
   glyphs: [
-      "\uf001", # Music
       "\uf6a9", # volume-xmark
       "\uf026", # volume-off
       "\uf027", # volume-low
