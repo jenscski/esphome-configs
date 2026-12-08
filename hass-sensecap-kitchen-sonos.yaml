@@ -125,10 +125,10 @@ binary_sensor:
     widget: button1
     name: 'Play⁄Pause'
   - platform: lvgl
-    widget: button2
+    widget: button_nrk_p3
     name: 'NRK P3'
   - platform: lvgl
-    widget: button3
+    widget: button_nrk_p1
     name: 'NRK P1'
   - platform: lvgl
     widget: button_prev
@@ -286,14 +286,14 @@ lvgl:
               pad_row: 20px
             widgets:
               - button:
-                  id: button2
+                  id: button_nrk_p3
                   styles: style_btn
                   widgets:
                     - image:
                         align: CENTER
                         src: img_nrk_p3_btn
               - button:
-                  id: button3
+                  id: button_nrk_p1
                   styles: style_btn
                   widgets:
                     - image:
