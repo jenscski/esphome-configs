@@ -81,6 +81,8 @@ time:
         then:
           - script.execute: time_update
 
+http_request:
+            
 script:
   - id: time_update
     then:
