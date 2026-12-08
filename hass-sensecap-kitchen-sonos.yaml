@@ -273,7 +273,7 @@ lvgl:
             text: ''
             text_font: f_44b
             align: TOP_MID
-            y: -75
+            y: -65
         - container:
             align: BOTTOM_MID
             width: 100%
