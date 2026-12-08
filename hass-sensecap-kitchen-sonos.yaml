@@ -137,20 +137,8 @@ binary_sensor:
     widget: button_next
     name: 'Mext'
   - platform: lvgl
-    widget: button6
-    name: '#6'
-  - platform: lvgl
-    widget: button7
-    name: '#7'
-  - platform: lvgl
     widget: button8
     name: '#8'
-  - platform: lvgl
-    widget: button9
-    name: '#9'
-  - platform: lvgl
-    widget: button10
-    name: '#10'
 
 text_sensor:
   - platform: homeassistant
@@ -377,71 +365,6 @@ lvgl:
                         text: "\uf051" # forward-step
               - button:
                   styles: style_btn
-        - container:
-            hidden: true
-            widgets:
-            - button:
-                id: button6
-                width: 72
-                height: 72
-                align: BOTTOM_LEFT
-                styles: background
-                y: -92
-                widgets:
-                  - label:
-                      id: lbl_button6
-                      align: CENTER
-                      text_font: montserrat_34
-                      text: "\uF001" # Music
-                      checked:
-                        text_color: green
-            - button:
-                id: button7
-                clip_corner: true
-                pad_all: 0
-                width: 72
-                height: 72
-                align: BOTTOM_LEFT
-                x: 92
-                styles: background
-                y: -92
-                widgets:
-                  - image:
-                      align: CENTER
-                      src: img_nrk_p3_btn
-            - button:
-                id: button9
-                clip_corner: true
-                pad_all: 0
-                width: 72
-                height: 72
-                styles: background
-                y: -92
-                align: BOTTOM_MID
-                x: 92
-                widgets:
-                  - label:
-                      id: lbl_button9
-                      align: CENTER
-                      text_font: f_34
-                      text: "\uf048" # tree
-                      checked:
-                        text_color: gold
-            - button:
-                id: button10
-                width: 72
-                height: 72
-                align: BOTTOM_RIGHT
-                styles: background
-                y: -92
-                widgets:
-                  - label:
-                      id: lbl_button10
-                      align: CENTER
-                      text_font: montserrat_34
-                      text: "\uf051" # mdi-lightbulb-outline
-                      checked:
-                        text_color: green
         - obj:
             height: SIZE_CONTENT
             width: 100%
