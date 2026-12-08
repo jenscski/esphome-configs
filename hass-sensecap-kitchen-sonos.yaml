@@ -318,9 +318,11 @@ lvgl:
                   id: button8
                   styles: style_btn
                   widgets:
-                    - image:
+                    - label:
+                        id: lbl_button8
                         align: CENTER
-                        src: img_nrk_p1_btn
+                        text_font: montserrat_34
+                        text: "?"
               - button:
                   styles: style_btn
               - button:
