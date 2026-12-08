@@ -310,6 +310,26 @@ lvgl:
                   height: 72
                   bg_opa: COVER
                   bg_color: 0xff0000
+              - container:
+                  width: 72
+                  height: 72
+                  bg_opa: COVER
+                  bg_color: 0xff0000
+              - container:
+                  width: 72
+                  height: 72
+                  bg_opa: COVER
+                  bg_color: 0xff0000
+              - container:
+                  width: 72
+                  height: 72
+                  bg_opa: COVER
+                  bg_color: 0xff0000
+              - container:
+                  width: 72
+                  height: 72
+                  bg_opa: COVER
+                  bg_color: 0xff0000
                   grid_cell_column_pos: 0
                   grid_cell_row_pos: 1
         - container:
