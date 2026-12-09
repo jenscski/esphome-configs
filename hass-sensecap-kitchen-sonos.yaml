@@ -329,7 +329,14 @@ lvgl:
                         text_font: f_34
                         text_color: 0x85e6d6
                         text: "P1+"
-
+              - button:
+                  id: button_vol_up
+                  styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf028" # volume-high
               # row2
               - button:
                   id: button_vol_down
@@ -339,14 +346,10 @@ lvgl:
                         align: CENTER
                         text_font: f_34
                         text: "\uf027" # volume-low
-              - button:
-                  id: button_vol_up
+
+              - button: # empty
                   styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf028" # volume-high
+                  hidden: true 
               - button:
                   id: button_vol_mute
                   styles: style_btn
