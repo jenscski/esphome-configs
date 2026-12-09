@@ -207,8 +207,8 @@ lvgl:
       border_opa: COVER
       border_width: 1
       border_color: 0x666666
-#    label:
-#      text_color: 0xffffff
+    label:
+      text_color: 0xffffff
   style_definitions:
     - id: page
       bg_opa: TRANSP
