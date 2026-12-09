@@ -277,6 +277,7 @@ lvgl:
               pad_column: 20px
               pad_row: 20px
             widgets:
+              # row 1
               - button:
                   id: button_nrk_p3
                   styles: style_btn
@@ -324,6 +325,7 @@ lvgl:
               - button:
                   styles: style_btn
                   hidden: true
+              # row2
               - button:
                   styles: style_btn
                   hidden: true
@@ -339,6 +341,7 @@ lvgl:
               - button:
                   styles: style_btn
                   hidden: true
+              # row 3
               - button:
                   styles: style_btn
                   hidden: true
