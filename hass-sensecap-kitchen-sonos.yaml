@@ -346,7 +346,6 @@ lvgl:
                         align: CENTER
                         text_font: f_34
                         text: "\uf027" # volume-low
-
               - button: # empty
                   styles: style_btn
                   hidden: true 
