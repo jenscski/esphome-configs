@@ -361,9 +361,9 @@ lvgl:
                         id: lbl_button_play_pause
                         align: CENTER
                         text_font: f_34
-                        text: "\uf04b" # play
                         checked:
                           text_color: green
+                        text: "\uf04b" # play
               - button:
                   id: button_next
                   styles: style_btn
