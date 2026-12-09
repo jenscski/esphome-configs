@@ -335,7 +335,11 @@ lvgl:
                         text: "\uf027" # volume-low
               - button:
                   styles: style_btn
-                  hidden: true
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf028" # volume-high
               - button:
                   styles: style_btn
                   hidden: true
