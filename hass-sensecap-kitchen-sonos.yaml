@@ -322,9 +322,9 @@ lvgl:
                         text_font: f_34
                         text_color: 0x85e6d6
                         text: "P1+"
-              - button:
+              - button: # empty
                   styles: style_btn
-                  hidden: true
+                  hidden: true 
               # row2
               - button:
                   styles: style_btn
