@@ -332,7 +332,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text_font: f_34
-                        text: "\uf027"
+                        text: "\uf027" # volume-low
               - button:
                   styles: style_btn
                   hidden: true
@@ -356,7 +356,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text_font: f_34
-                        text: "\uf048" # volume-low
+                        text: "\uf048" # backward-step
               - button:
                   id: button_play_pause
                   styles: style_btn
