@@ -68,6 +68,7 @@ ota:
             format: "Update failed (error %u)"
             args: [x]
       - lambda: id(my_lvgl).loop();
+
 time:
   - platform: homeassistant
     id: !extend hass_time
