@@ -135,8 +135,8 @@ binary_sensor:
     widget: button_nrk_p1_plus
     name: "NRK P1+"
   - platform: lvgl
-    widget: button_prev
-    name: 'Prev'
+    widget: button_previous
+    name: 'Previous'
   - platform: lvgl
     widget: button_next
     name: 'Next'
@@ -346,7 +346,7 @@ lvgl:
                   styles: style_btn
                   hidden: true
               - button:
-                  id: button_prev
+                  id: button_previous
                   styles: style_btn
                   widgets:
                     - label:
