@@ -146,6 +146,9 @@ binary_sensor:
   - platform: lvgl
     widget: button_vol_down
     name: 'Volume down'
+  - platform: lvgl
+    widget: button_vol_mute
+    name: 'Volume mute'
 text_sensor:
   - platform: homeassistant
     id: media_player_kjokken
