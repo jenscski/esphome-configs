@@ -328,7 +328,11 @@ lvgl:
               # row2
               - button:
                   styles: style_btn
-                  hidden: true
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf027"
               - button:
                   styles: style_btn
                   hidden: true
