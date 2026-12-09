@@ -140,7 +140,12 @@ binary_sensor:
   - platform: lvgl
     widget: button_next
     name: 'Next'
-
+  - platform: lvgl
+    widget: button_vol_up
+    name: 'Volume up'
+  - platform: lvgl
+    widget: button_vol_down
+    name: 'Volume down'
 text_sensor:
   - platform: homeassistant
     id: media_player_kjokken
@@ -327,6 +332,7 @@ lvgl:
                   hidden: true 
               # row2
               - button:
+                  id: button_vol_down
                   styles: style_btn
                   widgets:
                     - label:
@@ -334,6 +340,7 @@ lvgl:
                         text_font: f_34
                         text: "\uf027" # volume-low
               - button:
+                  id: button_vol_up
                   styles: style_btn
                   widgets:
                     - label:
