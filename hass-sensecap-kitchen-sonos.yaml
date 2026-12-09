@@ -139,7 +139,7 @@ binary_sensor:
     name: 'Prev'
   - platform: lvgl
     widget: button_next
-    name: 'Mext'
+    name: 'Next'
 
 text_sensor:
   - platform: homeassistant
