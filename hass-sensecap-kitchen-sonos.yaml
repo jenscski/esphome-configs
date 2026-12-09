@@ -285,17 +285,6 @@ lvgl:
               pad_row: 20px
             widgets:
               # row 1
-              - button: # P3
-                  id: button_nrk_p3
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0xffe100
-                        text: "P3"
               - button: # P1
                   id: button_nrk_p1
                   styles: style_btn
@@ -307,17 +296,6 @@ lvgl:
                         text_font: f_34
                         text_color: 0x8bb5eb
                         text: "P1"
-              - button: #P2
-                  id: button_nrk_p2
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0xfb84c1
-                        text: "P2"
               - button: # P1+
                   id: button_nrk_p1_plus
                   styles: style_btn
@@ -329,6 +307,28 @@ lvgl:
                         text_font: f_34
                         text_color: 0x85e6d6
                         text: "P1+"
+              - button: #P2
+                  id: button_nrk_p2
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0xfb84c1
+                        text: "P2"
+              - button: # P3
+                  id: button_nrk_p3
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0xffe100
+                        text: "P3"
               - button:
                   id: button_vol_up
                   styles: style_btn
