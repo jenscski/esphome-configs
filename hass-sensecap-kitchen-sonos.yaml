@@ -348,8 +348,13 @@ lvgl:
                         text_font: f_34
                         text: "\uf028" # volume-high
               - button:
+                  id: button_vol_mute
                   styles: style_btn
-                  hidden: true
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf026" # volume-off
               - button:
                   styles: style_btn
                   hidden: true
