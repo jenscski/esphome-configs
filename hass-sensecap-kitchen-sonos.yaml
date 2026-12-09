@@ -186,7 +186,6 @@ lvgl:
       - image:
           align: CENTER
           src: img_bg
-          opa: 75%
   theme:
     button:
       bg_opa: COVER
