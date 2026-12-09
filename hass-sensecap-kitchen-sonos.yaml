@@ -342,13 +342,8 @@ lvgl:
                   styles: style_btn
                   hidden: true 
               - button:
-                  id: button_vol_mute
                   styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf6a9" # volume-xmark
+                  hidden: true
               - button:
                   styles: style_btn
                   hidden: true
@@ -395,8 +390,13 @@ lvgl:
                         text_font: f_34
                         text: "\uf051" # forward-step
               - button:
+                  id: button_vol_mute
                   styles: style_btn
-                  hidden: true
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf6a9" # volume-xmark
         - obj:
             height: SIZE_CONTENT
             width: 100%
