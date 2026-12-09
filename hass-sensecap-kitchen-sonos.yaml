@@ -129,6 +129,9 @@ binary_sensor:
     widget: button_nrk_p1
     name: 'NRK P1'
   - platform: lvgl
+    widget: button_nrk_p2
+    name: "NRK P2"
+  - platform: lvgl
     widget: button_prev
     name: 'Prev'
   - platform: lvgl
