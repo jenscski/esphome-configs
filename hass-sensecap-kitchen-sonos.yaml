@@ -4,7 +4,6 @@ substitutions:
   comment: Seeed SenseCap D1 Indicator
   glyphs: [
       "\uf6a9", # volume-xmark
-      "\uf026", # volume-off
       "\uf027", # volume-low
       "\uf028", # volume-high
       "\uf048", # backward-step
@@ -357,7 +356,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text_font: f_34
-                        text: "\uf026" # volume-off
+                        text: "\f6a9" # volume-off
               - button:
                   styles: style_btn
                   hidden: true
