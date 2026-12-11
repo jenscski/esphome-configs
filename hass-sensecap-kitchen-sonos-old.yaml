@@ -1,6 +1,6 @@
 substitutions:
-  name: hass-sensecap-kitchen-sonos
-  friendly_name: "SenseCAP Kitchen Sonos"
+  name: hass-sensecap-kitchen-sonos-old
+  friendly_name: "SenseCAP Kitchen Sonos Old"
   comment: Seeed SenseCap D1 Indicator
   glyphs: [
       "\uf6a9", # volume-xmark
