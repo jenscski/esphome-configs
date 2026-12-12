@@ -207,7 +207,7 @@ text_sensor:
             text:
               format: "%s"
               args:
-                - 'id(speaker_muted) ? "X" : "M"'
+                - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
 
 # ============================================
 # LVGL INTERFACE
