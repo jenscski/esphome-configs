@@ -248,8 +248,8 @@ lvgl:
     - id: style_btn
       clip_corner: true
       pad_all: 0
-      width: 72
-      height: 72
+      width: 60
+      height: 60
       bg_opa: 35%
       bg_color: 0x000000
       
