@@ -315,7 +315,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text: "|<"
+                  text: "\uf048"
                   text_font: montserrat_28
 
             on_click:
