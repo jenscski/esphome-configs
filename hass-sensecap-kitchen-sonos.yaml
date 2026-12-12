@@ -461,7 +461,7 @@ lvgl:
               - label:
                   id: mute_icon
                   align: CENTER
-                  text: "\uf6a9"
+                  text: "\uf028"
                   text_font: f_24
 
             on_click:
