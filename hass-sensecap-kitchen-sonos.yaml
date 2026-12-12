@@ -321,11 +321,13 @@ lvgl:
             x: 20
             y: 86
             width: 440
-            height: 30
+            height: SIZE_CONTENT
             text: ""
             text_font: f_20
             text_color: 0xD0D8DF
             long_mode: SCROLL_CIRCULAR
+            bg_color: 0xff0000
+            bg_opa: COVER
 
         # Album
         - label:
