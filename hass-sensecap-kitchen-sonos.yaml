@@ -574,7 +574,7 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_20
+                        text_font: f_28
                         text: "\uf028" # volume-high
 
     - id: ota_page
