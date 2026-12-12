@@ -198,7 +198,6 @@ text_sensor:
     id: mute_state
     entity_id: ${speaker_entity}
     attribute: is_volume_muted
-
     on_value:
       then:
         - lambda: |-
