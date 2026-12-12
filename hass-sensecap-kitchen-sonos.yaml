@@ -197,6 +197,11 @@ sensor:
 
 lvgl:
   id: my_lvgl
+  
+  # Default styling
+  bg_color: 0x101820
+  text_color: 0xFFFFFF
+
   theme:
     button:
       bg_opa: COVER
