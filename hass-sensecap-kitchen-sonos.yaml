@@ -205,7 +205,7 @@ text_sensor:
         - lvgl.label.update:
             id: mute_icon
             text: !lambda |-
-              return id(speaker_muted) ? "X" : "M";
+              return {id(speaker_muted) ? "X" : "M";}
 
 # ============================================
 # LVGL INTERFACE
