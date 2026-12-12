@@ -244,6 +244,15 @@ lvgl:
       border_width: 2
       border_color: 0x344452
       pad_all: 0
+
+    - id: style_btn
+      clip_corner: true
+      pad_all: 0
+      width: 72
+      height: 72
+      bg_opa: 35%
+      bg_color: 0x000000
+      
   top_layer:
     widgets:
       - container:
@@ -506,7 +515,70 @@ lvgl:
             text: "RADIO PRESETS"
             text_font: f_18
             text_color: 0xAABBCD
-
+        - container:
+            align: BOTTOM_MID
+            width: 100%
+            height: 256
+            layout: # enable the GRID layout for the children widgets
+              type: GRID # split the rows and the columns proportionally
+              grid_columns: [FR(1), FR(1), FR(1), FR(1), FR(1)] # equal
+              grid_rows: [FR(1), FR(1), FR(1)] # like percents
+              pad_column: 20px
+              pad_row: 20px
+            widgets:
+              # row 1
+              - button: # P1
+                  id: button_nrk_p1
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0x8bb5eb
+                        text: "P1"
+              - button: # P1+
+                  id: button_nrk_p1_plus
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0x85e6d6
+                        text: "P1+"
+              - button: #P2
+                  id: button_nrk_p2
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0xfb84c1
+                        text: "P2"
+              - button: # P3
+                  id: button_nrk_p3
+                  styles: style_btn
+                  bg_color: 0x0a2343
+                  bg_opa: COVER
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text_color: 0xffe100
+                        text: "P3"
+              - button:
+                  id: button_vol_up
+                  styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_34
+                        text: "\uf028" # volume-high
         # NRK P1
         - button:
             x: 20
@@ -645,6 +717,14 @@ font:
     size: 36
     bpp: 4
     id: f_36
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 34
+    bpp: 4
+    id: f_34
     glyphsets: GF_Latin_Core
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
