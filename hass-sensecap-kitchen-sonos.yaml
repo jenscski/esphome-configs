@@ -187,7 +187,7 @@ text_sensor:
     on_value:
       then:
         - lvgl.label.update:
-            id: textarea_id_3
+            id: album_label
             text: !lambda 'return x.empty() ? "" : x;'
 sensor:
   - platform: homeassistant
