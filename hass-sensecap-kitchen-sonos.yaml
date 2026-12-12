@@ -195,20 +195,6 @@ sensor:
     entity_id: media_player.kjokken
     attribute: volume_level
 
-text:
-  - platform: lvgl
-    name: "Textarea 1 text"
-    widget: textarea_id_1
-    mode: text
-  - platform: lvgl
-    name: "Textarea 2 text"
-    widget: textarea_id_2
-    mode: text
-  - platform: lvgl
-    name: "Textarea 3 text"
-    widget: textarea_id_3
-    mode: text
-
 image:
   - platform: file
     file: images/bg_jul.jpg
