@@ -606,6 +606,7 @@ lvgl:
         - button:
             x: 170
             y: 405
+            hidden: true
             width: 140
             height: 60
             styles: preset_button
