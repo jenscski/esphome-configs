@@ -201,7 +201,7 @@ text_sensor:
     on_value:
       then:
         - lambda: |-
-            id(speaker_muted) = (x == "true");
+            id(speaker_muted) = (x == "on");
         - lvgl.label.update:
             id: mute_icon
             text:
