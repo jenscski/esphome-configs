@@ -275,7 +275,7 @@ lvgl:
             text: "Not playing"
             text_font: montserrat_28
             text_color: 0xFFFFFF
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
 
         # Artist
         - label:
@@ -287,7 +287,7 @@ lvgl:
             text: ""
             text_font: montserrat_20
             text_color: 0xD0D8DF
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
 
         # Album
         - label:
@@ -299,7 +299,7 @@ lvgl:
             text: ""
             text_font: montserrat_16
             text_color: 0x8899AA
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
 
         # ====================================
         # PLAYBACK CONTROLS
