@@ -252,6 +252,8 @@ lvgl:
       height: 60
       bg_opa: 35%
       bg_color: 0x000000
+      shadow_width: 0
+      shadow_opa: TRANSP
       
   top_layer:
     widgets:
