@@ -140,6 +140,15 @@ sensor:
               format: "%.0f%%"
               args:
                 - 'x * 100.0f'
+  - platform: homeassistant
+    id: media_position
+    entity_id: ${speaker_entity}
+    attribute: media_position
+
+  - platform: homeassistant
+    id: media_duration
+    entity_id: ${speaker_entity}
+    attribute: media_duration
 # ============================================
 # GLOBAL STATE
 # ============================================
