@@ -584,68 +584,7 @@ lvgl:
                         align: CENTER
                         text_font: f_18
                         text: "\uf028" # volume-high
-        # NRK P1
-        - button:
-            x: 20
-            y: 405
-            hidden: true
-            width: 140
-            height: 60
-            styles: preset_button
 
-            widgets:
-              - label:
-                  align: CENTER
-                  text: "NRK P1"
-                  text_font: f_18
-
-            on_click:
-              - homeassistant.action:
-                  action: script.turn_on
-                  data:
-                    entity_id: script.radio_nrk_p1
-
-        # P4
-        - button:
-            x: 170
-            y: 405
-            hidden: true
-            width: 140
-            height: 60
-            styles: preset_button
-
-            widgets:
-              - label:
-                  align: CENTER
-                  text: "P4"
-                  text_font: f_18
-
-            on_click:
-              - homeassistant.action:
-                  action: script.turn_on
-                  data:
-                    entity_id: script.radio_p4
-
-        # Radio Norge
-        - button:
-            x: 320
-            y: 405
-            hidden: true
-            width: 140
-            height: 60
-            styles: preset_button
-
-            widgets:
-              - label:
-                  align: CENTER
-                  text: "Radio Norge"
-                  text_font: f_14
-
-            on_click:
-              - homeassistant.action:
-                  action: script.turn_on
-                  data:
-                    entity_id: script.radio_norge
     - id: ota_page
       skip: true
       bg_color: 0x000000
