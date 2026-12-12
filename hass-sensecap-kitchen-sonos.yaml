@@ -195,20 +195,8 @@ sensor:
     entity_id: ${speaker_entity}
     attribute: volume_level
 
-image:
-  - platform: file
-    file: images/bg_jul.jpg
-    #file: images/bg_autumn_480x480.jpg
-    id: img_bg
-    type: RGB565
-
 lvgl:
   id: my_lvgl
-  bottom_layer:
-    widgets:
-      - image:
-          align: CENTER
-          src: img_bg
   theme:
     button:
       bg_opa: COVER
