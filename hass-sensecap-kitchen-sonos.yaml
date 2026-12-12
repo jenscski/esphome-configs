@@ -252,14 +252,6 @@ lvgl:
       shadow_width: 0
       pad_all: 0
 
-    - id: preset_button
-      bg_color: 0x19232D
-      bg_opa: COVER
-      radius: 12
-      border_width: 2
-      border_color: 0x344452
-      pad_all: 0
-
     - id: style_btn
       clip_corner: true
       pad_all: 0
