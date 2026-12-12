@@ -183,12 +183,14 @@ text_sensor:
   - platform: homeassistant
     id: playback_state
     entity_id: ${speaker_entity}
-#    on_value:
-#      then:
-#        - lvgl.label.update:
-#            id: play_pause_icon
-#            text: !lambda |-
-#              return {x == "playing" ? "II" : ">"};
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: play_pause_icon
+            text:
+              format: "%s"
+              args:
+                - 'x == "playing" ? "II" : ">"'
 
   # Mute state
   - platform: homeassistant
