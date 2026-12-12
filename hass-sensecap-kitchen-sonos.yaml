@@ -77,7 +77,7 @@ http_request:
 online_image:
   id: my_online_image
   format: AUTO
-  type: RGB565 
+  type: RGB565
   url: 'http://192.168.2.10:8123/api/media_player_proxy/media_player.kjokken?token=4c6fb7b4549b9d05bda0ee6fbadbf12ace17660724adb4c07ae5258dda0fbf59&cache=1cce75cc23de0ff6'
 
 uart:
