@@ -258,6 +258,7 @@ lvgl:
               x: -20
               y: 20
               text_align: right
+              text_color: 0xffffff
               hidden: true
   pages:
 
