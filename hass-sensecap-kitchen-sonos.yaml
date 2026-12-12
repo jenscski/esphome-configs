@@ -192,7 +192,7 @@ text_sensor:
         - lvgl.label.update:
             id: album_label
             text: !lambda |-
-              return x.empty() ? "" : x;
+              return x.empty() || x == "None" ? "" : x;
 
   # Playback state
   - platform: homeassistant
