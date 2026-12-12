@@ -307,11 +307,13 @@ lvgl:
             x: 20
             y: 39
             width: 440
-            height: 42
+            height: SIZE_CONTENT
             text: "Not playing"
             text_font: f_28
             text_color: 0xFFFFFF
             long_mode: SCROLL_CIRCULAR
+            bg_color: 0xff0000
+            bg_opa: COVER
 
         # Artist
         - label:
