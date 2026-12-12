@@ -19,21 +19,22 @@ packages:
 
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
-  on_client_connected:
-    - lvgl.widget.show: lbl_hastatus
-  on_client_disconnected:
-    then:
-      - if:
-          condition:
-            not:
-              api.connected:
-          then:
-            - lvgl.widget.hide: lbl_hastatus
+#  on_client_connected:
+#    - lvgl.widget.show: lbl_hastatus
+#  on_client_disconnected:
+#    then:
+#      - if:
+#          condition:
+#            not:
+#              api.connected:
+#          then:
+#            - lvgl.widget.hide: lbl_hastatus
+
 ota:
   - platform: esphome
     # Keep your existing OTA password or encryption settings here.
     on_begin:
-      - lvgl.widget.hide: header
+#      - lvgl.widget.hide: header
       - lvgl.page.show:
           id: ota_page
           animation: NONE
@@ -70,30 +71,8 @@ ota:
             args: [x]
       - lambda: id(my_lvgl).loop();
 
-time:
-  - platform: homeassistant
-    id: !extend hass_time
-    on_time_sync:
-      - script.execute: time_update
-    on_time:
-      - minutes: '*'
-        seconds: 0
-        then:
-          - script.execute: time_update
-
 http_request:
             
-script:
-  - id: time_update
-    then:
-      - lvgl.label.update:
-          id: lbl_clock
-          text: !lambda |-
-            return id(hass_time).now().strftime("%H:%M").c_str();
-      - lvgl.label.update:
-          id: lbl_main_page_title
-          text: !lambda |-
-            return id(hass_time).now().strftime("%d.%m.%Y").c_str();
 uart:
   - id: rp2040_serial
     tx_pin: GPIO20
@@ -120,167 +99,164 @@ binary_sensor:
       mode:
         input: true
         pullup: true
-  - platform: lvgl
-    widget: button_play_pause
-    name: 'Play⁄Pause'
-  - platform: lvgl
-    widget: button_nrk_p3
-    name: 'NRK P3'
-  - platform: lvgl
-    widget: button_nrk_p1
-    name: 'NRK P1'
-  - platform: lvgl
-    widget: button_nrk_p2
-    name: "NRK P2"
-  - platform: lvgl
-    widget: button_nrk_p1_plus
-    name: "NRK P1+"
-  - platform: lvgl
-    widget: button_previous
-    name: 'Previous'
-  - platform: lvgl
-    widget: button_next
-    name: 'Next'
-  - platform: lvgl
-    widget: button_vol_up
-    name: 'Volume up'
-  - platform: lvgl
-    widget: button_vol_down
-    name: 'Volume down'
-  - platform: lvgl
-    widget: button_vol_mute
-    name: 'Volume mute'
-text_sensor:
+
+# ============================================
+# HOME ASSISTANT SENSORS
+# ============================================
+
+sensor:
+  # Speaker volume (0.0 - 1.0)
   - platform: homeassistant
-    id: media_player_kjokken
-    entity_id: media_player.kjokken
-    internal: true
+    id: speaker_volume
+    entity_id: ${speaker_entity}
+    attribute: volume_level
+
     on_value:
-      - lvgl.label.update:
-          id: lbl_button_play_pause
-          state:
-            checked: !lambda return x == "playing";
+      then:
+        - lvgl.bar.update:
+            id: volume_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
+
+        - lvgl.label.update:
+            id: volume_label
+            text:
+              format: "%.0f%%"
+              args:
+                - 'x * 100.0f'
+# ============================================
+# GLOBAL STATE
+# ============================================
+
+globals:
+  - id: speaker_muted
+    type: bool
+    restore_value: no
+    initial_value: 'false'
+
+# ============================================
+# MUSIC METADATA
+# ============================================
+
+text_sensor:
+
+  # Song title
   - platform: homeassistant
     id: media_title
     entity_id: ${speaker_entity}
     attribute: media_title
+
     on_value:
       then:
         - lvgl.label.update:
             id: song_label
-            text: !lambda 'return x.empty() ? "Not playing" : x;'
+            text: !lambda |-
+              return x.empty() ? "Not playing" : x;
 
+  # Artist
   - platform: homeassistant
     id: media_artist
     entity_id: ${speaker_entity}
     attribute: media_artist
+
     on_value:
       then:
         - lvgl.label.update:
             id: artist_label
-            text: !lambda 'return x.empty() ? "" : x;'
+            text: !lambda |-
+              return x.empty() ? "" : x;
 
+  # Album
   - platform: homeassistant
     id: media_album
     entity_id: ${speaker_entity}
     attribute: media_album_name
+
     on_value:
       then:
         - lvgl.label.update:
             id: album_label
-            text: !lambda 'return x.empty() ? "" : x;'
-sensor:
+            text: !lambda |-
+              return x.empty() ? "" : x;
+
+  # Playback state
   - platform: homeassistant
-    id: media_player_volume
+    id: playback_state
     entity_id: ${speaker_entity}
-    attribute: volume_level
+
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: play_pause_icon
+            text: !lambda |-
+              return x == "playing" ? "II" : ">";
+
+  # Mute state
+  - platform: homeassistant
+    id: mute_state
+    entity_id: ${speaker_entity}
+    attribute: is_volume_muted
+
+    on_value:
+      then:
+        - lambda: |-
+            id(speaker_muted) = (x == "true");
+
+        - lvgl.label.update:
+            id: mute_icon
+            text: !lambda |-
+              return id(speaker_muted) ? "X" : "M";
+
+# ============================================
+# LVGL INTERFACE
+# ============================================
 
 lvgl:
   id: my_lvgl
-  
-  # Default styling
+
   bg_color: 0x101820
   text_color: 0xFFFFFF
 
-  theme:
-    button:
-      bg_opa: COVER
-      bg_color: 0x444444
-      shadow_width: 0
-      border_opa: COVER
-      border_width: 1
-      border_color: 0x666666
-    obj:
-      bg_opa: 35%
-      bg_color: 0x00000
-      border_opa: COVER
-      border_width: 1
-      border_color: 0x666666
-    label:
-      text_color: 0xffffff
   style_definitions:
-    - id: page
-      bg_opa: TRANSP
-      pad_top: 65
-      pad_left: 20
-      pad_right: 20
-      pad_bottom: 20
-    - id: pagebg
-      pad_top: -100
-      pad_left: -20
-      pad_right: -20
-      pad_bottom: -20
-    - id: background
-      bg_opa: 35%
-      bg_color: 0x000000
-    - id: style_btn
-      clip_corner: true
+
+    - id: dark_button
+      bg_color: 0x222D38
+      bg_opa: COVER
+      radius: 14
+      border_width: 0
+      shadow_width: 0
       pad_all: 0
-      width: 72
-      height: 72
-      bg_opa: 35%
-      bg_color: 0x000000
-    - id: info_box
-      width: 210
-      height: 120
-  top_layer:
-    widgets:
-      - container:
-          id: header
-          width: 100%
-          widgets:
-          - label:
-              id: lbl_clock
-              text: '--:--'
-              text_font: f_24
-              x: 20
-              y: 20
-          - label:
-              text: "\uF1EB"
-              id: lbl_hastatus
-              align: top_right
-              text_font: f_24 
-              x: -20
-              y: 20
-              text_align: right
-              hidden: true
-  on_idle:
-    - timeout: 30s
-      then:
-        - lvgl.page.show: main_page
+
+    - id: accent_button
+      bg_color: 0x20CFC7
+      bg_opa: COVER
+      radius: 14
+      border_width: 0
+      shadow_width: 0
+      pad_all: 0
+
+    - id: preset_button
+      bg_color: 0x19232D
+      bg_opa: COVER
+      radius: 12
+      border_width: 2
+      border_color: 0x344452
+      pad_all: 0
+
   pages:
+
     - id: main_page
       bg_color: 0x101820
       bg_opa: COVER
       pad_all: 0
       scrollable: false
-      styles: page
-      on_swipe_left:
-        - lvgl.page.next:
-      on_swipe_right:
-        - lvgl.page.previous:
+
       widgets:
+
+        # ====================================
         # NOW PLAYING
+        # ====================================
+
         - label:
             x: 20
             y: 12
@@ -288,8 +264,8 @@ lvgl:
             text: "NOW PLAYING"
             text_font: montserrat_14
             text_color: 0x20CFC7
-        
-        # Song title
+
+        # Song
         - label:
             id: song_label
             x: 20
@@ -300,7 +276,7 @@ lvgl:
             text_font: montserrat_28
             text_color: 0xFFFFFF
             long_mode: DOT
-        
+
         # Artist
         - label:
             id: artist_label
@@ -312,7 +288,7 @@ lvgl:
             text_font: montserrat_20
             text_color: 0xD0D8DF
             long_mode: DOT
-        
+
         # Album
         - label:
             id: album_label
@@ -324,195 +300,255 @@ lvgl:
             text_font: montserrat_16
             text_color: 0x8899AA
             long_mode: DOT
-    - id: lakjdsf
-      widgets:
-        - label:
-            id: lbl_main_page_title
-            text: ''
-            text_font: f_44b
-            align: TOP_MID
-            y: -65
-        - container:
-            align: BOTTOM_MID
-            width: 100%
-            height: 256
-            layout: # enable the GRID layout for the children widgets
-              type: GRID # split the rows and the columns proportionally
-              grid_columns: [FR(1), FR(1), FR(1), FR(1), FR(1)] # equal
-              grid_rows: [FR(1), FR(1), FR(1)] # like percents
-              pad_column: 20px
-              pad_row: 20px
-            widgets:
-              # row 1
-              - button: # P1
-                  id: button_nrk_p1
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0x8bb5eb
-                        text: "P1"
-              - button: # P1+
-                  id: button_nrk_p1_plus
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0x85e6d6
-                        text: "P1+"
-              - button: #P2
-                  id: button_nrk_p2
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0xfb84c1
-                        text: "P2"
-              - button: # P3
-                  id: button_nrk_p3
-                  styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text_color: 0xffe100
-                        text: "P3"
-              - button:
-                  id: button_vol_up
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf028" # volume-high
-              # row2
-              - button: # empty
-                  styles: style_btn
-                  hidden: true 
-              - button: # empty
-                  styles: style_btn
-                  hidden: true
-              - button: # empty
-                  styles: style_btn
-                  hidden: true
-              - button: # empty
-                  styles: style_btn
-                  hidden: true
-              - button:
-                  id: button_vol_down
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf027" # volume-low
-              # row 3
-              - button:
-                  styles: style_btn
-                  hidden: true
-              - button:
-                  id: button_previous
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf048" # backward-step
-              - button:
-                  id: button_play_pause
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        id: lbl_button_play_pause
-                        align: CENTER
-                        text_font: f_34
-                        checked:
-                          text_color: green
-                        text: "\uf04b" # play
-              - button:
-                  id: button_next
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf051" # forward-step
-              - button:
-                  id: button_vol_mute
-                  styles: style_btn
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text_font: f_34
-                        text: "\uf6a9" # volume-xmark
-        - obj:
-            height: SIZE_CONTENT
-            width: 100%
-            pad_all: 15
+
+        # ====================================
+        # PLAYBACK CONTROLS
+        # ====================================
+
+        # Previous
+        - button:
+            x: 20
+            y: 155
+            width: 138
+            height: 78
+            styles: dark_button
+
             widgets:
               - label:
-                  id: textarea_id_1
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR
-                  y: 0
-              - label:
-                  id: textarea_id_2
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR 
-                  y: 35
-              - label:
-                  id: textarea_id_3
-                  width: 100%
-                  text_font: f_24
-                  long_mode: SCROLL_CIRCULAR 
-                  y: 70
-        # Volume overlay
-        - obj:
-            id: volume_overlay
-            align: TOP_MID
-            width: 180
-            height: 120
-            bg_color: 0x202020
-            bg_opa: 90%
-            radius: 20
-            y: -20
-            border_width: 0
-            hidden: true
-            widgets:
-              - label:
-                  id: volume_overlay_label
                   align: CENTER
-                  text: "50%"
+                  text: "|<"
+                  text_font: montserrat_28
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_previous_track
+                  data:
+                    entity_id: ${speaker_entity}
+
+        # Play / Pause
+        - button:
+            x: 171
+            y: 155
+            width: 138
+            height: 78
+            styles: accent_button
+
+            widgets:
+              - label:
+                  id: play_pause_icon
+                  align: CENTER
+                  text: ">"
+                  text_font: montserrat_28
                   text_color: 0xFFFFFF
-                  text_font: f_48
-        - slider:
-            width: 100%
-            hidden: true
-            y: 160
-            id: slider_media_player
-            value: 0
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_play_pause
+                  data:
+                    entity_id: ${speaker_entity}
+
+        # Next
+        - button:
+            x: 322
+            y: 155
+            width: 138
+            height: 78
+            styles: dark_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: ">|"
+                  text_font: montserrat_28
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_next_track
+                  data:
+                    entity_id: ${speaker_entity}
+
+        # ====================================
+        # VOLUME
+        # ====================================
+
+        - label:
+            x: 22
+            y: 248
+            text: "VOLUME"
+            text_font: montserrat_18
+            text_color: 0xAABBCD
+
+        - label:
+            id: volume_label
+            x: 365
+            y: 245
+            width: 90
+            text: "--%"
+            text_font: montserrat_24
+            text_color: 0xFFFFFF
+            text_align: RIGHT
+
+        # Volume down
+        - button:
+            x: 20
+            y: 282
+            width: 64
+            height: 62
+            styles: dark_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "-"
+                  text_font: montserrat_36
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_down
+                  data:
+                    entity_id: ${speaker_entity}
+
+        # Volume bar
+        - bar:
+            id: volume_bar
+            x: 96
+            y: 298
+            width: 220
+            height: 30
             min_value: 0
-            max_value: 100                 
-            # Main track (background)
-            bg_color: 0x333333
+            max_value: 100
+            value: 0
+            radius: 8
+            bg_color: 0x344452
             bg_opa: COVER
+
             indicator:
-              bg_color: 0xcccccc
-            knob:
-              bg_color: 0xFFFFFF
+              bg_color: 0x20CFC7
+              bg_opa: COVER
+              radius: 8
+
+        # Volume up
+        - button:
+            x: 328
+            y: 282
+            width: 64
+            height: 62
+            styles: dark_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "+"
+                  text_font: montserrat_36
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_up
+                  data:
+                    entity_id: ${speaker_entity}
+
+        # Mute toggle
+        - button:
+            x: 404
+            y: 282
+            width: 56
+            height: 62
+            styles: dark_button
+
+            widgets:
+              - label:
+                  id: mute_icon
+                  align: CENTER
+                  text: "M"
+                  text_font: montserrat_24
+
+            on_click:
+              - if:
+                  condition:
+                    lambda: 'return id(speaker_muted);'
+                  then:
+                    - homeassistant.action:
+                        action: media_player.volume_mute
+                        data:
+                          entity_id: ${speaker_entity}
+                          is_volume_muted: "false"
+                  else:
+                    - homeassistant.action:
+                        action: media_player.volume_mute
+                        data:
+                          entity_id: ${speaker_entity}
+                          is_volume_muted: "true"
+
+        # ====================================
+        # RADIO PRESETS
+        # ====================================
+
+        - label:
+            x: 22
+            y: 369
+            text: "RADIO PRESETS"
+            text_font: montserrat_18
+            text_color: 0xAABBCD
+
+        # NRK P1
+        - button:
+            x: 20
+            y: 405
+            width: 140
+            height: 60
+            styles: preset_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "NRK P1"
+                  text_font: montserrat_18
+
+            on_click:
+              - homeassistant.action:
+                  action: script.turn_on
+                  data:
+                    entity_id: script.radio_nrk_p1
+
+        # P4
+        - button:
+            x: 170
+            y: 405
+            width: 140
+            height: 60
+            styles: preset_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "P4"
+                  text_font: montserrat_18
+
+            on_click:
+              - homeassistant.action:
+                  action: script.turn_on
+                  data:
+                    entity_id: script.radio_p4
+
+        # Radio Norge
+        - button:
+            x: 320
+            y: 405
+            width: 140
+            height: 60
+            styles: preset_button
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "Radio Norge"
+                  text_font: montserrat_14
+
+            on_click:
+              - homeassistant.action:
+                  action: script.turn_on
+                  data:
+                    entity_id: script.radio_norge
     - id: ota_page
       skip: true
       bg_color: 0x000000
