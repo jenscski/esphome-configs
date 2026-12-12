@@ -458,7 +458,7 @@ lvgl:
               - label:
                   id: mute_icon
                   align: CENTER
-                  text: "M"
+                  text: "\uf6a9"
                   text_font: montserrat_24
 
             on_click:
