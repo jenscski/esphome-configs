@@ -189,7 +189,7 @@ text_sensor:
         - lvgl.label.update:
             id: play_pause_icon
             text: !lambda |-
-              return x == "playing" ? "II" : ">";
+              return x == "playing" ? "II".c_str() : ">".c_str();
 
   # Mute state
   - platform: homeassistant
