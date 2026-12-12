@@ -115,6 +115,7 @@ binary_sensor:
   - platform: lvgl
     widget: button_p7
     name: "P7 Klem"
+
 # ============================================
 # HOME ASSISTANT SENSORS
 # ============================================
