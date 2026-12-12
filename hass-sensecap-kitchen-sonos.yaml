@@ -145,6 +145,11 @@ sensor:
     id: media_position
     entity_id: ${speaker_entity}
     attribute: media_position
+    on_value:
+      then:
+        - logger.log:
+            format: "Position: %d"
+            args: [x]
 
   - platform: homeassistant
     id: media_duration
