@@ -141,26 +141,6 @@ sensor:
               args:
                 - 'x * 100.0f'
 
-  - platform: homeassistant
-    id: media_position
-    entity_id: ${speaker_entity}
-    attribute: media_position
-    on_value:
-      then:
-        - logger.log:
-            format: "Position: %d"
-            args: [x]
-
-  - platform: homeassistant
-    id: media_duration
-    entity_id: ${speaker_entity}
-    attribute: media_duration
-    on_value:
-      then:
-        - logger.log:
-            format: "Duration: %d"
-            args: [x]
-            
 # ============================================
 # GLOBAL STATE
 # ============================================
