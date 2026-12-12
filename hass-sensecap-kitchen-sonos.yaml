@@ -149,6 +149,7 @@ sensor:
     id: media_duration
     entity_id: ${speaker_entity}
     attribute: media_duration
+
 # ============================================
 # GLOBAL STATE
 # ============================================
