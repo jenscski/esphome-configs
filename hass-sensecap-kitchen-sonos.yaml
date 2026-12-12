@@ -242,7 +242,7 @@ text_sensor:
             args: [x]
         - online_image.set_url:
             id: my_online_image
-            url: "https://www.example.com/new_image.png"
+            url: !lambda return x;
         - component.update: my_online_image
 
 # ============================================
