@@ -336,7 +336,7 @@ lvgl:
               - label:
                   id: play_pause_icon
                   align: CENTER
-                  text: ">"
+                  text: "\uf04b"
                   text_font: montserrat_28
                   text_color: 0xFFFFFF
 
