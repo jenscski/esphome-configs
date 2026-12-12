@@ -261,7 +261,7 @@ lvgl:
             y: 12
             width: 440
             text: "NOW PLAYING"
-            text_font: montserrat_14
+            text_font: f_14
             text_color: 0x20CFC7
 
         # Song
@@ -272,7 +272,7 @@ lvgl:
             width: 440
             height: 42
             text: "Not playing"
-            text_font: montserrat_28
+            text_font: f_28
             text_color: 0xFFFFFF
             long_mode: SCROLL_CIRCULAR
 
@@ -284,7 +284,7 @@ lvgl:
             width: 440
             height: 30
             text: ""
-            text_font: montserrat_20
+            text_font: f_20
             text_color: 0xD0D8DF
             long_mode: SCROLL_CIRCULAR
 
@@ -296,7 +296,7 @@ lvgl:
             width: 440
             height: 24
             text: ""
-            text_font: montserrat_16
+            text_font: f_16
             text_color: 0x8899AA
             long_mode: SCROLL_CIRCULAR
 
@@ -316,7 +316,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "\uf048"
-                  text_font: montserrat_28
+                  text_font: f_28
 
             on_click:
               - homeassistant.action:
@@ -337,7 +337,7 @@ lvgl:
                   id: play_pause_icon
                   align: CENTER
                   text: "\uf04b"
-                  text_font: montserrat_28
+                  text_font: f_28
                   text_color: 0xFFFFFF
 
             on_click:
@@ -358,7 +358,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "\uf051"
-                  text_font: montserrat_28
+                  text_font: f_28
 
             on_click:
               - homeassistant.action:
@@ -374,7 +374,7 @@ lvgl:
             x: 22
             y: 248
             text: "VOLUME"
-            text_font: montserrat_18
+            text_font: f_18
             text_color: 0xAABBCD
 
         - label:
@@ -383,7 +383,7 @@ lvgl:
             y: 245
             width: 90
             text: "--%"
-            text_font: montserrat_24
+            text_font: f_24
             text_color: 0xFFFFFF
             text_align: RIGHT
 
@@ -399,7 +399,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "-"
-                  text_font: montserrat_36
+                  text_font: f_36
 
             on_click:
               - homeassistant.action:
@@ -438,7 +438,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "+"
-                  text_font: montserrat_36
+                  text_font: f_36
 
             on_click:
               - homeassistant.action:
@@ -459,7 +459,7 @@ lvgl:
                   id: mute_icon
                   align: CENTER
                   text: "\uf6a9"
-                  text_font: montserrat_24
+                  text_font: f_24
 
             on_click:
               - if:
@@ -486,7 +486,7 @@ lvgl:
             x: 22
             y: 369
             text: "RADIO PRESETS"
-            text_font: montserrat_18
+            text_font: f_18
             text_color: 0xAABBCD
 
         # NRK P1
@@ -501,7 +501,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "NRK P1"
-                  text_font: montserrat_18
+                  text_font: f_18
 
             on_click:
               - homeassistant.action:
@@ -521,7 +521,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "P4"
-                  text_font: montserrat_18
+                  text_font: f_18
 
             on_click:
               - homeassistant.action:
@@ -541,7 +541,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "Radio Norge"
-                  text_font: montserrat_14
+                  text_font: f_14
 
             on_click:
               - homeassistant.action:
@@ -575,34 +575,58 @@ lvgl:
 
 font:
   - file: gfonts://Montserrat@Medium
-    size: 24
+    size: 14
     bpp: 4
-    id: f_24
+    id: f_14
     glyphsets:
       - GF_Latin_Core
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
         glyphs: ${glyphs}
   - file: gfonts://Montserrat@Medium
-    size: 34
+    size: 24
     bpp: 4
-    id: f_34
+    id: f_28
     glyphsets: GF_Latin_Core
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
         glyphs: ${glyphs}
   - file: gfonts://Montserrat@Medium
-    size: 48
+    size: 20
     bpp: 4
-    id: f_48
+    id: f_20
     glyphsets: GF_Latin_Core
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
         glyphs: ${glyphs}
-  - file: gfonts://Montserrat@Bold
-    size: 44
+  - file: gfonts://Montserrat@Medium
+    size: 16
     bpp: 4
-    id: f_44b
+    id: f_16
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 18
+    bpp: 4
+    id: f_18
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 24
+    bpp: 4
+    id: f_24
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 36
+    bpp: 4
+    id: f_36
     glyphsets: GF_Latin_Core
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
