@@ -179,7 +179,7 @@ text_sensor:
         - lvgl.label.update:
             id: artist_label
             text: !lambda |-
-              return x.empty() ? "" : x;
+              return x.empty() || x == "None" ? "" : x;
 
   # Album
   - platform: homeassistant
