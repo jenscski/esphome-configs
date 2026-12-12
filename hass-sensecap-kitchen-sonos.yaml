@@ -265,7 +265,7 @@ lvgl:
               align: top_right
               text_font: f_24 
               x: -20
-              y: 20
+              y: 12
               text_align: right
               text_color: 0xffffff
               hidden: true
