@@ -549,7 +549,7 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_34
+                        text_font: f_18
                         text_color: 0x85e6d6
                         text: "P1+"
               - button: #P2
@@ -560,7 +560,7 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_34
+                        text_font: f_18
                         text_color: 0xfb84c1
                         text: "P2"
               - button: # P3
@@ -571,7 +571,7 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_34
+                        text_font: f_18
                         text_color: 0xffe100
                         text: "P3"
               - button:
@@ -580,7 +580,7 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_34
+                        text_font: f_18
                         text: "\uf028" # volume-high
         # NRK P1
         - button:
