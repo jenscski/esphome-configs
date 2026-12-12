@@ -225,6 +225,15 @@ text_sensor:
               args:
                 - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
 
+  - platform: homeassistant
+    id: entity_picture
+    entity_id: ${speaker_entity}
+    attribute: entity_picture
+    on_value:
+      then:
+        - logger.log:
+            format: "entity_picture: %s"
+            args: [x]
 
 # ============================================
 # LVGL INTERFACE
