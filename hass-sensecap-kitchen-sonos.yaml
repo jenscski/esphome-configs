@@ -155,7 +155,12 @@ sensor:
     id: media_duration
     entity_id: ${speaker_entity}
     attribute: media_duration
-
+    on_value:
+      then:
+        - logger.log:
+            format: "Position: %d"
+            args: [x]
+            
 # ============================================
 # GLOBAL STATE
 # ============================================
