@@ -112,7 +112,9 @@ binary_sensor:
   - platform: lvgl
     widget: button_nrk_p1_plus
     name: "NRK P1+"
-
+  - platform: lvgl
+    widget: button_p7
+    name: "P7 Klem"
 # ============================================
 # HOME ASSISTANT SENSORS
 # ============================================
