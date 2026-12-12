@@ -522,8 +522,6 @@ lvgl:
             y: 405
             width: 440
             height: 60
-            bg_color: 0x00ff00
-            bg_opa: COVER
             layout: # enable the GRID layout for the children widgets
               type: GRID # split the rows and the columns proportionally
               grid_columns: [FR(1), FR(1), FR(1), FR(1), FR(1)] # equal
