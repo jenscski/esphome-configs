@@ -319,7 +319,7 @@ lvgl:
         - label:
             id: artist_label
             x: 20
-            y: 68
+            y: 73
             width: 440
             height: SIZE_CONTENT
             text: ""
