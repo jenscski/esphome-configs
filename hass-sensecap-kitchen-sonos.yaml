@@ -140,6 +140,7 @@ sensor:
               format: "%.0f%%"
               args:
                 - 'x * 100.0f'
+
   - platform: homeassistant
     id: media_position
     entity_id: ${speaker_entity}
