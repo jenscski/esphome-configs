@@ -534,7 +534,7 @@ lvgl:
                   id: button_nrk_p1
                   #styles: style_btn
                   border_width: 0
-                  #clip_corner: true
+                  clip_corner: false
                   #pad_all: 0
                   width: 72
                   height: 60
