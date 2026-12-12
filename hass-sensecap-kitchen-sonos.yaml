@@ -72,15 +72,6 @@ ota:
             args: [x]
       - lambda: id(my_lvgl).loop();
 
-http_request:
-
-online_image:
-  id: my_online_image
-  format: AUTO
-  type: RGB565
-  resize: 480x480
-  url: 'http://192.168.2.10:8123/api/media_player_proxy/media_player.kjokken?token=4c6fb7b4549b9d05bda0ee6fbadbf12ace17660724adb4c07ae5258dda0fbf59&cache=1cce75cc23de0ff6'
-
 uart:
   - id: rp2040_serial
     tx_pin: GPIO20
@@ -231,20 +222,6 @@ text_sensor:
               format: "%s"
               args:
                 - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
-
-  - platform: homeassistant
-    id: entity_picture
-    entity_id: ${speaker_entity}
-    attribute: entity_picture
-    on_value:
-      then:
-        - logger.log:
-            format: "entity_picture: %s"
-            args: [x]
-        - online_image.set_url:
-            id: my_online_image
-            url: !lambda return x.c_str();
-        - component.update: my_online_image
 
 # ============================================
 # LVGL INTERFACE
