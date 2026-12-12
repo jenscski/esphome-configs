@@ -581,7 +581,7 @@ lvgl:
                         text_color: 0xffe100
                         text: "P3"
               - button:
-                  id: button_vol_up
+                  id: button_p7
                   styles: style_btn
                   widgets:
                     - label:
