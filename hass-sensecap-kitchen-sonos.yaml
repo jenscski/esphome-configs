@@ -562,12 +562,10 @@ lvgl:
               - button: # P3
                   id: button_nrk_p3
                   styles: style_btn
-                  bg_color: 0x0a2343
-                  bg_opa: COVER
                   widgets:
                     - label:
                         align: CENTER
-                        text_font: f_20
+                        text_font: f_28
                         text_color: 0xffe100
                         text: "P3"
               - button:
