@@ -160,7 +160,35 @@ text_sensor:
           id: lbl_button_play_pause
           state:
             checked: !lambda return x == "playing";
+  - platform: homeassistant
+    id: media_title
+    entity_id: ${speaker_entity}
+    attribute: media_title
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: textarea_id_1
+            text: !lambda 'return x.empty() ? "Not playing" : x;'
 
+  - platform: homeassistant
+    id: media_artist
+    entity_id: ${speaker_entity}
+    attribute: media_artist
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: textarea_id_2
+            text: !lambda 'return x.empty() ? "" : x;'
+
+  - platform: homeassistant
+    id: media_album
+    entity_id: ${speaker_entity}
+    attribute: media_album_name
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: textarea_id_3
+            text: !lambda 'return x.empty() ? "" : x;'
 sensor:
   - platform: homeassistant
     id: media_player_volume
