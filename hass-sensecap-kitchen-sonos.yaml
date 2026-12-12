@@ -520,7 +520,7 @@ lvgl:
         - container:
             x: 20
             y: 405
-            width: 100%
+            width: 440
             height: 60
             layout: # enable the GRID layout for the children widgets
               type: GRID # split the rows and the columns proportionally
