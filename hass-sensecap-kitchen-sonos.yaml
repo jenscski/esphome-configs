@@ -269,6 +269,7 @@ lvgl:
               text_align: right
               text_color: 0xffffff
               hidden: true
+  
   pages:
 
     - id: main_page
