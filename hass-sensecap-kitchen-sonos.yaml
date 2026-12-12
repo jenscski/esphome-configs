@@ -517,7 +517,8 @@ lvgl:
             text_color: 0xAABBCD
             
         - container:
-            align: BOTTOM_MID
+            x: 20
+            y: 405
             width: 100%
             height: 72
             layout: # enable the GRID layout for the children widgets
