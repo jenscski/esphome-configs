@@ -191,7 +191,7 @@ text_sensor:
             text:
               format: "%s"
               args:
-                - 'x == "playing" ? "\f04c" : "\uf04b"'
+                - 'x == "playing" ? "\uf04c" : "\uf04b"'
 
   # Mute state
   - platform: homeassistant
