@@ -190,7 +190,7 @@ text_sensor:
             text:
               format: "%s"
               args:
-                - 'x == "playing" ? "II" : ">"'
+                - 'x == "playing" ? "II" : "\uf04b"'
 
   # Mute state
   - platform: homeassistant
