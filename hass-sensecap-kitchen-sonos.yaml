@@ -612,7 +612,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "2"
-                  text_font: montserrat_20
+                  text_font: f_20
 
             on_click:
               - lvgl.page.show: sonos_group_page
@@ -633,14 +633,14 @@ lvgl:
             x: 20
             y: 15
             text: "SONOS SPEAKERS"
-            text_font: montserrat_28
+            text_font: f_28
             text_color: 0xFFFFFF
 
         - label:
             x: 20
             y: 52
             text: "Speaker grouping & volume"
-            text_font: montserrat_14
+            text_font: f_14
             text_color: 0xAABBCD
 
         # =====================================
@@ -665,7 +665,7 @@ lvgl:
                   x: 15
                   y: 12
                   text: "Living Room"
-                  text_font: montserrat_20
+                  text_font: f_20
                   text_color: 0xFFFFFF
 
               - label:
@@ -674,7 +674,7 @@ lvgl:
                   y: 14
                   width: 75
                   text: "--%"
-                  text_font: montserrat_18
+                  text_font: f_18
                   text_align: RIGHT
 
               # Volume down
@@ -690,7 +690,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "-"
-                        text_font: montserrat_28
+                        text_font: f_28
 
                   on_click:
                     - homeassistant.action:
@@ -729,7 +729,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "+"
-                        text_font: montserrat_28
+                        text_font: f_28
 
                   on_click:
                     - homeassistant.action:
@@ -750,7 +750,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "M"
-                        text_font: montserrat_20
+                        text_font: f_20
 
                   on_click:
                     - homeassistant.action:
@@ -781,7 +781,7 @@ lvgl:
                   x: 15
                   y: 12
                   text: "Kitchen"
-                  text_font: montserrat_20
+                  text_font: f_20
                   text_color: 0xFFFFFF
 
               - label:
@@ -790,7 +790,7 @@ lvgl:
                   y: 14
                   width: 75
                   text: "--%"
-                  text_font: montserrat_18
+                  text_font: f_18
                   text_align: RIGHT
 
               # Volume down
@@ -806,7 +806,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "-"
-                        text_font: montserrat_28
+                        text_font: f_28
 
                   on_click:
                     - homeassistant.action:
@@ -845,7 +845,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "+"
-                        text_font: montserrat_28
+                        text_font: f_28
 
                   on_click:
                     - homeassistant.action:
@@ -866,7 +866,7 @@ lvgl:
                     - label:
                         align: CENTER
                         text: "M"
-                        text_font: montserrat_20
+                        text_font: f_20
 
                   on_click:
                     - homeassistant.action:
@@ -892,7 +892,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "GROUP"
-                  text_font: montserrat_20
+                  text_font: f_20
                   text_color: 0x101820
 
             on_click:
@@ -916,7 +916,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "UNGROUP"
-                  text_font: montserrat_20
+                  text_font: f_20
 
             on_click:
               - homeassistant.action:
@@ -940,7 +940,7 @@ lvgl:
               - label:
                   align: CENTER
                   text: "<  NOW PLAYING"
-                  text_font: montserrat_16
+                  text_font: f_16
 
             on_click:
               - lvgl.page.show: main_page
