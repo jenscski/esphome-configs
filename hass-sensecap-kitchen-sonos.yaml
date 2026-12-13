@@ -412,7 +412,7 @@ lvgl:
         - label:
             x: 22
             y: 248
-            text: "VOLUME"
+            text: "VOLUM"
             text_font: f_18
             text_color: 0xAABBCD
 
