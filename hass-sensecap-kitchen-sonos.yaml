@@ -664,7 +664,7 @@ lvgl:
               - label:
                   x: 15
                   y: 12
-                  text: "Living Room"
+                  text: "Kjøkken"
                   text_font: f_20
                   text_color: 0xFFFFFF
 
