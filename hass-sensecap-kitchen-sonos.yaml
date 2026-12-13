@@ -706,8 +706,7 @@ lvgl:
 
               - label:
                   id: sonos_1_percent
-                  #x: 355
-                  x: 15
+                  x: 355
                   y: 14
                   width: 75
                   text: "--%"
