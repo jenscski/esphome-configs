@@ -489,6 +489,7 @@ lvgl:
         - button:
             x: 404
             y: 282
+            hidden: true
             width: 56
             height: 62
             styles: dark_button
