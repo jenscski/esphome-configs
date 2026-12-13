@@ -848,7 +848,7 @@ lvgl:
 
               # Volume up
               - button:
-                  x: 310
+                  x: 380
                   y: 58
                   width: 55
                   height: 50
