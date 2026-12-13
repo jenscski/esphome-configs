@@ -524,7 +524,7 @@ lvgl:
         - label:
             x: 22
             y: 369
-            text: "RADIO PRESETS"
+            text: "FAVORITTER"
             text_font: f_18
             text_color: 0xAABBCD
             
