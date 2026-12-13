@@ -833,7 +833,7 @@ lvgl:
                   id: sonos_2_bar
                   x: 85
                   y: 73
-                  width: 210
+                  width: 280
                   height: 20
                   min_value: 0
                   max_value: 100
