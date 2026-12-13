@@ -1,6 +1,8 @@
 substitutions:
   name: hass-sensecap-kitchen-sonos
   speaker_entity: media_player.kjokken
+  sonos_1: media_player.kjokken
+  sonos_2: media_player.stua
   friendly_name: "SenseCAP Kitchen Sonos"
   comment: Seeed SenseCap D1 Indicator
   glyphs: [
