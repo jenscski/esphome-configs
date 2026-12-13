@@ -653,6 +653,11 @@ lvgl:
       bg_opa: COVER
       pad_all: 0
       scrollable: false
+      
+      on_swipe_left:
+        - lvgl.page.next:
+      on_swipe_right:
+        - lvgl.page.previous:
 
       widgets:
 
