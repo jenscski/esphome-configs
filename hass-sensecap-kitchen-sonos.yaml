@@ -925,6 +925,7 @@ lvgl:
 
             on_click:
               - lvgl.page.show: main_page
+                
     - id: ota_page
       skip: true
       bg_color: 0x000000
