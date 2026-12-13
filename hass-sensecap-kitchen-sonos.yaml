@@ -805,7 +805,7 @@ lvgl:
                   width: 75
                   text: "--%"
                   text_font: f_18
-                  text_align: RIGHT
+                  #text_align: RIGHT
 
               # Volume down
               - button:
