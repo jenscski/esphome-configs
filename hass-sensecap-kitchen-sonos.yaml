@@ -749,7 +749,7 @@ lvgl:
 
               # Volume up
               - button:
-                  x: 310
+                  x: 380
                   y: 58
                   width: 55
                   height: 50
@@ -767,28 +767,6 @@ lvgl:
                         action: media_player.volume_up
                         data:
                           entity_id: ${sonos_1}
-
-              # Mute
-              - button:
-                  x: 380
-                  y: 58
-                  width: 55
-                  height: 50
-                  bg_color: 0x344452
-                  radius: 10
-
-                  widgets:
-                    - label:
-                        align: CENTER
-                        text: "M"
-                        text_font: f_20
-
-                  on_click:
-                    - homeassistant.action:
-                        action: media_player.volume_mute
-                        data:
-                          entity_id: ${sonos_1}
-                          is_volume_muted: "true"
 
         # =====================================
         # SPEAKER 2 - KITCHEN
