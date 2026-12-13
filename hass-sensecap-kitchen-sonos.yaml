@@ -280,7 +280,11 @@ lvgl:
               text_align: right
               text_color: 0xffffff
               hidden: true
-  
+  on_idle:
+    - timeout: 30s
+      then:
+        - lvgl.page.show: main_page
+          
   pages:
 
     - id: main_page
