@@ -451,7 +451,8 @@ lvgl:
             id: volume_bar
             x: 96
             y: 298
-            width: 220
+            #width: 220
+            width: 296
             height: 30
             min_value: 0
             max_value: 100
@@ -467,7 +468,8 @@ lvgl:
 
         # Volume up
         - button:
-            x: 328
+            #x: 328
+            x: 404
             y: 282
             width: 64
             height: 62
