@@ -198,6 +198,7 @@ text_sensor:
   - platform: homeassistant
     id: playback_state
     entity_id: ${speaker_entity}
+    
     on_value:
       then:
         - lvgl.label.update:
