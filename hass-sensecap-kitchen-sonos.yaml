@@ -774,7 +774,7 @@ lvgl:
                           entity_id: ${sonos_1}
 
         # =====================================
-        # SPEAKER 2 - KITCHEN
+        # SPEAKER 2 - STUA
         # =====================================
 
         - obj:
@@ -794,7 +794,7 @@ lvgl:
               - label:
                   x: 15
                   y: 12
-                  text: "Kitchen"
+                  text: "Stua"
                   text_font: f_20
                   text_color: 0xFFFFFF
 
