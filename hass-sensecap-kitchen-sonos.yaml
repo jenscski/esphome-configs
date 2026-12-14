@@ -307,7 +307,7 @@ lvgl:
       border_width: 0
       shadow_width: 0
       bg_opa: COVER
-      bg_color: 0x1E293B
+      bg_color: 0x222D38
       text_color: 0xFFFFFF
 
   top_layer:
