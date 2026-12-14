@@ -333,7 +333,7 @@ lvgl:
             bg_color: 0x101820
             bg_opa: COVER
             tab_style:
-              bg_color: 0x101820
+              bg_color: 0x19232D
               text_font: f_14
               border_width: 0
               height: 40
