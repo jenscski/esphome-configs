@@ -270,11 +270,10 @@ text_sensor:
                     float next_temperature = next_hour["temperature"].as<float>();
                     return str_sprintf("%.1f°C", next_temperature).c_str();
               - lambda: |-
-                  JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
-                  float next_temperature = next_hour["temperature"].as<float>();
+                  float next_temperature = id(forecast)[0]["temperature"].as<float>();
                   ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
                   
-                  auto asdf = response["response"]["weather.hjem"]["forecast"][0].as<std::string>();
+                  auto asdf = id(forecast)[0].as<std::string>();
                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
             on_error:
               - logger.log:
