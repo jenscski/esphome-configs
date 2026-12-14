@@ -341,6 +341,7 @@ lvgl:
                 text_color: 0xffffff
                 checked:
                   bg_color: 0x0000FF
+                  bg_opa: COVER
                   text_color: 0xFF0000
                   border_width: 0
             tabs:
