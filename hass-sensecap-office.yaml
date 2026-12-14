@@ -276,6 +276,8 @@ text_sensor:
                   
 #                   auto asdf = id(forecast).as<std::string>();
 #                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
+              - lambda: |-
+                  id(forecast) = null;
             on_error:
               - logger.log:
                   level: WARN
