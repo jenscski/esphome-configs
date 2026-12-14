@@ -671,7 +671,7 @@ lvgl:
 
         - container:
             x: 20
-            y: 405
+            y: 85
             width: 440
             height: 60
             layout: # enable the GRID layout for the children widgets
