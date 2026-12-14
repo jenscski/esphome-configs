@@ -34,10 +34,6 @@ api:
           type: daily
         capture_response: true
         on_success:
-          - logger.log:
-              format: "%s"
-              args:
-                - response
           - lambda: |-
               JsonObjectConst next_hour = response["response"]["weather.forecast_home"]["forecast"][0];
               float next_temperature = next_hour["temperature"].as<float>();
