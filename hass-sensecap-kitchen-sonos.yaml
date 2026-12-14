@@ -712,7 +712,15 @@ lvgl:
                         text_font: f_28
                         text_color: 0xf34531
                         text: "NRK Sport"
-            
+
+              - button:
+                  styles: style_btn
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xf34531
+                        text: "Button #1"
     - id: sonos_group_page
 
       widgets:
