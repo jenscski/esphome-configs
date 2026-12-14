@@ -253,32 +253,7 @@ text_sensor:
           id: lbl_button1
           state:
             checked: !lambda return x == "playing";
-  - platform: homeassistant
-    id: weather_hjem
-    entity_id: weather.hjem
-    internal: true
-    on_value:
-      then:
-        - delay: 10s
-        - homeassistant.action:
-            action: weather.get_forecasts
-            data:
-              entity_id: weather.hjem
-              type: daily
-            capture_response: true
-            on_success:
-              - lambda: |-
-                  JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
-                  float next_temperature = next_hour["temperature"].as<float>();
-                  ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
-                  
-                  auto asdf = response["response"]["weather.hjem"]["forecast"][0].as<std::string>();
-                  ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
-            on_error:
-              - logger.log:
-                  level: WARN
-                  format: "Failed to fetch forecast: %s"
-                  args: ["error.c_str()"]
+
 text:
   - platform: lvgl
     name: "Textarea 1 text"
