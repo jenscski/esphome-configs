@@ -298,7 +298,17 @@ lvgl:
       shadow_opa: TRANSP
       bg_color: 0x19232D
       bg_opa: COVER
-      
+
+    - id: nav_button_style
+      width: 160
+      height: 64
+      radius: 0
+      pad_all: 0
+      border_width: 0
+      shadow_width: 0
+      bg_opa: COVER
+      bg_color: 0x1E293B
+      text_color: 0xFFFFFF
   top_layer:
     widgets:
       - container:
@@ -315,6 +325,55 @@ lvgl:
               text_align: right
               text_color: 0xffffff
               hidden: true
+      - button:
+          id: nav_home
+          styles: nav_button_style
+          align: BOTTOM_LEFT
+          state:
+            checked: true
+          checked:
+            bg_color: 0x2563EB
+          widgets:
+            - label:
+                align: CENTER
+                text: "Home"
+          on_click:
+            - lvgl.page.show: main_page
+            - lvgl.widget.update: {id: nav_home, state: {checked: true}}
+            - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
+            - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
+
+      - button:
+          id: nav_controls
+          styles: nav_button_style
+          align: BOTTOM_MID
+          checked:
+            bg_color: 0x2563EB
+          widgets:
+            - label:
+                align: CENTER
+                text: "Controls"
+          on_click:
+            - lvgl.page.show: favourites_page
+            - lvgl.widget.update: {id: nav_home, state: {checked: false}}
+            - lvgl.widget.update: {id: nav_controls, state: {checked: true}}
+            - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
+
+      - button:
+          id: nav_settings
+          styles: nav_button_style
+          align: BOTTOM_RIGHT
+          checked:
+            bg_color: 0x2563EB
+          widgets:
+            - label:
+                align: CENTER
+                text: "Settings"
+          on_click:
+            - lvgl.page.show: sonos_group_page
+            - lvgl.widget.update: {id: nav_home, state: {checked: false}}
+            - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
+            - lvgl.widget.update: {id: nav_settings, state: {checked: true}}
   on_idle:
     - timeout: 30s
       then:
