@@ -371,6 +371,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
+                text_font: f_20
                 text: "\uf5fd"
           on_click:
             - lvgl.page.show: sonos_group_page
