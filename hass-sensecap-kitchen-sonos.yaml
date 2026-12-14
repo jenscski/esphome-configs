@@ -301,7 +301,7 @@ lvgl:
 
     - id: nav_button_style
       width: 160
-      height: 64
+      height: 50
       radius: 0
       pad_all: 0
       border_width: 0
