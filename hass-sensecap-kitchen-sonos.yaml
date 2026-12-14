@@ -333,6 +333,7 @@ lvgl:
               text_align: right
               text_color: 0xffffff
               hidden: true
+              
           - button:
               id: nav_home
               styles: nav_button_style
