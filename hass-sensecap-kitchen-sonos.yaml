@@ -656,7 +656,7 @@ lvgl:
             x: 20
             y: 85
             width: 440
-            height: 300
+            height: 320
             layout: # enable the GRID layout for the children widgets
               type: GRID # split the rows and the columns proportionally
               grid_columns: [FR(1), FR(1)] # equal
