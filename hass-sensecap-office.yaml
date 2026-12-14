@@ -262,7 +262,7 @@ text_sensor:
             capture_response: true
             on_success:
               - lambda: |-
-                  id(forecast) = next_hour = response["response"]["weather.hjem"]["forecast"];
+                  id(forecast) = response["response"]["weather.hjem"]["forecast"];
               - lvgl.label.update: 
                   id: lbl_temperature_outdoor
                   text: !lambda |-
