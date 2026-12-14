@@ -271,7 +271,7 @@ text_sensor:
                   JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
                   float next_temperature = next_hour["temperature"].as<float>();
                   ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
-                  auto asdf = next_hour.as<String>();
+                  auto asdf = response["response"]["weather.hjem"].as<String>();
                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
             on_error:
               - logger.log:
