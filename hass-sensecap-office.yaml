@@ -262,9 +262,7 @@ text_sensor:
                   text: !lambda |-
                     JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
                     float next_temperature = next_hour["temperature"].as<float>();
-                    char buf[128];
-                    sprintf("", buf, next_temperature);
-                    return buf;
+                    return str_sprintf("%.1f°C", next_temperature).c_str();
               - lambda: |-
                   JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
                   float next_temperature = next_hour["temperature"].as<float>();
