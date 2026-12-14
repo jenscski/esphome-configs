@@ -369,7 +369,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
-                text: "Settings"
+                text: "\uf5fd"
           on_click:
             - lvgl.page.show: sonos_group_page
             - lvgl.widget.update: {id: nav_home, state: {checked: false}}
