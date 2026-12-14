@@ -26,6 +26,21 @@ api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
     - lvgl.widget.show: lbl_hastatus
+    - homeassistant.action:
+        action: weather.get_forecasts
+        data:
+          entity_id: weather.forecast_home
+          type: daily
+        capture_response: true
+        on_success:
+          - logger.log:
+              format: "%s"
+              args:
+                - response
+          - lambda: |-
+              JsonObjectConst next_hour = response["response"]["weather.forecast_home"]["forecast"][0];
+              float next_temperature = next_hour["temperature"].as<float>();
+              ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
   on_client_disconnected:
     then:
       - if:
