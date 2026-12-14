@@ -271,6 +271,13 @@ lvgl:
   bg_color: 0x101820
   text_color: 0xFFFFFF
 
+  theme: 
+    page:
+      bg_color: 0x101820
+      bg_opa: COVER
+      pad_all: 0
+      scrollable: false
+
   style_definitions:
 
     - id: dark_button
