@@ -309,7 +309,7 @@ lvgl:
               text: "\uF1EB"
               id: lbl_hastatus
               align: top_right
-              text_font: f_20
+              text_font: f_14
               x: -20
               y: 12
               text_align: right
