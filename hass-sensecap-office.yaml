@@ -257,6 +257,14 @@ text_sensor:
               type: daily
             capture_response: true
             on_success:
+              - lvgl.label.update: 
+                  id: lbl_temperature_outdoor
+                  text: !lambda |-
+                    JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
+                    float next_temperature = next_hour["temperature"].as<float>();
+                    char buf[128];
+                    sprintf("", buf, next_temperature);
+                    return buf;
               - lambda: |-
                   JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
                   float next_temperature = next_hour["temperature"].as<float>();
