@@ -334,6 +334,7 @@ lvgl:
             bg_opa: COVER
             tab_style:
               border_color: 0xffffff
+              bg_color: 0xffff00
               text_font: f_14
               border_width: 1
               height: 40
