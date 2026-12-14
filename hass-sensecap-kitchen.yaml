@@ -40,8 +40,10 @@ api:
 time:
   - platform: homeassistant
     id: !extend hass_time
+
     on_time_sync:
       - script.execute: time_update
+
     on_time:
       - minutes: '*'
         seconds: 0
