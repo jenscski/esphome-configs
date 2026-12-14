@@ -266,7 +266,10 @@ text_sensor:
           id: lbl_button1
           state:
             checked: !lambda return x == "playing";
-
+  - platform: homeassistant
+    id: weather_hjem
+    entity_id: weather.hjem
+    internal: true
 text:
   - platform: lvgl
     name: "Textarea 1 text"
