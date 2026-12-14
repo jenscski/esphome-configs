@@ -340,7 +340,7 @@ lvgl:
               items:
                 text_color: 0xffffff
                 checked:
-                  bg_color: 0x0000FF
+                  bg_color: 0x19232D
                   bg_opa: COVER
                   #text_color: 0xFF0000
                   border_width: 0
