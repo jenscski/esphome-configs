@@ -385,6 +385,7 @@ lvgl:
                 - lvgl.widget.update: {id: nav_home, state: {checked: false}}
                 - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
                 - lvgl.widget.update: {id: nav_settings, state: {checked: true}}
+
   on_idle:
     - timeout: 30s
       then:
