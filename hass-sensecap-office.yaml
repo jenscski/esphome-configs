@@ -24,7 +24,7 @@ packages:
 
 globals:
   - id: forecast
-    type: JsonObjectConst
+    type: JsonVariantConst
 
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
