@@ -633,7 +633,8 @@ lvgl:
                         text_font: f_28
                         text_color: 0x811d7f
                         text: "P7"
-                
+
+    - id: favourites_page
     - id: sonos_group_page
       bg_color: 0x101820
       bg_opa: COVER
