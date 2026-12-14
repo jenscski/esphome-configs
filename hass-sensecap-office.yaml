@@ -274,8 +274,8 @@ text_sensor:
                   float next_temperature = id(forecast)["temperature"].as<float>();
                   ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
                   
-                   auto asdf = id(forecast).as<std::string>();
-                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
+#                   auto asdf = id(forecast).as<std::string>();
+#                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
             on_error:
               - logger.log:
                   level: WARN
