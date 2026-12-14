@@ -337,6 +337,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
+                text_font: f_20
                 text: "\uf04b"
           on_click:
             - lvgl.page.show: main_page
