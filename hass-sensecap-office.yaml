@@ -289,14 +289,6 @@ image:
     #file: images/bg_autumn_480x480.jpg
     id: img_bg
     type: RGB565
-  - platform: file
-    file: images/nrk_p3.jpg
-    id: img_nrk_p3_btn
-    type: RGB565
-  - platform: file
-    file: images/nrk_p3_musikk.jpg
-    id: img_nrk_p3_musikk_btn
-    type: RGB565
 
 lvgl:
   id: my_lvgl
