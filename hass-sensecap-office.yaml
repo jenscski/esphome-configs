@@ -261,6 +261,7 @@ text_sensor:
               type: daily
             capture_response: true
             on_success:
+              - logger.log: 'Success'
               - lambda: |-
                   id(forecast) = response["response"]["weather.hjem"]["forecast"][0];
 #              - lvgl.label.update: 
