@@ -336,7 +336,7 @@ lvgl:
               bg_color: 0x19232D
               text_font: f_18
               border_width: 0
-              height: 40
+              height: 50
               items:
                 text_color: 0xffffff
                 checked:
