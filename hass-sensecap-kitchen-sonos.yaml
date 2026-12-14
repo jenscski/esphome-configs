@@ -337,7 +337,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
-                text: "Home"
+                text: "\uf04b"
           on_click:
             - lvgl.page.show: main_page
             - lvgl.widget.update: {id: nav_home, state: {checked: true}}
