@@ -30,7 +30,7 @@ api:
     - homeassistant.action:
         action: weather.get_forecasts
         data:
-          entity_id: weather.home
+          entity_id: weather.hjem
           type: daily
         capture_response: true
         on_success:
