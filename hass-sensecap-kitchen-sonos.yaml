@@ -336,6 +336,7 @@ lvgl:
             pad_all: 0
             content_style:
               pad_all: 0
+              scrollable: false
             tab_style:
               bg_color: 0x19232D
               text_font: f_18
