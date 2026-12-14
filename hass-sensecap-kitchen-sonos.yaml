@@ -354,6 +354,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
+                text_font: f_20
                 text: "\uf004"
           on_click:
             - lvgl.page.show: favourites_page
