@@ -263,12 +263,12 @@ text_sensor:
             on_success:
               - lambda: |-
                   id(forecast) = response["response"]["weather.hjem"]["forecast"][0];
-              - lvgl.label.update: 
-                  id: lbl_temperature_outdoor
-                  text: !lambda |-
-                    JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
-                    float next_temperature = next_hour["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", next_temperature).c_str();
+#              - lvgl.label.update: 
+#                  id: lbl_temperature_outdoor
+#                  text: !lambda |-
+#                    JsonObjectConst next_hour = response["response"]["weather.hjem"]["forecast"][0];
+#                    float next_temperature = next_hour["temperature"].as<float>();
+#                    return str_sprintf("%.1f°C", next_temperature).c_str();
               - lambda: |-
                   float next_temperature = id(forecast)[0]["temperature"].as<float>();
                   ESP_LOGI("weather", "Temperature next hour: %.1f", next_temperature);
