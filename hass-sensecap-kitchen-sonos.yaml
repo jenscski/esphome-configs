@@ -870,7 +870,7 @@ lvgl:
 
               - label:
                   id: sonos_2_percent
-                  x: 255
+                  x: 355
                   y: 14
                   width: 75
                   text: "--%"
