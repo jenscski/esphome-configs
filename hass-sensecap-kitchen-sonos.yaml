@@ -309,7 +309,7 @@ lvgl:
       bg_opa: COVER
       bg_color: 0x1E293B
       text_color: 0xFFFFFF
-  
+
   top_layer:
     widgets:
       - container:
