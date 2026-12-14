@@ -663,6 +663,8 @@ lvgl:
               grid_rows: [FR(1), FR(1), FR(1), FR(1)]
               pad_column: 20px
               pad_row: 20px
+              grid_cell_x_align: STRETCH
+              grid_cell_y_align: STRETCH
             widgets:
               # row 1
               - button: # P1
