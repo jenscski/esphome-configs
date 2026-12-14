@@ -353,7 +353,7 @@ lvgl:
           widgets:
             - label:
                 align: CENTER
-                text: "Controls"
+                text: "\uf004"
           on_click:
             - lvgl.page.show: favourites_page
             - lvgl.widget.update: {id: nav_home, state: {checked: false}}
