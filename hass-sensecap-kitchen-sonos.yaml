@@ -660,6 +660,7 @@ lvgl:
         - label:
             x: 20
             y: 52
+            hidden: true
             text: "Speaker grouping & volume"
             text_font: f_14
             text_color: 0xAABBCD
