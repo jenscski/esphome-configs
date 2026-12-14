@@ -339,7 +339,6 @@ lvgl:
               height: 40
               items:
                 text_color: 0xffffff
-                bg_color: 0x00ff00
                 checked:
                   bg_color: 0x0000FF
                   text_color: 0xFF0000
