@@ -627,17 +627,6 @@ lvgl:
                           entity_id: ${speaker_entity}
                           is_volume_muted: "true"
 
-        # ====================================
-        # RADIO PRESETS
-        # ====================================
-
-        - label:
-            x: 22
-            y: 369
-            text: "FAVORITTER"
-            text_font: f_18
-            text_color: 0xAABBCD
-            
     - id: favourites_page
       bg_color: 0x101820
       bg_opa: COVER
