@@ -26,10 +26,11 @@ api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
     - lvgl.widget.show: lbl_hastatus
+    - delay: 10s
     - homeassistant.action:
         action: weather.get_forecasts
         data:
-          entity_id: weather.forecast_home
+          entity_id: weather.home
           type: daily
         capture_response: true
         on_success:
