@@ -333,58 +333,58 @@ lvgl:
               text_align: right
               text_color: 0xffffff
               hidden: true
-      - button:
-          id: nav_home
-          styles: nav_button_style
-          align: BOTTOM_LEFT
-          state:
-            checked: true
-          checked:
-            bg_color: 0x101820
-          widgets:
-            - label:
-                align: CENTER
-                text_font: f_20
-                text: "\uf04b"
-          on_click:
-            - lvgl.page.show: main_page
-            - lvgl.widget.update: {id: nav_home, state: {checked: true}}
-            - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
-            - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
-
-      - button:
-          id: nav_controls
-          styles: nav_button_style
-          align: BOTTOM_MID
-          checked:
-            bg_color: 0x101820
-          widgets:
-            - label:
-                align: CENTER
-                text_font: f_20
-                text: "\uf004"
-          on_click:
-            - lvgl.page.show: favourites_page
-            - lvgl.widget.update: {id: nav_home, state: {checked: false}}
-            - lvgl.widget.update: {id: nav_controls, state: {checked: true}}
-            - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
-
-      - button:
-          id: nav_settings
-          styles: nav_button_style
-          align: BOTTOM_RIGHT
-          checked:
-            bg_color: 0x101820
-          widgets:
-            - label:
-                align: CENTER
-                text_font: f_20
-                text: "\uf5fd"
-          on_click:
-            - lvgl.page.show: sonos_group_page
-            - lvgl.widget.update: {id: nav_home, state: {checked: false}}
-            - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
-            - lvgl.widget.update: {id: nav_settings, state: {checked: true}}
+          - button:
+              id: nav_home
+              styles: nav_button_style
+              align: BOTTOM_LEFT
+              state:
+                checked: true
+              checked:
+                bg_color: 0x101820
+              widgets:
+                - label:
+                    align: CENTER
+                    text_font: f_20
+                    text: "\uf04b"
+              on_click:
+                - lvgl.page.show: main_page
+                - lvgl.widget.update: {id: nav_home, state: {checked: true}}
+                - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
+                - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
+    
+          - button:
+              id: nav_controls
+              styles: nav_button_style
+              align: BOTTOM_MID
+              checked:
+                bg_color: 0x101820
+              widgets:
+                - label:
+                    align: CENTER
+                    text_font: f_20
+                    text: "\uf004"
+              on_click:
+                - lvgl.page.show: favourites_page
+                - lvgl.widget.update: {id: nav_home, state: {checked: false}}
+                - lvgl.widget.update: {id: nav_controls, state: {checked: true}}
+                - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
+    
+          - button:
+              id: nav_settings
+              styles: nav_button_style
+              align: BOTTOM_RIGHT
+              checked:
+                bg_color: 0x101820
+              widgets:
+                - label:
+                    align: CENTER
+                    text_font: f_20
+                    text: "\uf5fd"
+              on_click:
+                - lvgl.page.show: sonos_group_page
+                - lvgl.widget.update: {id: nav_home, state: {checked: false}}
+                - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
+                - lvgl.widget.update: {id: nav_settings, state: {checked: true}}
   on_idle:
     - timeout: 30s
       then:
