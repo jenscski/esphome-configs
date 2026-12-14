@@ -1,6 +1,5 @@
 substitutions:
   name: hass-sensecap-kitchen-sonos
-  speaker_entity: media_player.kjokken
   sonos_1: media_player.kjokken
   sonos_2: media_player.stua
   friendly_name: "SenseCAP Kitchen Sonos"
@@ -126,7 +125,7 @@ sensor:
   # Speaker volume (0.0 - 1.0)
   - platform: homeassistant
     id: speaker_volume
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     attribute: volume_level
 
     on_value:
@@ -193,7 +192,7 @@ text_sensor:
   # Song title
   - platform: homeassistant
     id: media_title
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     attribute: media_title
 
     on_value:
@@ -206,7 +205,7 @@ text_sensor:
   # Artist
   - platform: homeassistant
     id: media_artist
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     attribute: media_artist
 
     on_value:
@@ -219,7 +218,7 @@ text_sensor:
   # Album
   - platform: homeassistant
     id: media_album
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     attribute: media_album_name
 
     on_value:
@@ -232,7 +231,7 @@ text_sensor:
   # Playback state
   - platform: homeassistant
     id: playback_state
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     
     on_value:
       then:
@@ -246,7 +245,7 @@ text_sensor:
   # Mute state
   - platform: homeassistant
     id: mute_state
-    entity_id: ${speaker_entity}
+    entity_id: ${sonos_1}
     attribute: is_volume_muted
     
     on_value:
@@ -469,7 +468,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_previous_track
                   data:
-                    entity_id: ${speaker_entity}
+                    entity_id: ${sonos_1}
 
         # Play / Pause
         - button:
@@ -491,7 +490,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_play_pause
                   data:
-                    entity_id: ${speaker_entity}
+                    entity_id: ${sonos_1}
 
         # Next
         - button:
@@ -511,7 +510,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_next_track
                   data:
-                    entity_id: ${speaker_entity}
+                    entity_id: ${sonos_1}
 
         # ====================================
         # VOLUME
@@ -552,7 +551,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.volume_down
                   data:
-                    entity_id: ${speaker_entity}
+                    entity_id: ${sonos_1}
 
         # Volume bar
         - bar:
@@ -593,7 +592,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.volume_up
                   data:
-                    entity_id: ${speaker_entity}
+                    entity_id: ${sonos_1}
 
         # Mute toggle
         - button:
@@ -619,13 +618,13 @@ lvgl:
                     - homeassistant.action:
                         action: media_player.volume_mute
                         data:
-                          entity_id: ${speaker_entity}
+                          entity_id: ${sonos_1}
                           is_volume_muted: "false"
                   else:
                     - homeassistant.action:
                         action: media_player.volume_mute
                         data:
-                          entity_id: ${speaker_entity}
+                          entity_id: ${sonos_1}
                           is_volume_muted: "true"
 
     - id: favourites_page
