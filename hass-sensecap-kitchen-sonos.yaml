@@ -638,6 +638,37 @@ lvgl:
             text_font: f_18
             text_color: 0xAABBCD
             
+    - id: favourites_page
+      bg_color: 0x101820
+      bg_opa: COVER
+      pad_all: 0
+      scrollable: false
+      
+      on_swipe_left:
+        - lvgl.page.next:
+      on_swipe_right:
+        - lvgl.page.previous:
+
+      widgets:
+        # =====================================
+        # HEADER
+        # =====================================
+
+        - label:
+            x: 20
+            y: 15
+            text: "FAVORITTER"
+            text_font: f_28
+            text_color: 0xFFFFFF
+
+        - label:
+            x: 20
+            y: 52
+            hidden: true
+            text: "Speaker grouping & volume"
+            text_font: f_14
+            text_color: 0xAABBCD
+
         - container:
             x: 20
             y: 405
@@ -697,36 +728,6 @@ lvgl:
                         text_color: 0x811d7f
                         text: "P7"
 
-    - id: favourites_page
-      bg_color: 0x101820
-      bg_opa: COVER
-      pad_all: 0
-      scrollable: false
-      
-      on_swipe_left:
-        - lvgl.page.next:
-      on_swipe_right:
-        - lvgl.page.previous:
-
-      widgets:
-        # =====================================
-        # HEADER
-        # =====================================
-
-        - label:
-            x: 20
-            y: 15
-            text: "FAVORITTER"
-            text_font: f_28
-            text_color: 0xFFFFFF
-
-        - label:
-            x: 20
-            y: 52
-            hidden: true
-            text: "Speaker grouping & volume"
-            text_font: f_14
-            text_color: 0xAABBCD
             
     - id: sonos_group_page
       bg_color: 0x101820
