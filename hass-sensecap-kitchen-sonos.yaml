@@ -644,6 +644,25 @@ lvgl:
         - lvgl.page.next:
       on_swipe_right:
         - lvgl.page.previous:
+
+      widgets:
+        # =====================================
+        # HEADER
+        # =====================================
+
+        - label:
+            x: 20
+            y: 15
+            text: "FAVORITTER"
+            text_font: f_28
+            text_color: 0xFFFFFF
+
+        - label:
+            x: 20
+            y: 52
+            text: "Speaker grouping & volume"
+            text_font: f_14
+            text_color: 0xAABBCD
     - id: sonos_group_page
       bg_color: 0x101820
       bg_opa: COVER
