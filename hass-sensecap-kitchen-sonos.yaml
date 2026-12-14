@@ -340,6 +340,7 @@ lvgl:
             tabs:
               - name: "\uf04b"
               - name: "\uf004"
+              - name: "\uf5fd"
     - id: main_page
       bg_color: 0x101820
       bg_opa: COVER
