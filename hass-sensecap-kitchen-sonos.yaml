@@ -391,6 +391,9 @@ lvgl:
     - timeout: 30s
       then:
         - lvgl.page.show: main_page
+        - lvgl.widget.update: {id: nav_home, state: {checked: true}}
+        - lvgl.widget.update: {id: nav_controls, state: {checked: false}}
+        - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
           
   pages:
     - id: main_page
