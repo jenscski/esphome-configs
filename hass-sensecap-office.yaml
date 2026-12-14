@@ -22,6 +22,10 @@ packages:
 #esphome:
 #  build_path: "/config/esphome/.esphome/build/${name}"
 
+globals:
+  - id: forecast
+    type: JsonObjectConst
+
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
