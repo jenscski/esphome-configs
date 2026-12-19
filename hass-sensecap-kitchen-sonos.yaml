@@ -24,15 +24,19 @@ packages:
 http_request:
 
 online_image:
-  id: img_cover
+  id: cover_art
   type: RGB565
   format: AUTO
   resize: 480x480
   url: 'https://kokebok.skibakk.net/images/1797629207663/ee711add-1455-426e-8743-2a2613087662.jpg'
+  on_download_finished:
+    - lvgl.image.update:
+        id: cover_widget
+        src: cover_art
 
 wifi:
   on_connect:
-    - component.update: img_cover
+    - component.update: cover_art
 
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
@@ -419,7 +423,7 @@ lvgl:
             id: cover_widget
             width: 100%
             height: 100%
-            src: img_cover
+            src: cover_art
 
         - label:
             x: 20
