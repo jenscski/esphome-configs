@@ -496,7 +496,7 @@ lvgl:
             id: album_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 297
+            y: 300
             width: 440
             height: 20
             text_font: f_16
@@ -509,7 +509,7 @@ lvgl:
             id: artist_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 317
+            y: 326
             width: 440
             height: 20
             text_font: f_16
