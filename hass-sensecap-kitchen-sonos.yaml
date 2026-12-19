@@ -364,6 +364,7 @@ lvgl:
       text_align: CENTER
       text_font: montserrat_18
       text_color: 0xDBADFF
+      
   top_layer:
     widgets:
       - container:
