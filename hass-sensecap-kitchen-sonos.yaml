@@ -483,12 +483,12 @@ lvgl:
             align: TOP_MID
             y: 268
             width: 440
-            height: 34
+            height: 29
             long_mode: SCROLL_CIRCULAR
             text_align: CENTER
             text_font: f_28
             text_color: 0xF5ECFF
-            text: "Violet Horizon"
+            text: "ÆØÅæøåjg"
             bg_color: 0xff0000
             bg_opa: COVER
             
