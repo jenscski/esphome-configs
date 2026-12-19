@@ -276,7 +276,16 @@ text_sensor:
               format: "%s"
               args:
                 - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
-
+  - id: media_url
+    platform: homeassistant
+    entity_id: ${sonos_1}
+    attribute: entity_picture
+    filters:
+      - prepend: "http://192.168.1.10:8123"
+    on_value:
+      - online_image.set_url:
+          id: cover_art
+          url: !lambda 'return x;'
 # ============================================
 # LVGL INTERFACE
 # ============================================
