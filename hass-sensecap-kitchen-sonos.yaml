@@ -518,7 +518,9 @@ lvgl:
             y: 349
             width: 64
             height: 64
-            bg_opa: TRANSP
+            #bg_opa: TRANSP
+            bg_opa: COVER
+            bg_color: 0x211740
             pressed:
               bg_opa: COVER
               bg_color: 0x211740
