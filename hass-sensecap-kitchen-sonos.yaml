@@ -423,6 +423,7 @@ lvgl:
     
           - button:
               id: nav_settings
+              hidden: true
               styles: nav_button_style
               align: BOTTOM_RIGHT
               checked:
