@@ -15,6 +15,7 @@ substitutions:
       "\uF1EB", # WiFi
       "\uf004", # heart
       "\uf5fd", # layer-group
+      "\uf068", # layer-group
     ]
 
 packages:
