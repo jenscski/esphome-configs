@@ -445,7 +445,7 @@ lvgl:
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
-            y: 100
+            y: 110
             width: 64
             height: 64
             bg_color: 0x6E31C4
