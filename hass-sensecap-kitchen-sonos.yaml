@@ -17,6 +17,7 @@ substitutions:
       "\uf5fd", # layer-group
       "\uf068", # Minus
       "\uF067", # Plus
+      "\uf053", # chevron-left
     ]
 
 packages:
