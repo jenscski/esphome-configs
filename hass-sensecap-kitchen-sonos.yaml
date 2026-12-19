@@ -265,14 +265,14 @@ text_sensor:
     id: playback_state
     entity_id: ${sonos_1}
     
-#    on_value:
-#      then:
-#        - lvgl.label.update:
-#            id: play_pause_icon
-#            text:
-#              format: "%s"
-#              args:
-#                - 'x == "playing" ? "\uf04c" : "\uf04b"'
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: music_player_play_icon
+            text:
+              format: "%s"
+              args:
+                - 'x == "playing" ? "\uf04c" : "\uf04b"'
 
   # Mute state
   - platform: homeassistant
