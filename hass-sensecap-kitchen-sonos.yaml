@@ -597,6 +597,26 @@ lvgl:
                   data:
                     entity_id: "${sonos_1}"
                     
+        # Volume bar
+        - bar:
+            id: volume_bar
+            x: 96
+            y: 298
+            #width: 220
+            width: 296
+            height: 30
+            min_value: 0
+            max_value: 100
+            value: 0
+            radius: 8
+            bg_color: 0x344452
+            bg_opa: COVER
+
+            indicator:
+              bg_color: 0x20CFC7
+              bg_opa: COVER
+              radius: 8
+              
         - slider:
             id: music_player_volume
             hidden: true
