@@ -495,6 +495,7 @@ lvgl:
             y: 302
             width: 440
             height: 22
+            text_font: f_14
             long_mode: SCROLL_CIRCULAR
             text: "Album: Afterglow"
             
@@ -505,6 +506,7 @@ lvgl:
             y: 324
             width: 440
             height: 22
+            text_font: f_14
             long_mode: SCROLL_CIRCULAR
             text: "Artist: Northline"
             
