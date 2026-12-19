@@ -610,9 +610,8 @@ lvgl:
             radius: 8
             bg_color: 0x344452
             bg_opa: COVER
-
             indicator:
-              bg_color: 0x20CFC7
+              bg_color: 0xB46EFB
               bg_opa: COVER
               radius: 8
               
