@@ -288,7 +288,7 @@ text_sensor:
     on_value:
       - lvgl.widget.hide: cover_widget
       - if:
-          lambda: return x.empty() || x == "None";
+          lambda: return x.empty() || x == "http://192.168.2.10:8123None";
           then:
             - logger.log: 'Skipping cover_art'
           else:
