@@ -614,41 +614,7 @@ lvgl:
               bg_color: 0xB46EFB
               bg_opa: COVER
               radius: 8
-              
-        - slider:
-            id: music_player_volume
-            hidden: true
-            x: 99
-            y: 425
-            width: 282
-            height: 13
-            min_value: 0
-            max_value: 100
-            value: 76
-            animated: false
-            pad_all: 0
-            radius: 65535
-            border_width: 0
-            outline_width: 0
-            bg_color: 0x432E75
-            bg_opa: COVER
-            indicator:
-              radius: 65535
-              bg_color: 0xB46EFB
-              bg_opa: COVER
-            knob:
-              radius: 65535
-              pad_all: 8
-              bg_color: 0xDFBDFC
-              bg_opa: COVER
-            ext_click_area: 16
-            on_release:
-              - homeassistant.action:
-                  action: media_player.volume_set
-                  data:
-                    entity_id: "${sonos_1}"
-                    volume_level: !lambda return x / 100.0f;
-                    
+                                  
         - button:
             styles: music_player_button_style
             x: 401
