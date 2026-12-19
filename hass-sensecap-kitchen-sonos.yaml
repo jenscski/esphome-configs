@@ -160,10 +160,10 @@ sensor:
 
     on_value:
       then:
-#        - lvgl.bar.update:
-#            id: volume_bar
-#            value: !lambda |-
-#              return (int)(x * 100.0f + 0.5f);
+        - lvgl.bar.update:
+            id: volume_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
 
 #        - lvgl.label.update:
 #            id: volume_label
