@@ -618,8 +618,8 @@ lvgl:
 
         - label:
             id: volume_label
-            x: 365
-            y: 245
+            x: 99
+            y: 423
             width: 282
             text: "--%"
             text_font: f_14
