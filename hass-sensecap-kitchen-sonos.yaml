@@ -489,6 +489,8 @@ lvgl:
             text_font: f_28
             text_color: 0xF5ECFF
             text: "Violet Horizon"
+            bg_color: 0xff0000
+            bg_opa: COVER
             
         - label:
             id: album_label
