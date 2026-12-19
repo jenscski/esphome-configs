@@ -22,6 +22,12 @@ packages:
   sensecap: !include packages/sensecap.yaml
 
 http_request:
+
+online_image:
+  id: img_cover
+  type: RGB565
+  format: AUTO
+  url: 'https://kokebok.skibakk.net/images/1797629207663/ee711add-1455-426e-8743-2a2613087662.jpg'
   
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
