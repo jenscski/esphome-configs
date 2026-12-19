@@ -497,6 +497,7 @@ lvgl:
             height: 22
             long_mode: SCROLL_CIRCULAR
             text: "Artist: Northline"
+            
         - button:
             styles: music_player_button_style
             x: 87
