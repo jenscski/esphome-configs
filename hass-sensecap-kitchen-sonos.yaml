@@ -575,6 +575,7 @@ lvgl:
                   action: media_player.media_next_track
                   data:
                     entity_id: "${sonos_1}"
+                    
         - button:
             styles: music_player_button_style
             x: 39
