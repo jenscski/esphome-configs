@@ -339,7 +339,7 @@ lvgl:
       shadow_width: 0
       shadow_opa: TRANSP
       bg_color: 0x19232D
-      bg_opa: COVER
+      bg_opa: 60%
 
     - id: nav_button_style
       width: 160
