@@ -542,7 +542,7 @@ lvgl:
         - button:
             styles: music_player_button_style
             x: 329
-            y: 337
+            y: 346
             width: 64
             height: 64
             bg_opa: TRANSP
