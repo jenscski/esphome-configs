@@ -464,6 +464,7 @@ lvgl:
             src: cover_art
             align: TOP_MID
             y: 12
+            
         - label:
             id: song_label
             align: TOP_MID
@@ -475,6 +476,7 @@ lvgl:
             text_font: montserrat_28
             text_color: 0xF5ECFF
             text: "Violet Horizon"
+            
         - label:
             id: album_label
             styles: music_player_meta_style
@@ -484,6 +486,7 @@ lvgl:
             height: 22
             long_mode: DOT
             text: "Album: Afterglow"
+            
         - label:
             id: artist_label
             styles: music_player_meta_style
