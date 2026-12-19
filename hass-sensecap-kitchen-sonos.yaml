@@ -554,6 +554,7 @@ lvgl:
                   action: media_player.media_play_pause
                   data:
                     entity_id: "${sonos_1}"
+                    
         - button:
             styles: music_player_button_style
             x: 329
