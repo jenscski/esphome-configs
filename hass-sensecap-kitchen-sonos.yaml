@@ -599,6 +599,7 @@ lvgl:
                     
         - slider:
             id: music_player_volume
+            hidden: true
             x: 99
             y: 425
             width: 282
