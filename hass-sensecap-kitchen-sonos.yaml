@@ -482,7 +482,7 @@ lvgl:
             id: album_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 286
+            y: 302
             width: 440
             height: 22
             long_mode: SCROLL_CIRCULAR
