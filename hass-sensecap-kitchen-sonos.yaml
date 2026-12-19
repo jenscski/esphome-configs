@@ -642,6 +642,9 @@ lvgl:
             text: "\uf053 FAVORITTER"
             text_font: f_28
             text_color: 0xFFFFFF
+            on_click:
+              then:
+                - lvgl.page.show: main_page
 
         - label:
             x: 20
