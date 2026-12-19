@@ -463,7 +463,7 @@ lvgl:
             id: cover_widget
             src: cover_art
             align: TOP_MID
-            y: 17
+            y: 12
         - label:
             id: song_label
             align: TOP_MID
