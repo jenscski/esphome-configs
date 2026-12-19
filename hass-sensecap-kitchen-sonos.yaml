@@ -483,7 +483,7 @@ lvgl:
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
-            y: 20
+            y: 40
             width: 64
             height: 64
             bg_opa: TRANSP
@@ -500,7 +500,7 @@ lvgl:
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
-            y: 90
+            y: 110
             width: 64
             height: 64
             bg_opa: TRANSP
