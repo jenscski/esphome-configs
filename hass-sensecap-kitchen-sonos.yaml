@@ -602,9 +602,9 @@ lvgl:
         - bar:
             id: volume_bar
             x: 99
-            y: 425
+            y: 423
             width: 282
-            height: 13
+            height: 20
             min_value: 0
             max_value: 100
             value: 0
