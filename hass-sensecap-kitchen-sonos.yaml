@@ -489,7 +489,7 @@ lvgl:
             text_align: CENTER
             text_font: f_28
             text_color: 0xF5ECFF
-            text: ""
+            text: "–"
             
         - label:
             id: album_label
@@ -500,7 +500,7 @@ lvgl:
             height: 20
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
-            text: ""
+            text: "–"
             
         - label:
             id: artist_label
@@ -511,7 +511,7 @@ lvgl:
             height: 20
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
-            text: ""
+            text: "–"
             
         - button:
             styles: music_player_button_style
