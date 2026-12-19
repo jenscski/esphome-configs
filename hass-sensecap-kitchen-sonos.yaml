@@ -489,7 +489,7 @@ lvgl:
             height: SIZE_CONTENT
             text: ""
             text_font: f_16
-            text_color: 0x8899AA
+            text_color: 0xD0D8DF
             long_mode: SCROLL_CIRCULAR
 
 
