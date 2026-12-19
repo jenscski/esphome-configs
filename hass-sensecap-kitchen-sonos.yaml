@@ -427,7 +427,7 @@ lvgl:
             y: 40
             width: 64
             height: 64
-            bg_opa: COVER
+            bg_opa: TRANSP
             pressed:
               bg_opa: COVER
               bg_color: 0x6E31C4
@@ -447,7 +447,7 @@ lvgl:
             y: 110
             width: 64
             height: 64
-            bg_opa: COVER
+            bg_opa: TRANSP
             pressed:
               bg_opa: COVER
               bg_color: 0x6E31C4
