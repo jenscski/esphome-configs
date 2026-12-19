@@ -539,10 +539,10 @@ lvgl:
             y: 349
             width: 72
             height: 72
-            bg_color: 0xB56FFA
-            bg_opa: COVER
+            bg_opa: TRANSP
             pressed:
-              bg_color: 0x9351D8
+              bg_opa: COVER
+              bg_color: 0x211740
             widgets:
               - label:
                   id: music_player_play_icon
