@@ -624,7 +624,7 @@ lvgl:
             text: "--%"
             text_font: f_14
             text_color: 0xFFFFFF
-            text_align: RIGHT
+            text_align: CENTER
                                   
         - button:
             styles: music_player_button_style
