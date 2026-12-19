@@ -469,7 +469,7 @@ lvgl:
         - label:
             id: song_label
             align: TOP_MID
-            y: 253
+            y: 268
             width: 440
             height: 34
             long_mode: SCROLL_CIRCULAR
