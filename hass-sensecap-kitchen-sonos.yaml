@@ -481,7 +481,7 @@ lvgl:
         - label:
             id: song_label
             align: TOP_MID
-            y: 268
+            y: 271
             width: 440
             height: 29
             long_mode: SCROLL_CIRCULAR
@@ -494,7 +494,7 @@ lvgl:
             id: album_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 300
+            y: 303
             width: 440
             height: 20
             text_font: f_16
@@ -505,7 +505,7 @@ lvgl:
             id: artist_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 323
+            y: 326
             width: 440
             height: 20
             text_font: f_16
