@@ -495,11 +495,7 @@ lvgl:
                   align: CENTER
                   text_font: f_18
                   text: "\uF068" # Minus
-            on_click:
-              - homeassistant.action:
-                  action: media_player.volume_down
-                  data:
-                    entity_id: "${sonos_1}"
+                  
         - label:
             id: song_label
             align: TOP_MID
