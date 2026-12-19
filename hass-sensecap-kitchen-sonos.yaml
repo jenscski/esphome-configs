@@ -441,7 +441,7 @@ lvgl:
               then:
                 - lvgl.page.show: favourites_page
                   
-        - button: # favorites
+        - button: # sonos group
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
