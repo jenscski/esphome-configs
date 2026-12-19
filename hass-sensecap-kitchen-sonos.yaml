@@ -35,10 +35,6 @@ image:
           id: cover_widget
           src: cover_art
 
-wifi:
-  on_connect:
-    - component.update: cover_art
-
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
   on_client_connected:
