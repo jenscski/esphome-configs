@@ -515,6 +515,9 @@ lvgl:
                   align: CENTER
                   text_font: f_36
                   text: "\uf5fd" # Heart
+            on_click:
+              then:
+                - lvgl.page.show: favourites_page
                   
         - label:
             id: song_label
