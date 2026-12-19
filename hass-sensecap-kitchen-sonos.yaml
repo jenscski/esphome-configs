@@ -416,7 +416,7 @@ lvgl:
         # NOW PLAYING
         # ====================================
         - image:
-            width: 100%
+            id: cover_widget
             height: 100%
             src: img_cover
 
