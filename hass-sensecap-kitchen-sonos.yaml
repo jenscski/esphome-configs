@@ -502,6 +502,8 @@ lvgl:
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
             text: "Album: Afterglow"
+            bg_color: 0x00ff00
+            bg_opa: COVER
             
         - label:
             id: artist_label
@@ -513,6 +515,8 @@ lvgl:
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
             text: "Artist: Northline"
+            bg_color: 0x0000ff
+            bg_opa: COVER
             
         - button:
             styles: music_player_button_style
