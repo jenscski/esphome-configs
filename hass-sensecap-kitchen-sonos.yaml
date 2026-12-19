@@ -34,6 +34,10 @@ image:
       - lvgl.image.update:
           id: cover_widget
           src: cover_art
+      - lvgl.widget.show: cover_widget
+    on_error:
+      then:
+        - lvgl.widget.hide: cover_widget
 
 api:
   batch_delay: 0ms  # Disable batching delay for immediate state updates  
