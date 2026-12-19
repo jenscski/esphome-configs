@@ -437,7 +437,11 @@ lvgl:
             width: 100%
             height: 100%
             src: cover_art
-
+        - container:
+            width: 100%
+            height: 100%
+            bg_color: 0xff0000
+            bg_opa: 50%
         - label:
             x: 20
             y: 12
