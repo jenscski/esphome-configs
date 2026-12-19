@@ -510,7 +510,7 @@ lvgl:
             y: 324
             width: 440
             height: 22
-            text_font: f_14
+            text_font: f_16
             long_mode: SCROLL_CIRCULAR
             text: "Artist: Northline"
             
