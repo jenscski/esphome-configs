@@ -50,6 +50,9 @@ api:
     - lvgl.widget.show: lbl_hastatus
     - delay: 3s
     - lambda: |-
+        lv_obj_t *label = id(song_label);
+        const lv_font_t *font = lv_obj_get_style_text_font(label, LV_PART_MAIN);
+        int32_t height = lv_font_get_line_height(font);
         //const lv_font_t * font = lv_obj_get_style_text_font(lv_label_t_id_12, LV_PART_MAIN);
         //int32_t height = font ? lv_font_get_line_height(font) : 0; // or font->line_height
         //int32_t height = lv_font_get_line_height(::f_28) : 0; // or font->line_height
