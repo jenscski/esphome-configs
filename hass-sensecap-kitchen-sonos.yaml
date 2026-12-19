@@ -629,6 +629,7 @@ lvgl:
                   data:
                     entity_id: "${sonos_1}"
                     volume_level: !lambda return x / 100.0f;
+                    
         - button:
             styles: music_player_button_style
             x: 401
