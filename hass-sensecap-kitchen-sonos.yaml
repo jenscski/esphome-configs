@@ -385,6 +385,7 @@ lvgl:
               
           - button:
               id: nav_home
+              hidden: true
               styles: nav_button_style
               align: BOTTOM_LEFT
               state:
