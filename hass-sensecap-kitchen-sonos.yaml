@@ -517,7 +517,7 @@ lvgl:
                   text: "\uf5fd" # Heart
             on_click:
               then:
-                - lvgl.page.show: favourites_page
+                - lvgl.page.show: sonos_group_page
                   
         - label:
             id: song_label
