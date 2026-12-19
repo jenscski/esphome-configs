@@ -54,7 +54,7 @@ api:
         const lv_font_t *font = lv_obj_get_style_text_font(label, LV_PART_MAIN);
         int32_t height = lv_font_get_line_height(font);
         //const lv_font_t * font = lv_obj_get_style_text_font(lv_label_t_id_12, LV_PART_MAIN);
-        ESP_LOGI("TAG", "f_28: %d", height);
+        ESP_LOGI("TAG", "f_28: %ld", height);
   on_client_disconnected:
     then:
       - if:
