@@ -488,9 +488,7 @@ lvgl:
             text_align: CENTER
             text_font: f_28
             text_color: 0xF5ECFF
-            text: "ÆØÅæøåjg"
-            bg_color: 0xff0000
-            bg_opa: COVER
+            text: ""
             
         - label:
             id: album_label
@@ -501,9 +499,7 @@ lvgl:
             height: 20
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
-            text: "Album: Afterglow"
-            bg_color: 0x00ff00
-            bg_opa: COVER
+            text: ""
             
         - label:
             id: artist_label
@@ -514,9 +510,7 @@ lvgl:
             height: 20
             text_font: f_16
             long_mode: SCROLL_CIRCULAR
-            text: "Artist: Northline"
-            bg_color: 0x0000ff
-            bg_opa: COVER
+            text: ""
             
         - button:
             styles: music_player_button_style
