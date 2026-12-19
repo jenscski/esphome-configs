@@ -197,6 +197,7 @@ sensor:
 # ============================================
 
 globals:
+  
   - id: speaker_muted
     type: bool
     restore_value: no
