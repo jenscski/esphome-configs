@@ -432,6 +432,7 @@ lvgl:
         # NOW PLAYING
         # ====================================
         - image:
+            hidden: true
             id: cover_widget
             width: 100%
             height: 100%
