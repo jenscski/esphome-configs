@@ -165,12 +165,12 @@ sensor:
             value: !lambda |-
               return (int)(x * 100.0f + 0.5f);
 
-#        - lvgl.label.update:
-#            id: volume_label
-#            text:
-#              format: "%.0f%%"
-#              args:
-#                - 'x * 100.0f'
+        - lvgl.label.update:
+            id: volume_label
+            text:
+              format: "%.0f%%"
+              args:
+                - 'x * 100.0f'
                   
         - lvgl.bar.update:
             id: sonos_1_bar
