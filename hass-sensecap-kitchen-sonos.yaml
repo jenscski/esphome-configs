@@ -615,6 +615,16 @@ lvgl:
               bg_color: 0xB46EFB
               bg_opa: COVER
               radius: 10
+
+        - label:
+            id: volume_label
+            x: 365
+            y: 245
+            width: 90
+            text: "--%"
+            text_font: f_14
+            text_color: 0xFFFFFF
+            text_align: RIGHT
                                   
         - button:
             styles: music_player_button_style
