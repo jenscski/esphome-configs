@@ -289,7 +289,7 @@ text_sensor:
       - lvgl.widget.hide: cover_widget
       - if:
           lambda: return x.empty() || x == "None";
-          then:
+          else:
           - online_image.set_url:
               id: cover_art
               url: !lambda 'return x;'
