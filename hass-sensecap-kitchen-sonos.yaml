@@ -596,6 +596,7 @@ lvgl:
                   action: media_player.volume_down
                   data:
                     entity_id: "${sonos_1}"
+                    
         - slider:
             id: music_player_volume
             x: 99
