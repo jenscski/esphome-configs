@@ -507,7 +507,7 @@ lvgl:
             id: artist_label
             styles: music_player_meta_style
             align: TOP_MID
-            y: 317
+            y: 324
             width: 440
             height: 20
             text_font: f_16
@@ -517,7 +517,7 @@ lvgl:
         - button:
             styles: music_player_button_style
             x: 87
-            y: 337
+            y: 346
             width: 64
             height: 64
             bg_opa: TRANSP
