@@ -472,7 +472,7 @@ lvgl:
             y: 253
             width: 440
             height: 34
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
             text_align: CENTER
             text_font: f_28
             text_color: 0xF5ECFF
@@ -485,7 +485,7 @@ lvgl:
             y: 286
             width: 440
             height: 22
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
             text: "Album: Afterglow"
             
         - label:
@@ -495,7 +495,7 @@ lvgl:
             y: 308
             width: 440
             height: 22
-            long_mode: DOT
+            long_mode: SCROLL_CIRCULAR
             text: "Artist: Northline"
         - button:
             styles: music_player_button_style
