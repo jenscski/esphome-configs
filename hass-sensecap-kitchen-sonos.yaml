@@ -459,6 +459,7 @@ lvgl:
       #border_width: 0
       #scrollable: false
       widgets:
+        
         - image:
             id: cover_widget
             src: cover_art
@@ -515,7 +516,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_previous_track
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
         - button:
             styles: music_player_button_style
             x: 204
@@ -536,7 +537,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_play_pause
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
         - button:
             styles: music_player_button_style
             x: 329
@@ -556,7 +557,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.media_next_track
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
         - button:
             styles: music_player_button_style
             x: 39
@@ -576,7 +577,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.volume_down
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
         - slider:
             id: music_player_volume
             x: 99
@@ -607,7 +608,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.volume_set
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
                     volume_level: !lambda return x / 100.0f;
         - button:
             styles: music_player_button_style
@@ -628,7 +629,7 @@ lvgl:
               - homeassistant.action:
                   action: media_player.volume_up
                   data:
-                    entity_id: "${music_player_entity}"
+                    entity_id: "${sonos_1}"
 
     - id: favourites_page
 
