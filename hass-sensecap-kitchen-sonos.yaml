@@ -286,6 +286,7 @@ text_sensor:
     filters:
       - prepend: "http://192.168.2.10:8123"
     on_value:
+      - lvgl.widget.hide: cover_widget
       - online_image.set_url:
           id: cover_art
           url: !lambda 'return x;'
