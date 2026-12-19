@@ -365,7 +365,7 @@ lvgl:
       
     - id: music_player_meta_style
       text_align: CENTER
-      text_font: montserrat_18
+      text_font: f_18
       text_color: 0xDBADFF
       
   top_layer:
@@ -473,7 +473,7 @@ lvgl:
             height: 34
             long_mode: DOT
             text_align: CENTER
-            text_font: montserrat_28
+            text_font: f_28
             text_color: 0xF5ECFF
             text: "Violet Horizon"
             
@@ -509,7 +509,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_42
+                  text_font: f_36
                   text: "\uF048" # Previous
             on_click:
               - homeassistant.action:
@@ -530,7 +530,7 @@ lvgl:
               - label:
                   id: music_player_play_icon
                   align: CENTER
-                  text_font: montserrat_40
+                  text_font: f_36
                   text: "\uF04B" # Play; replaced by Pause when HA reports playing
             on_click:
               - homeassistant.action:
@@ -550,7 +550,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_42
+                  text_font: f_36
                   text: "\uF051" # Next
             on_click:
               - homeassistant.action:
@@ -570,7 +570,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_18
+                  text_font: f_18
                   text: "\uF068" # Minus
             on_click:
               - homeassistant.action:
@@ -622,7 +622,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_18
+                  text_font: f_18
                   text: "\uF067" # Plus
             on_click:
               - homeassistant.action:
