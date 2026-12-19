@@ -427,11 +427,10 @@ lvgl:
             y: 40
             width: 64
             height: 64
-            bg_color: 0x6E31C4
             bg_opa: COVER
             pressed:
               bg_opa: COVER
-              bg_color: 0x211740
+              bg_color: 0x6E31C4
             widgets:
               - label:
                   align: CENTER
@@ -448,11 +447,10 @@ lvgl:
             y: 110
             width: 64
             height: 64
-            bg_color: 0x6E31C4
             bg_opa: COVER
             pressed:
               bg_opa: COVER
-              bg_color: 0x211740
+              bg_color: 0x6E31C4
             widgets:
               - label:
                   align: CENTER
