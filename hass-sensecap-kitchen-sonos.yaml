@@ -351,7 +351,19 @@ lvgl:
       bg_opa: COVER
       bg_color: 0x222D38
       text_color: 0xFFFFFF
-
+      
+    - id: music_player_button_style
+      radius: 65535
+      border_width: 0
+      outline_width: 0
+      shadow_width: 0
+      pad_all: 0
+      text_color: 0xF5ECFF
+      
+    - id: music_player_meta_style
+      text_align: CENTER
+      text_font: montserrat_18
+      text_color: 0xDBADFF
   top_layer:
     widgets:
       - container:
@@ -432,6 +444,180 @@ lvgl:
         - lvgl.widget.update: {id: nav_settings, state: {checked: false}}
           
   pages:
+    - id: music_player_page
+      bg_color: 0x04051C
+      bg_opa: COVER
+      pad_all: 0
+      border_width: 0
+      scrollable: false
+      widgets:
+        - image:
+            src: cover_art
+            align: TOP_MID
+            y: 17
+        - label:
+            id: music_player_title
+            align: TOP_MID
+            y: 253
+            width: 440
+            height: 34
+            long_mode: DOT
+            text_align: CENTER
+            text_font: montserrat_28
+            text_color: 0xF5ECFF
+            text: "Violet Horizon"
+        - label:
+            id: music_player_album
+            styles: music_player_meta_style
+            align: TOP_MID
+            y: 286
+            width: 440
+            height: 22
+            long_mode: DOT
+            text: "Album: Afterglow"
+        - label:
+            id: music_player_artist
+            styles: music_player_meta_style
+            align: TOP_MID
+            y: 308
+            width: 440
+            height: 22
+            long_mode: DOT
+            text: "Artist: Northline"
+        - button:
+            styles: music_player_button_style
+            x: 87
+            y: 337
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: 0x211740
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_42
+                  text: "\uF048" # Previous
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_previous_track
+                  data:
+                    entity_id: "${music_player_entity}"
+        - button:
+            styles: music_player_button_style
+            x: 204
+            y: 333
+            width: 72
+            height: 72
+            bg_color: 0xB56FFA
+            bg_opa: COVER
+            pressed:
+              bg_color: 0x9351D8
+            widgets:
+              - label:
+                  id: music_player_play_icon
+                  align: CENTER
+                  text_font: montserrat_40
+                  text: "\uF04B" # Play; replaced by Pause when HA reports playing
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_play_pause
+                  data:
+                    entity_id: "${music_player_entity}"
+        - button:
+            styles: music_player_button_style
+            x: 329
+            y: 337
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: 0x211740
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_42
+                  text: "\uF051" # Next
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_next_track
+                  data:
+                    entity_id: "${music_player_entity}"
+        - button:
+            styles: music_player_button_style
+            x: 39
+            y: 413
+            width: 40
+            height: 40
+            bg_color: 0x6E31C4
+            bg_opa: COVER
+            pressed:
+              bg_color: 0x9056E2
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_18
+                  text: "\uF068" # Minus
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_down
+                  data:
+                    entity_id: "${music_player_entity}"
+        - slider:
+            id: music_player_volume
+            x: 99
+            y: 425
+            width: 282
+            height: 13
+            min_value: 0
+            max_value: 100
+            value: 76
+            animated: false
+            pad_all: 0
+            radius: 65535
+            border_width: 0
+            outline_width: 0
+            bg_color: 0x432E75
+            bg_opa: COVER
+            indicator:
+              radius: 65535
+              bg_color: 0xB46EFB
+              bg_opa: COVER
+            knob:
+              radius: 65535
+              pad_all: 8
+              bg_color: 0xDFBDFC
+              bg_opa: COVER
+            ext_click_area: 16
+            on_release:
+              - homeassistant.action:
+                  action: media_player.volume_set
+                  data:
+                    entity_id: "${music_player_entity}"
+                    volume_level: !lambda return x / 100.0f;
+        - button:
+            styles: music_player_button_style
+            x: 401
+            y: 413
+            width: 40
+            height: 40
+            bg_color: 0x6E31C4
+            bg_opa: COVER
+            pressed:
+              bg_color: 0x9056E2
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_18
+                  text: "\uF067" # Plus
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_up
+                  data:
+                    entity_id: "${music_player_entity}"
+
     - id: main_page
             
       widgets:
