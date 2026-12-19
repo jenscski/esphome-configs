@@ -276,6 +276,8 @@ text_sensor:
               format: "%s"
               args:
                 - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
+
+      # cover art
   - id: media_url
     platform: homeassistant
     entity_id: ${sonos_1}
