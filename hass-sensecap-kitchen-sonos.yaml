@@ -537,8 +537,8 @@ lvgl:
             styles: music_player_button_style
             x: 204
             y: 349
-            width: 72
-            height: 72
+            width: 64
+            height: 64
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
