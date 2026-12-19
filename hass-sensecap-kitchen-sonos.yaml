@@ -281,7 +281,7 @@ text_sensor:
     entity_id: ${sonos_1}
     attribute: entity_picture
     filters:
-      - prepend: "http://192.168.1.10:8123"
+      - prepend: "http://192.168.2.10:8123"
     on_value:
       - online_image.set_url:
           id: cover_art
