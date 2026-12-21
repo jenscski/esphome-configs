@@ -118,7 +118,11 @@ packet_transport:
     providers:
       - name: sensecap-rp2040
 
-# Example configuration entry
+color:
+  - id: adsf
+    hex: 6E31C4
+
+    # Example configuration entry
 select:
   - platform: template
     name: "Theme"
