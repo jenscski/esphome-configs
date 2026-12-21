@@ -325,9 +325,10 @@ text_sensor:
             - x.c_str()
       - lambda: |-
           JsonDocument doc;
-          deserializeJson(doc, x);
+          DeserializationError error = deserializeJson(doc, x);
           JsonObject array = doc.to<JsonObject>();
 
+          ESP_LOGI("TAG", "error: %s", error.c_str());
           ESP_LOGI("TAG", "array: %d", array.size());
           
 # ============================================
