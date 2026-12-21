@@ -266,7 +266,6 @@ text_sensor:
 
                   auto max_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
                   auto min_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
-
                   ESP_LOGI("weather", "min=%0.1f, max=%0.1f", min_temp_1, max_temp_1);
 
 #              - lvgl.label.update: 
