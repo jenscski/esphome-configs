@@ -323,6 +323,9 @@ text_sensor:
           format: "%s"
           args:
             - x.c_str()
+      - lambda: |-
+          DynamicJsonDocument doc(2048);
+          deserializeJson(doc, x);
 # ============================================
 # LVGL INTERFACE
 # ============================================
