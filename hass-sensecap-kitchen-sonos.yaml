@@ -132,7 +132,7 @@ select:
         - logger.log:
             format: "Theme: %s"
             args:
-              - x.c_str();
+              - x.c_str()
     
 binary_sensor:
   - platform: packet_transport
