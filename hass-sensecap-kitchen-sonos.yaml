@@ -395,7 +395,7 @@ lvgl:
       
     - id: music_player_meta_style
       text_align: CENTER
-      text_color: 0xDBADFF
+      text_color: c_meta_color
       align: TOP_MID
       width: 100%
       height: 20
