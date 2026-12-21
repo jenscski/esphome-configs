@@ -330,7 +330,7 @@ text_sensor:
           for (JsonObject elem : doc.as<JsonArray>()) {
             String str = elem.as<String>();
 
-            ESP_LOGD("TAG", "%s", str.c_str());
+            ESP_LOGI("TAG", "%s", str.c_str());
           } 
 # ============================================
 # LVGL INTERFACE
