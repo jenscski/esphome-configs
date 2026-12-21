@@ -125,7 +125,8 @@ color:
     hex: 9056e2 #9056e2
   - id: adsfdfa
     hex: 211740 #211740
-  - id
+  - id: ups
+    hex: DBADFF #DBADFF
 
     # Example configuration entry
 select:
