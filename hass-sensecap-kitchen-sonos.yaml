@@ -326,6 +326,12 @@ text_sensor:
       - lambda: |-
           DynamicJsonDocument doc(2048);
           deserializeJson(doc, x);
+          
+          for (JsonObject elem : doc.as<JsonArray>()) {
+            String str = elem.as<String>();
+
+            ESP_LOGD("TAG", "%s", str.c_str());
+          } 
 # ============================================
 # LVGL INTERFACE
 # ============================================
