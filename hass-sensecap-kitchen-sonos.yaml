@@ -120,7 +120,7 @@ packet_transport:
 
 color:
   - id: c_background
-    hex: f00000
+    hex: 101820
   - id: adsf
     hex: 6E31C4 #6E31C4
   - id: asdf 
