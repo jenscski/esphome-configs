@@ -325,6 +325,10 @@ text_sensor:
             - x.c_str()
       - lambda: |-
           json::parse_json(x, [](JsonObject root) -> bool {
+            JsonArray array = root.as<JsonArray>();
+
+            ESP_LOGD("TAG","Array: %d", array.size());
+            
             if (root["vol"]) {
                 //id(player_volume).publish_state(root["vol"]);
                 return true;
