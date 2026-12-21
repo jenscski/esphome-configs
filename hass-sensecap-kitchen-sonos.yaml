@@ -324,14 +324,16 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          JsonDocument doc(2048);
-          deserializeJson(doc, x);
-          
-          for (JsonObject elem : doc.as<JsonArray>()) {
-            auto str = elem.as<String>();
-
-            ESP_LOGI("TAG", "%s", str.c_str());
-          } 
+          json::parse_json(x, [](JsonObject root) -> bool {
+            if (root["vol"]) {
+                //id(player_volume).publish_state(root["vol"]);
+                return true;
+            }
+            else {
+              ESP_LOGD(TAG,"No 'vol' key in this json!");
+              return false;
+            }
+          });
 # ============================================
 # LVGL INTERFACE
 # ============================================
