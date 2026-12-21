@@ -120,7 +120,7 @@ packet_transport:
 
 color:
   - id: c_background
-    hex: 101820
+    hex: 101820 #101820
   - id: c_button_dark
     hex: 6E31C4 #6E31C4
   - id: c_button_pressed_light 
