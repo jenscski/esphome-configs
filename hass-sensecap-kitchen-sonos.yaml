@@ -131,6 +131,10 @@ color:
     hex: DBADFF #DBADFF
   - id: c_text_color
     hex: f5ecff #f5ecff
+  - id: c_bar_bg
+    hex: 344452
+  - id: c_bar_indicator
+    hex: B46EFB
 
 binary_sensor:
   - platform: packet_transport
