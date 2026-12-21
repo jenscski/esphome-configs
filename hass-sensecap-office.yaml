@@ -264,6 +264,11 @@ text_sensor:
               - lambda: |-
                   id(forecast) = response["response"]["weather.hjem"]["forecast"][1];
 
+                  auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
+                  auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
+                  auto min_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["templow"].as<float>();
+                  ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_0, max_temp_0, condition_0.c_str());
+                  
                   auto condition_1 = response["response"]["weather.hjem"]["forecast"][1]["condition"].as<std::string>();
                   auto max_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
                   auto min_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
@@ -288,7 +293,7 @@ text_sensor:
                   auto max_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["temperature"].as<float>();
                   auto min_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["templow"].as<float>();
                   ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
-
+                  
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
