@@ -263,6 +263,13 @@ text_sensor:
             on_success:
               - lambda: |-
                   id(forecast) = response["response"]["weather.hjem"]["forecast"][1];
+
+                  auto max_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["temperature"];
+                  auto min_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["templow"];
+
+                  ESP_LOGI("weather", "min=%s, max=%s", min_temp_1.c_str(), max_temp1.c_str())
+
+                  
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
