@@ -607,7 +607,6 @@ lvgl:
             width: 282
             text: "--%"
             text_font: f_14
-            text_color: 0xFFFFFF
             text_align: CENTER
                                   
         - button:
