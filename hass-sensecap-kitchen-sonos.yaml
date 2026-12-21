@@ -379,6 +379,7 @@ lvgl:
       bg_opa: COVER
       pad_all: 0
       scrollable: false
+      text_color: 0xffffff
 
   style_definitions:
 
