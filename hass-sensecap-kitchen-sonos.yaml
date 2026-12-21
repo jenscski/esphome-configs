@@ -382,7 +382,7 @@ lvgl:
  #     text_color: 0xffffff
 
     label:
-      text_color: 0xff00ff
+      text_color: 0xffffff
 
   style_definitions:
 
