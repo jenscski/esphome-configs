@@ -496,22 +496,14 @@ lvgl:
         - label:
             id: album_label
             styles: music_player_meta_style
-            align: TOP_MID
             y: 303
-            width: 100%
-            height: 20
-            text_font: f_16
             long_mode: SCROLL_CIRCULAR
             text: "–"
             
         - label:
             id: artist_label
             styles: music_player_meta_style
-            align: TOP_MID
             y: 326
-            width: 100%
-            height: 20
-            text_font: f_16
             long_mode: SCROLL_CIRCULAR
             text: "–"
             
