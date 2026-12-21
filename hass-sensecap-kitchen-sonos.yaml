@@ -629,7 +629,7 @@ lvgl:
             y: 413
             width: 40
             height: 40
-            bg_color: 0x6E31C4
+            bg_color: c_button_dark
             bg_opa: COVER
             pressed:
               bg_color: 0x9056E2
