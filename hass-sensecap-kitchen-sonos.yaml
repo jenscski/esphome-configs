@@ -311,6 +311,17 @@ text_sensor:
             - online_image.set_url:
                 id: cover_art
                 url: !lambda 'return x;'
+
+  # group_members
+  - id: group_members
+    platform: homeassistant
+    entity_id: ${sonos_1}
+    attribute: group_members
+    on_value:
+      - logger.log:
+          format: "%s"
+          args:
+            - x
 # ============================================
 # LVGL INTERFACE
 # ============================================
