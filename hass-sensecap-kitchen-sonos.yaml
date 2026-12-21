@@ -369,9 +369,6 @@ text_sensor:
 lvgl:
   id: my_lvgl
 
-  bg_color: 0x101820
-  text_color: 0xFFFFFF
-
   theme: 
     
     page:
