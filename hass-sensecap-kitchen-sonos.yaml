@@ -427,7 +427,6 @@ lvgl:
               x: -20
               y: 12
               text_align: right
-              text_color: 0xffffff
               hidden: true
 
   on_idle:
