@@ -324,7 +324,7 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          DynamicJsonDocument doc(2048);
+          JsonDocument doc(2048);
           deserializeJson(doc, x);
           
           for (JsonObject elem : doc.as<JsonArray>()) {
