@@ -374,7 +374,7 @@ lvgl:
   theme: 
     
     page:
-      bg_color: c_background
+      bg_color: 0xff000
       bg_opa: COVER
       pad_all: 0
       scrollable: false
