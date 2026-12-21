@@ -119,6 +119,8 @@ packet_transport:
       - name: sensecap-rp2040
 
 color:
+  - id: c_background
+    hex: f00000
   - id: adsf
     hex: 6E31C4 #6E31C4
   - id: asdf 
