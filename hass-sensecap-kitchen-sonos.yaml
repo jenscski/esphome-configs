@@ -318,10 +318,11 @@ text_sensor:
     entity_id: ${sonos_1}
     attribute: group_members
     on_value:
+      - delay: 2s
       - logger.log:
           format: "%s"
           args:
-            - x
+            - x.c_str()
 # ============================================
 # LVGL INTERFACE
 # ============================================
