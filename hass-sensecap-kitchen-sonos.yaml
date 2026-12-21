@@ -519,7 +519,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: 0x211740
+              bg_color: c_button_pressed
             widgets:
               - label:
                   align: CENTER
@@ -540,7 +540,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: 0x211740
+              bg_color: c_button_pressed
             widgets:
               - label:
                   id: music_player_play_icon
@@ -562,7 +562,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: 0x211740
+              bg_color: c_button_pressed
             widgets:
               - label:
                   align: CENTER
