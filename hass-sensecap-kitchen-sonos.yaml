@@ -124,10 +124,9 @@ select:
     name: "Theme"
     optimistic: true
     options:
-      - one
-      - two
-      - three
-    initial_option: two
+      - Purple
+      - Christmas
+    initial_option: Purple
     
 binary_sensor:
   - platform: packet_transport
