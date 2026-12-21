@@ -328,7 +328,7 @@ text_sensor:
           deserializeJson(doc, x);
           JsonArray array = doc.to<JsonArray>();
 
-          ESP_LOGI("TAG", "f_28: %ld", height);
+          ESP_LOGI("TAG", "array: %d", array.size());
           
 # ============================================
 # LVGL INTERFACE
