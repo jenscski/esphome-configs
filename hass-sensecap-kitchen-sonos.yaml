@@ -129,7 +129,7 @@ color:
     hex: 211740 #211740
   - id: ups
     hex: DBADFF #DBADFF
-  - id: adsfsafsadf
+  - id: c_text_color
     hex: f5ecff #f5ecff
 
     # Example configuration entry
