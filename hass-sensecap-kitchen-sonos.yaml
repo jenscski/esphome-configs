@@ -121,6 +121,8 @@ packet_transport:
 color:
   - id: adsf
     hex: 6E31C4
+  - id: asdf
+    hex: 9056e2
 
     # Example configuration entry
 select:
