@@ -268,6 +268,26 @@ text_sensor:
                   auto max_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
                   auto min_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
                   ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_1, max_temp_1, condition_1.c_str());
+                  
+                  auto condition_2 = response["response"]["weather.hjem"]["forecast"][2]["condition"].as<std::string>();
+                  auto max_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["temperature"].as<float>();
+                  auto min_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["templow"].as<float>();
+                  ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_2, max_temp_2, condition_2.c_str());
+                  
+                  auto condition_3 = response["response"]["weather.hjem"]["forecast"][3]["condition"].as<std::string>();
+                  auto max_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["temperature"].as<float>();
+                  auto min_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["templow"].as<float>();
+                  ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_3, max_temp_3, condition_3.c_str());
+                  
+                  auto condition_4 = response["response"]["weather.hjem"]["forecast"][4]["condition"].as<std::string>();
+                  auto max_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["temperature"].as<float>();
+                  auto min_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["templow"].as<float>();
+                  ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_4, max_temp_4, condition_4.c_str());
+                  
+                  auto condition_5 = response["response"]["weather.hjem"]["forecast"][5]["condition"].as<std::string>();
+                  auto max_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["temperature"].as<float>();
+                  auto min_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["templow"].as<float>();
+                  ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
 
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
