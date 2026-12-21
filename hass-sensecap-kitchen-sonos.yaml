@@ -324,8 +324,8 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          json::parse_json(x, [](JsonObject root) -> bool {
-            JsonArray array = root.to<JsonArray>();
+          json::parse_json(x, [](JsonArray root) -> bool {
+            //JsonArray array = root.to<JsonArray>();
 
             ESP_LOGD("TAG","Array: %d", array.size());
             
