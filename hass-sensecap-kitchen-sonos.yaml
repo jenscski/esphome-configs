@@ -494,8 +494,6 @@ lvgl:
             long_mode: SCROLL_CIRCULAR
             text_align: CENTER
             text_font: f_28
-            text_color: 0xF5ECFF
-            text: "–"
             
         - label:
             id: album_label
