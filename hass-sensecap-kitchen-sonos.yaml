@@ -127,6 +127,8 @@ color:
     hex: 211740 #211740
   - id: ups
     hex: DBADFF #DBADFF
+  - id: adsfsafsadf
+    hex: f5ecff #f5ecff
 
     # Example configuration entry
 select:
