@@ -253,7 +253,7 @@ text_sensor:
     internal: true
     on_value:
       then:
-        - delay: 10s
+        - delay: 2s
         - homeassistant.action:
             action: weather.get_forecasts
             data:
