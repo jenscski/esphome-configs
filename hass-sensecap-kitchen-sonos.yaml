@@ -498,14 +498,12 @@ lvgl:
             styles: music_player_meta_style
             y: 303
             long_mode: SCROLL_CIRCULAR
-            text: "–"
             
         - label:
             id: artist_label
             styles: music_player_meta_style
             y: 326
             long_mode: SCROLL_CIRCULAR
-            text: "–"
             
         - button:
             styles: music_player_button_style
