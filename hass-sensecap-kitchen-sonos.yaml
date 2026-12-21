@@ -117,6 +117,17 @@ packet_transport:
     uart_id: rp2040_serial
     providers:
       - name: sensecap-rp2040
+
+# Example configuration entry
+select:
+  - platform: template
+    name: "Template select"
+    optimistic: true
+    options:
+      - one
+      - two
+      - three
+    initial_option: two
     
 binary_sensor:
   - platform: packet_transport
