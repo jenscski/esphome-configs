@@ -121,7 +121,7 @@ packet_transport:
 color:
   - id: c_background
     hex: 101820
-  - id: adsf
+  - id: button_dark
     hex: 6E31C4 #6E31C4
   - id: asdf 
     hex: 9056e2 #9056e2
