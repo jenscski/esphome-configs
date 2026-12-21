@@ -369,6 +369,8 @@ text_sensor:
 lvgl:
   id: my_lvgl
 
+  bg_color: c_background
+
   theme: 
     
     page:
