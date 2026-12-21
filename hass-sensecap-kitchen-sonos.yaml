@@ -357,13 +357,6 @@ lvgl:
   bg_opa: COVER
 
   theme: 
-    
- #   page:
- #     bg_color: 0xff000
- #     bg_opa: COVER
- #     pad_all: 0
- #     scrollable: false
- #     text_color: 0xffffff
 
     label:
       text_color: c_text_color
