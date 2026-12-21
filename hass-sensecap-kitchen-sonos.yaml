@@ -127,6 +127,12 @@ select:
       - Purple
       - Christmas
     initial_option: Purple
+    on_value:
+      then:
+        - logger.log:
+            format: "Theme: %s"
+            args:
+              - x.c_str();
     
 binary_sensor:
   - platform: packet_transport
