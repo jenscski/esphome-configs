@@ -123,7 +123,7 @@ color:
     hex: 101820
   - id: c_button_dark
     hex: 6E31C4 #6E31C4
-  - id: asdf 
+  - id: c_button_pressed_light 
     hex: 9056e2 #9056e2
   - id: c_button_pressed
     hex: 211740 #211740
@@ -583,7 +583,7 @@ lvgl:
             bg_color: c_button_dark
             bg_opa: COVER
             pressed:
-              bg_color: 0x9056E2
+              bg_color: c_button_pressed_light
             widgets:
               - label:
                   align: CENTER
