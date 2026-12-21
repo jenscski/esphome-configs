@@ -121,7 +121,7 @@ packet_transport:
 # Example configuration entry
 select:
   - platform: template
-    name: "Template select"
+    name: "Theme"
     optimistic: true
     options:
       - one
