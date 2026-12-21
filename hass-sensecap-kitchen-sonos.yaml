@@ -380,6 +380,9 @@ lvgl:
       scrollable: false
       text_color: 0xffffff
 
+    label:
+      text_color: 0xff00ff
+
   style_definitions:
 
     - id: style_btn
