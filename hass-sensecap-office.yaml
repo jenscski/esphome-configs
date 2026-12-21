@@ -265,8 +265,8 @@ text_sensor:
                   id(forecast) = response["response"]["weather.hjem"]["forecast"][1];
 
                   auto condition_1 = response["response"]["weather.hjem"]["forecast"][1]["condition"].as<std::String>();
-                  auto max_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
-                  auto min_temp_1 = response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
+                  auto max_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
+                  auto min_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
                   ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_1, max_temp_1, condition_1.c_str());
 
 #              - lvgl.label.update: 
