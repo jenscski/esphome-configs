@@ -324,9 +324,12 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          DynamicJsonDocument doc(200);
+          StaticJsonDocument doc(200);
           deserializeJson(doc, x);
           JsonArray array = doc.to<JsonArray>();
+
+          ESP_LOGI("TAG", "f_28: %ld", height);
+          
 # ============================================
 # LVGL INTERFACE
 # ============================================
