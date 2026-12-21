@@ -269,7 +269,6 @@ text_sensor:
 
                   ESP_LOGI("weather", "min=%f, max=%f", min_temp_1, max_temp1)
 
-                  
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
