@@ -370,6 +370,7 @@ lvgl:
   id: my_lvgl
 
   bg_color: c_background
+  bg_opa: COVER
 
   theme: 
     
