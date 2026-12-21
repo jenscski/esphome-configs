@@ -380,11 +380,6 @@ lvgl:
   pages:
 
     - id: main_page
-      on_swipe_left:
-        - lvgl.page.next:
-            
-      on_swipe_right:
-        - lvgl.page.previous:
             
       widgets:
         
