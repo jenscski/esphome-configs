@@ -132,22 +132,6 @@ color:
   - id: c_text_color
     hex: f5ecff #f5ecff
 
-    # Example configuration entry
-select:
-  - platform: template
-    name: "Theme"
-    optimistic: true
-    options:
-      - Purple
-      - Christmas
-    initial_option: Purple
-    on_value:
-      then:
-        - logger.log:
-            format: "Theme: %s"
-            args:
-              - x.c_str()
-    
 binary_sensor:
   - platform: packet_transport
     provider: sensecap-rp2040
