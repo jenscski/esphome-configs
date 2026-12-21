@@ -442,6 +442,7 @@ lvgl:
             y: 12
 
         - button: # favorites
+            hidden: true
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
