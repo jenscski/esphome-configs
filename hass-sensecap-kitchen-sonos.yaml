@@ -359,6 +359,7 @@ text_sensor:
           ESP_LOGI("TAG", "error: %s", error.c_str());
           ESP_LOGI("TAG", "array: %d", array.size());
           
+
 # ============================================
 # LVGL INTERFACE
 # ============================================
