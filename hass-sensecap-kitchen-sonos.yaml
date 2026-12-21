@@ -382,7 +382,7 @@ lvgl:
  #     text_color: 0xffffff
 
     label:
-      text_color: 0xffffff
+      text_color: c_text_color
 
   style_definitions:
 
@@ -402,7 +402,7 @@ lvgl:
       outline_width: 0
       shadow_width: 0
       pad_all: 0
-      text_color: 0xF5ECFF
+      text_color: c_text_color
       
     - id: music_player_meta_style
       text_align: CENTER
