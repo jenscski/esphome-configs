@@ -324,7 +324,7 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          StaticJsonDocument doc(200);
+          StaticJsonDocument<200> doc;
           deserializeJson(doc, x);
           JsonArray array = doc.to<JsonArray>();
 
