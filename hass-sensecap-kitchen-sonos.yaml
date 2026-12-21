@@ -577,7 +577,7 @@ lvgl:
             bg_color: c_bar_bg
             bg_opa: COVER
             indicator:
-              bg_color: 0xB46EFB
+              bg_color: c_bar_indicator
               bg_opa: COVER
               radius: 10
 
