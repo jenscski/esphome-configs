@@ -324,20 +324,9 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-          json::parse_json(x, [](JsonArray root) -> bool {
-            //JsonArray array = root.to<JsonArray>();
-
-            ESP_LOGD("TAG","Array: %d", array.size());
-            
-            if (root["vol"]) {
-                //id(player_volume).publish_state(root["vol"]);
-                return true;
-            }
-            else {
-              ESP_LOGD("TAG","No 'vol' key in this json!");
-              return false;
-            }
-          });
+          DynamicJsonDocument doc(200);
+          deserializeJson(doc, x);
+          JsonArray array = doc.to<JsonArray>();
 # ============================================
 # LVGL INTERFACE
 # ============================================
