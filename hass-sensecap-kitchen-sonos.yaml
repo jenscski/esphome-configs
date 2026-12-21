@@ -35,7 +35,7 @@ image:
     type: RGB565
     format: AUTO
     resize: 256x256
-    url: 'https://kokebok.skibakk.net/images/1797629207663/ee711add-1455-426e-8743-2a2613087662.jpg'
+    url: 'https://example.com'
     on_download_finished:
       - lvgl.image.update:
           id: cover_widget
