@@ -386,16 +386,6 @@ lvgl:
 
   style_definitions:
 
-    - id: style_btn
-      clip_corner: true
-      pad_all: 0
-      width: 72
-      height: 60
-      shadow_width: 0
-      shadow_opa: TRANSP
-      bg_color: 0x19232D
-      bg_opa: COVER
-
     - id: music_player_button_style
       radius: 65535
       border_width: 0
