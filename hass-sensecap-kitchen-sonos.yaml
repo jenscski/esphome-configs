@@ -326,7 +326,7 @@ text_sensor:
       - lambda: |-
           JsonDocument doc;
           deserializeJson(doc, x);
-          JsonArray array = doc.to<JsonArray>();
+          JsonObject array = doc.to<JsonObject>();
 
           ESP_LOGI("TAG", "array: %d", array.size());
           
