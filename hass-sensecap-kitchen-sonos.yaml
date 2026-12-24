@@ -254,8 +254,8 @@ interval:
           id: flake_1
           y: !lambda |-
             int y = lv_obj_get_y(id(flake_1)) + 3;
-            if (y > 320) {
-              lv_obj_set_x(id(flake_1), rand() % 240);
+            if (y > 480) {
+              lv_obj_set_x(id(flake_1), rand() % 480);
               return -10;
             }
             return y;
@@ -263,8 +263,8 @@ interval:
           id: flake_2
           y: !lambda |-
             int y = lv_obj_get_y(id(flake_2)) + 4;
-            if (y > 320) {
-              lv_obj_set_x(id(flake_2), rand() % 240);
+            if (y > 480) {
+              lv_obj_set_x(id(flake_2), rand() % 480);
               return -10;
             }
             return y;
@@ -272,8 +272,8 @@ interval:
           id: flake_3
           y: !lambda |-
             int y = lv_obj_get_y(id(flake_3)) + 2;
-            if (y > 320) {
-              lv_obj_set_x(id(flake_3), rand() % 240);
+            if (y > 480) {
+              lv_obj_set_x(id(flake_3), rand() % 480);
               return -10;
             }
             return y;
