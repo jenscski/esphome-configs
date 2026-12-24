@@ -423,6 +423,39 @@ lvgl:
               y: 12
               text_align: right
               hidden: true
+          - obj:
+              id: flake_1
+              width: 6
+              height: 6
+              radius: 3
+              bg_color: 0xFFFFFF
+              bg_opa: 80%
+              border_width: 0
+              clickable: false
+              x: 40
+              y: -10
+          - obj:
+              id: flake_2
+              width: 8
+              height: 8
+              radius: 4
+              bg_color: 0xFFFFFF
+              bg_opa: 90%
+              border_width: 0
+              clickable: false
+              x: 120
+              y: -50
+          - obj:
+              id: flake_3
+              width: 5
+              height: 5
+              radius: 2
+              bg_color: 0xFFFFFF
+              bg_opa: 70%
+              border_width: 0
+              clickable: false
+              x: 200
+              y: -90
 
   on_idle:
     - timeout: 30s
