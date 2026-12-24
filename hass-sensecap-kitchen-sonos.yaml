@@ -250,34 +250,30 @@ sensor:
 interval:
   - interval: 60ms
     then:
-      - lvgl.widget.update:
-          id: flake_1
-          y: !lambda |-
-            int y = lv_obj_get_y(id(flake_1)) + 3;
-            if (y > 480) {
-              lv_obj_set_x(id(flake_1), rand() % 480);
-              return -10;
+      - lambda: |-
+          lv_obj_t* flakes[] = {
+            id(flake_1), id(flake_2), id(flake_3), id(flake_4), id(flake_5),
+            id(flake_6), id(flake_7), id(flake_8), id(flake_9), id(flake_10)
+          };
+          // Individual fall speeds (pixels per 60ms tick)
+          const int speeds[] = {3, 5, 2, 6, 3, 4, 2, 5, 3, 4};
+
+          for (int i = 0; i < 10; i++) {
+            int y = lv_obj_get_y(flakes[i]) + speeds[i];
+            int x = lv_obj_get_x(flakes[i]);
+
+            if (y > 485) {
+              y = -15;
+              x = rand() % 470;
+            } else {
+              // Subtle horizontal drift (-1, 0, or +1 px)
+              x += (rand() % 3) - 1;
+              if (x < 0) x = 0;
+              if (x > 470) x = 470;
             }
-            return y;
-      - lvgl.widget.update:
-          id: flake_2
-          y: !lambda |-
-            int y = lv_obj_get_y(id(flake_2)) + 4;
-            if (y > 480) {
-              lv_obj_set_x(id(flake_2), rand() % 480);
-              return -10;
-            }
-            return y;
-      - lvgl.widget.update:
-          id: flake_3
-          y: !lambda |-
-            int y = lv_obj_get_y(id(flake_3)) + 2;
-            if (y > 480) {
-              lv_obj_set_x(id(flake_3), rand() % 480);
-              return -10;
-            }
-            return y;
-            
+
+            lv_obj_set_pos(flakes[i], x, y);
+          }
 # ============================================
 # GLOBAL STATE
 # ============================================
