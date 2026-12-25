@@ -905,7 +905,7 @@ lvgl:
         # Group speakers
         - button:
             id: button_group
-            align: TOP_MID
+            x: 20 
             y: 360
             width: 210
             height: 58
@@ -930,7 +930,7 @@ lvgl:
         # Ungroup speakers
         - button:
             id: button_ungroup
-            align: TOP_MID
+            x: 250
             y: 360
             width: 210
             height: 58
