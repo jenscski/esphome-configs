@@ -905,7 +905,7 @@ lvgl:
         # Group speakers
         - button:
             id: button_group
-            x: 20 
+            align: TOP_MID
             y: 360
             width: 210
             height: 58
