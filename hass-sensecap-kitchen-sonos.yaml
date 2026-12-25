@@ -399,7 +399,7 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-            id(speaker_grouped) = x.find(",") != std::string::npos
+            id(speaker_grouped) = x.find(",") != std::string::npos;
       - lambda: |-
           JsonDocument doc;
           DeserializationError error = deserializeJson(doc, x);
