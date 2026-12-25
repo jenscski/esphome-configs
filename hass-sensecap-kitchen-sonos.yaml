@@ -234,19 +234,19 @@ sensor:
     entity_id: ${sonos_2}
     attribute: volume_level
 
-#    on_value:
-#      then:
-#        - lvgl.bar.update:
-#            id: sonos_2_bar
-#            value: !lambda |-
-#              return (int)(x * 100.0f + 0.5f);
-#
-#        - lvgl.label.update:
-#            id: sonos_2_percent
-#            text:
-#              format: "%.0f%%"
-#              args:
-#               - 'x * 100.0f'
+    on_value:
+      then:
+        - lvgl.bar.update:
+            id: sonos_2_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
+
+        - lvgl.label.update:
+            id: sonos_2_percent
+            text:
+              format: "%.0f%%"
+              args:
+               - 'x * 100.0f'
 interval:
   - interval: 60ms
     then:
