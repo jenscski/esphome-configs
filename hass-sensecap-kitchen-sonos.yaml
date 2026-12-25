@@ -564,7 +564,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: f_36
+                  text_font: montserrat_36
                   text: "\uF048" # Previous
             on_click:
               - homeassistant.action:
@@ -586,7 +586,7 @@ lvgl:
               - label:
                   id: music_player_play_icon
                   align: CENTER
-                  text_font: f_36
+                  text_font: montserrat_36
                   text: "\uF04B" # Play; replaced by Pause when HA reports playing
             on_click:
               - homeassistant.action:
