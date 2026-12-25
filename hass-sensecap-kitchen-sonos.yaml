@@ -406,14 +406,6 @@ text_sensor:
       - lvgl.widget.update:
           id: button_ungroup
           hidden: !lambda return id(speaker_grouped);
-      - lambda: |-
-          JsonDocument doc;
-          DeserializationError error = deserializeJson(doc, x);
-          JsonObject array = doc.to<JsonObject>();
-
-          ESP_LOGI("TAG", "error: %s", error.c_str());
-          ESP_LOGI("TAG", "array: %d", array.size());
-          
 
 # ============================================
 # LVGL INTERFACE
