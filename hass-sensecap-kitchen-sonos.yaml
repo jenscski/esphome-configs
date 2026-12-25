@@ -909,7 +909,7 @@ lvgl:
             y: 360
             width: 210
             height: 58
-            bg_color: 0x20CFC7
+            bg_color: 0x344452
             radius: 12
 
             widgets:
