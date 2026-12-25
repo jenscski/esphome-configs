@@ -286,6 +286,11 @@ globals:
     restore_value: no
     initial_value: 'false'
 
+  - id: speaker_grouped
+    type: bool
+    restore_value: no
+    initial_value: 'false'
+
 # ============================================
 # MUSIC METADATA
 # ============================================
@@ -393,6 +398,8 @@ text_sensor:
           format: "%s"
           args:
             - x.c_str()
+      - lambda: |-
+            id(speaker_grouped) = (x == "on");
       - lambda: |-
           JsonDocument doc;
           DeserializationError error = deserializeJson(doc, x);
