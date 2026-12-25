@@ -406,10 +406,10 @@ text_sensor:
             - 'id(speaker_grouped) ? "true" : "false"'
       - lvgl.widget.update:
           id: button_group
-          hidden: !lambda return !id(speaker_grouped);
+          hidden: !lambda return id(speaker_grouped);
       - lvgl.widget.update:
           id: button_ungroup
-          hidden: !lambda return id(speaker_grouped);
+          hidden: !lambda return !id(speaker_grouped);
 
 # ============================================
 # LVGL INTERFACE
