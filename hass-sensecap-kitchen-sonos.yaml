@@ -958,7 +958,7 @@ lvgl:
             id: ota_label
             text_color: 0xffffff
             align: CENTER
-            text_font: f_24
+            text_font: montserrat_24
             text: "Updating firmware..."
         - bar:
             id: ota_bar
