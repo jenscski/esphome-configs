@@ -400,6 +400,10 @@ text_sensor:
             - x.c_str()
       - lambda: |-
             id(speaker_grouped) = x.find(",") != std::string::npos;
+      - logger.log:
+          format: "%s"
+          args:
+            - 'id(speaker_grouped) ? "true" : "false"'
       - lvgl.widget.update:
           id: button_group
           hidden: !lambda return !id(speaker_grouped);
