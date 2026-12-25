@@ -911,7 +911,6 @@ lvgl:
                   align: CENTER
                   text: "GROUP"
                   text_font: f_20
-                  text_color: 0x101820
 
             on_click:
               - homeassistant.action:
