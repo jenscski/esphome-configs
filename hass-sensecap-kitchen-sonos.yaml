@@ -1016,14 +1016,6 @@ font:
     extras: 
       - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
         glyphs: ${glyphs}
-  - file: gfonts://Montserrat@Medium
-    size: 24
-    bpp: 4
-    id: f_24
-    glyphsets: GF_Latin_Core
-    extras: 
-      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
-        glyphs: ${glyphs}
   - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
     size: 36
     bpp: 4
