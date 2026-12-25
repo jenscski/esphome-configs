@@ -607,7 +607,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: f_36
+                  text_font: montserrat_36
                   text: "\uF051" # Next
             on_click:
               - homeassistant.action:
