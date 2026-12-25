@@ -388,7 +388,7 @@ text_sensor:
     attribute: group_members
     on_value:
       - lambda: |-
-            id(speaker_grouped) = x.find(",") != std::string::npos;
+          id(speaker_grouped) = x.find(",") != std::string::npos;
       - lvgl.widget.update:
           id: button_group
           hidden: !lambda return id(speaker_grouped);
