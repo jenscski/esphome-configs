@@ -726,6 +726,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0x8bb5eb
                         text: "P1"
+                        
               - button: # P1+
                   id: button_nrk_p1_plus
                   widgets:
@@ -734,6 +735,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0x85e6d6
                         text: "P1+"
+                        
               - button: #P2
                   id: button_nrk_p2
                   widgets:
@@ -742,6 +744,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0xfb84c1
                         text: "P2"
+                        
               - button: # P3
                   id: button_nrk_p3
                   widgets:
@@ -750,6 +753,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0xffe100
                         text: "P3"
+                        
               - button:
                   id: button_p7
                   widgets:
@@ -766,6 +770,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0xf34531
                         text: "Button #1"
+                        
               - button:
                   widgets:
                     - label:
@@ -773,6 +778,7 @@ lvgl:
                         text_font: f_28
                         text_color: 0xf34531
                         text: "Button #1"
+                        
               - button:
                   widgets:
                     - label:
