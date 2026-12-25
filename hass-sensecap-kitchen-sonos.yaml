@@ -402,10 +402,10 @@ text_sensor:
             id(speaker_grouped) = x.find(",") != std::string::npos;
       - lvgl.widget.update:
           id: button_group
-          hidden: !lambda return id(speaker_grouped);
+          hidden: !lambda return !id(speaker_grouped);
       - lvgl.widget.update:
           id: button_ungroup
-          hidden: !lambda return !id(speaker_grouped);
+          hidden: !lambda return id(speaker_grouped);
       - lambda: |-
           JsonDocument doc;
           DeserializationError error = deserializeJson(doc, x);
