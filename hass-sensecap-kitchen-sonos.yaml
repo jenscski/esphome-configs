@@ -399,7 +399,7 @@ text_sensor:
           args:
             - x.c_str()
       - lambda: |-
-            id(speaker_grouped) = (x == "on");
+            id(speaker_grouped) = (x.contains(','));
       - lambda: |-
           JsonDocument doc;
           DeserializationError error = deserializeJson(doc, x);
