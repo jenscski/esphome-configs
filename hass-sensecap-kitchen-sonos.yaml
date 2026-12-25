@@ -247,6 +247,7 @@ sensor:
               format: "%.0f%%"
               args:
                - 'x * 100.0f'
+
 interval:
   - interval: 60ms
     then:
