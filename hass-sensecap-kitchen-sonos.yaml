@@ -926,6 +926,7 @@ lvgl:
 
         # Ungroup speakers
         - button:
+            id: button_ungroup
             x: 250
             y: 360
             width: 210
