@@ -483,7 +483,6 @@ lvgl:
             y: 12
 
         - button: # favorites
-            hidden: true
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
@@ -499,9 +498,9 @@ lvgl:
                   align: CENTER
                   text_font: f_36
                   text: "\uf004" # Heart
-#            on_click:
-#              then:
-#                - lvgl.page.show: favourites_page
+            on_click:
+              then:
+                - lvgl.page.show: favourites_page
                   
         - button: # sonos group
             styles: music_player_button_style
