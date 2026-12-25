@@ -500,7 +500,6 @@ lvgl:
 #                - lvgl.page.show: favourites_page
                   
         - button: # sonos group
-            hidden: true
             styles: music_player_button_style
             align: TOP_RIGHT
             x: -20
@@ -516,9 +515,9 @@ lvgl:
                   align: CENTER
                   text_font: f_36
                   text: "\uf5fd" # layer-group
-#            on_click:
-#              then:
-#                - lvgl.page.show: sonos_group_page
+            on_click:
+              then:
+                - lvgl.page.show: sonos_group_page
                   
         - label:
             id: song_label
