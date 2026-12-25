@@ -945,27 +945,6 @@ lvgl:
                   data:
                     entity_id: ${sonos_2}
 
-        # =====================================
-        # NAVIGATION
-        # =====================================
-
-        - button:
-            x: 100
-            y: 430
-            width: 280
-            height: 42
-            bg_color: 0x222D38
-            radius: 10
-
-            widgets:
-              - label:
-                  align: CENTER
-                  text: "<  NOW PLAYING"
-                  text_font: f_16
-
-            on_click:
-              - lvgl.page.show: main_page
-                
     - id: ota_page
       skip: true
       bg_color: 0x000000
