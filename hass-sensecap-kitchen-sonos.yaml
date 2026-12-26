@@ -485,7 +485,6 @@ lvgl:
             height: 64
             bg_opa: TRANSP
             pressed:
-              styles: music_player_button_style
               bg_opa: COVER
               bg_color: c_button_dark
             widgets:
