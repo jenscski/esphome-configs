@@ -314,6 +314,28 @@ text_sensor:
                   format: "Failed to fetch forecast: %s"
                   args: ["error.c_str()"]
 
+mapping:
+  - id: weather_icon
+    from: string
+    to: image
+    default_value: img_bg
+    entries:
+      clear-night: clear_night
+      cloudy: cloudy
+      fog: fog
+      hail: hail
+      lightning: lightning
+      lightning-rainy: lightning_rainy
+      partlycloudy: partlycloudy
+      pouring: pouring
+      rainy: rainy
+      snowy: snowy
+      snowy-rainy: snowy_rainy
+      sunny: sunny
+      windy: windy
+      windy-variant: windy_variant
+#      exceptional: exceptional
+
 image:
   - platform: file
     file: images/bg_jul.jpg
