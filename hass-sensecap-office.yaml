@@ -320,6 +320,10 @@ image:
     #file: images/bg_autumn_480x480.jpg
     id: img_bg
     type: RGB565
+  - platform: file
+    id: clearsky_day
+    file: https://raw.githubusercontent.com/metno/weathericons/refs/heads/main/weather/png/clearsky_day.png
+    type: RGB565
 
 lvgl:
   id: my_lvgl
