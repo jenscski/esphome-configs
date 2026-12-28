@@ -321,6 +321,11 @@ image:
     id: img_bg
     type: RGB565
   - platform: file
+    id: lakjsdfsaf
+    file: https://raw.githubusercontent.com/scinos/lovelace-weather-icons/main/svg/windy-variant.svg
+    type: RGB565
+    resize: 68x68
+  - platform: file
     id: clearsky_day
     file: https://raw.githubusercontent.com/metno/weathericons/refs/heads/main/weather/png/clearsky_day.png
     type: RGB565
