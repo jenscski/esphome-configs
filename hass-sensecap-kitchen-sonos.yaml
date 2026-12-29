@@ -26,7 +26,6 @@ packages:
   ota_screen: !include { file: packages/sensecap/ota_screen.logic.yaml }
   boot_screen: !include { file: packages/sensecap/boot_screen.logic.yaml }
 
-
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
 
