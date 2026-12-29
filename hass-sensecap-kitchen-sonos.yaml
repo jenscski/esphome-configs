@@ -351,19 +351,15 @@ lvgl:
       
   top_layer:
     widgets:
-      - container:
-          width: 100%
-          height: 100%
-          widgets:
-          - label:
-              text: "\uF1EB"
-              id: lbl_hastatus
-              align: top_right
-              text_font: f_14
-              x: -20
-              y: 12
-              text_align: right
-              hidden: true
+      - label:
+          text: "\uF1EB"
+          id: lbl_hastatus
+          align: top_right
+          text_font: f_14
+          x: -20
+          y: 12
+          text_align: right
+          hidden: true
       - <<: !include { file: packages/sensecap/snow.yaml }
       - <<: !include { file: packages/sensecap/ota_screen.yaml } # firmware update progress, over everything
       - <<: !include { file: packages/sensecap/boot_screen.yaml }
