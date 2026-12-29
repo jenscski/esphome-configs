@@ -78,6 +78,7 @@ lvgl:
   style_definitions:
 
     - id: style_button_round
+      bg_opa: TRANSP
 
     - id: music_player_button_style
       radius: 65535
