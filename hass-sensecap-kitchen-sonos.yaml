@@ -362,6 +362,14 @@ lvgl:
           
   pages:
 
+    - id: weather_page
+
+      widgets:
+        - image:
+            src: snowy
+            x: 20
+            y: 20
+
     - id: main_page
             
       widgets:
