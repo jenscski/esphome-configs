@@ -126,7 +126,7 @@ binary_sensor:
 sensor:
   - platform: homeassistant
     id: temperature_outdoor
-    entity_id: sensor.hass_outdoor_temp_01_temperature
+    entity_id: sensor.ute_outdoor_1_temperature
     internal: true
     on_value:
       - lvgl.label.update:
