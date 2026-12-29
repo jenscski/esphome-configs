@@ -62,10 +62,6 @@ lvgl:
 
   theme:
 
-    page:
-      bg_opa: COVER
-      bg_color: 0x00ff00
-
     label:
       text_color: c_text_color
 
