@@ -105,10 +105,10 @@ lvgl:
               text_align: right
               hidden: true
 
-  on_idle:
-    - timeout: 30s
-      then:
-        - lvgl.page.show: main_page
+ # on_idle:
+ #   - timeout: 30s
+ #     then:
+ #       - lvgl.page.show: main_page
           
   pages:
 
