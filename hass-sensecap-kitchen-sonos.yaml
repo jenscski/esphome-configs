@@ -59,21 +59,20 @@ api:
           then:
             - lvgl.widget.hide: lbl_hastatus
 
-# ota:
-#   - platform: esphome
-#     # Keep your existing OTA password or encryption settings here.
-#     on_begin:
-#       - lvgl.widget.hide: header
-#       - lvgl.page.show:
-#           id: ota_page
-#           animation: NONE
-#       - lvgl.label.update:
-#           id: ota_label
-#           text: "Updating..."
-#       - lvgl.bar.update:
-#           id: ota_bar
-#           value: 0
-#       - lambda: 'id(main_lvgl).loop();'
+ota:
+  - platform: esphome
+    # Keep your existing OTA password or encryption settings here.
+    on_begin:
+      - lvgl.widget.hide: header
+      - lvgl.widget.show:
+          id: ota_screen
+      - lvgl.label.update:
+          id: ota_title
+          text: "Updating firmware"
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 0
+      - lambda: 'id(main_lvgl).loop();'
 #     on_progress:
 #       - lvgl.bar.update:
 #           id: ota_bar
