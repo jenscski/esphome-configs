@@ -20,7 +20,11 @@ esp32:
   framework:
     advanced:
       flash_chip: winbond
-
+      
+ota:
+  - platform: esphome
+    allow_partition_access: true
+    
 http_request:
 
 image:
