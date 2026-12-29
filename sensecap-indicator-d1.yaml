@@ -82,6 +82,8 @@ lvgl:
     - id: style_button_round
       bg_opa: TRANSP
       radius: 65535
+      height: 64
+      width: 64
 
     - id: music_player_button_style
       radius: 65535
@@ -130,8 +132,6 @@ lvgl:
               - style_button_round
             align: CENTER
             x: -76
-            height: 64
-            width: 64
             widgets:
               - label:
                   align: CENTER
@@ -142,8 +142,6 @@ lvgl:
               - style_button_round
             align: CENTER
             x: 76
-            height: 72
-            width: 150
             widgets:
               - label:
                   align: CENTER
