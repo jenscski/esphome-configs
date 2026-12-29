@@ -79,7 +79,7 @@ lvgl:
 
   style_definitions:
 
-    - id: style_button_round
+    - id: style_button_round_transp
       bg_opa: TRANSP
       radius: 65535
       height: 64
@@ -129,7 +129,7 @@ lvgl:
       widgets:
         - button:
             styles:
-              - style_button_round
+              - style_button_round_transp
             align: CENTER
             x: -76
             widgets:
@@ -139,7 +139,7 @@ lvgl:
                   text: "\uF068" # Heart
         - button:
             styles:
-              - style_button_round
+              - style_button_round_transp
             align: CENTER
             x: 76
             widgets:
