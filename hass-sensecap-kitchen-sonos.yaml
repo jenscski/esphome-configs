@@ -90,6 +90,7 @@ color:
     hex: E8B94F #E8B94F Golden indicator
 
 binary_sensor:
+  
   - platform: gpio
     name: Physical button
 #    internal: true
@@ -99,18 +100,23 @@ binary_sensor:
       mode:
         input: true
         pullup: true
+        
   - platform: lvgl
     widget: button_nrk_p3
     name: 'NRK P3'
+    
   - platform: lvgl
     widget: button_nrk_p1
     name: 'NRK P1'
+    
   - platform: lvgl
     widget: button_nrk_p2
     name: "NRK P2"
+    
   - platform: lvgl
     widget: button_nrk_p1_plus
     name: "NRK P1+"
+    
   - platform: lvgl
     widget: button_p7
     name: "P7 Klem"
