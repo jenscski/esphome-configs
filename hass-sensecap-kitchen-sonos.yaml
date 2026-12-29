@@ -20,9 +20,9 @@ http_request:
 
 image:
   - platform: file
-    file: mdi:alert-outline
+    file: images/shadows/svg/13.svg
     id: alert
-    type: GRAYSCALE
+    type: RGB565
     transparency: alpha_channel
     resize: 80x80
   - platform: online_image
