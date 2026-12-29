@@ -5,9 +5,9 @@ esphome:
     - priority: 600
       then:
         - output.turn_on: grove_power
-#    - priority: -100
-#      then:
-#        - rtttl.play: 'mario:d=4,o=5,b=100:16e6,16e6,32p,8e6,16c6,8e6,8g6,8p,8g,8p,8c6,16p,8g,16p,8e,16p,8a,8b,16a#,8a,16g.,16e6,16g6,8a6,16f6,8g6,8e6,16c6,16d6,8b,16p,8c6,16p,8g,16p,8e,16p,8a,8b,16a#,8a,16g.,16e6,16g6,8a6,16f6,8g6,8e6,16c6,16d6,8b,8p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16g#,16a,16c6,16p,16a,16c6,16d6,8p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16c7,16p,16c7,16c7,p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16g#,16a,16c6,16p,16a,16c6,16d6,8p,16d#6,8p,16d6,8p,16c6'
+    - priority: -100
+      then:
+        - rtttl.play: 'mario:d=4,o=5,b=100:16e6,16e6,32p,8e6,16c6,8e6,8g6,8p,8g,8p,8c6,16p,8g,16p,8e,16p,8a,8b,16a#,8a,16g.,16e6,16g6,8a6,16f6,8g6,8e6,16c6,16d6,8b,16p,8c6,16p,8g,16p,8e,16p,8a,8b,16a#,8a,16g.,16e6,16g6,8a6,16f6,8g6,8e6,16c6,16d6,8b,8p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16g#,16a,16c6,16p,16a,16c6,16d6,8p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16c7,16p,16c7,16c7,p,16g6,16f#6,16f6,16d#6,16p,16e6,16p,16g#,16a,16c6,16p,16a,16c6,16d6,8p,16d#6,8p,16d6,8p,16c6'
 
 rp2:
   board: rpipico
@@ -23,15 +23,15 @@ uart:
   rx_pin: GPIO16
   baud_rate: 115200
 
-binary_sensor:
-  - platform: template
-    id: binary1
+#binary_sensor:
+#  - platform: template
+#    id: binary1
 
-packet_transport:
-  - platform: uart
-    uart_id: esp32_uart
-    binary_sensors:
-      - binary1
+#packet_transport:
+#  - platform: uart
+#    uart_id: esp32_uart
+#    binary_sensors:
+#      - binary1
 
 # Grove I2C bus
 i2c:
@@ -59,9 +59,9 @@ interval:
           level: DEBUG
           tag: heartbeat
           format: "RP2040 is running"
-      - lambda: id(binary1).publish_state(false);
-      - delay: 250ms
-      - lambda: id(binary1).publish_state(true);
+#      - lambda: id(binary1).publish_state(false);
+#      - delay: 250ms
+#      - lambda: id(binary1).publish_state(true);
 
 rtttl:
   output: buzzer_output
