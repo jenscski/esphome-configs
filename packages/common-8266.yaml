@@ -8,6 +8,3 @@ status_led:
   pin:
     number: LED
     inverted: true
-
-packages:
-  base: !include common-base-api.yaml

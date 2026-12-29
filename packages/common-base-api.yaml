@@ -1,4 +1,7 @@
 ---
+substitutions:
+  api_timeout: 15min
+
 esphome:
   name: ${name}
   comment: ${comment}
@@ -6,6 +9,16 @@ esphome:
 
 packages:
   base: !include common-base.yaml
-  ota: !include common/ota.yaml
-  time: !include common/time.yaml
-  api: !include common/api.yaml
+
+ota:
+  - platform: esphome
+    encryption:
+
+time:
+  - platform: homeassistant
+    id: hass_time
+
+api:
+  reboot_timeout: $api_timeout
+  encryption:
+    key: !secret api_encryption_key

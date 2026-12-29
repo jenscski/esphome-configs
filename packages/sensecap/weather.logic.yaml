@@ -1,0 +1,138 @@
+image:
+  - platform: file
+    id: clear_night_lg
+    file: images/shadows/svg/01n.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: cloudy_lg
+    file: images/shadows/svg/04.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: fog_lg
+    file: images/shadows/svg/15.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: lightning_rainy_lg
+    file: images/shadows/svg/30.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: partlycloudy_lg
+    file: images/shadows/svg/03d.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: pouring_lg
+    file: images/shadows/svg/10.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: rainy_lg
+    file: images/shadows/svg/09.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: snowy_rainy_lg
+    file: images/shadows/svg/48.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: snowy_lg
+    file: images/shadows/svg/50.svg
+    type: RGB565
+    resize: 220x220
+    transparency: alpha_channel
+  - platform: file
+    id: sunny_lg
+    file: images/shadows/svg/01d.svg
+    type: RGB565
+    resize: 220x220
+  - platform: file
+    id: clear_night_sm
+    file: images/shadows/svg/01n.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: cloudy_sm
+    file: images/shadows/svg/04.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: fog_sm
+    file: images/shadows/svg/15.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: lightning_rainy_sm
+    file: images/shadows/svg/30.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: partlycloudy_sm
+    file: images/shadows/svg/03d.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: pouring_sm
+    file: images/shadows/svg/10.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: rainy_sm
+    file: images/shadows/svg/09.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: snowy_rainy_sm
+    file: images/shadows/svg/48.svg
+    type: RGB565
+    resize: 110x110
+  - platform: file
+    id: snowy_sm
+    file: images/shadows/svg/50.svg
+    type: RGB565
+    resize: 110x110
+    transparency: alpha_channel
+  - platform: file
+    id: sunny_sm
+    file: images/shadows/svg/01d.svg
+    type: RGB565
+    resize: 110x110
+
+mapping:
+
+  - id: weather_icon_lg
+    from: string
+    to: image
+    default_value: sunny_lg # FIX
+    entries:
+      clear-night: clear_night_lg
+      cloudy: cloudy_lg
+      fog: fog_lg
+      lightning-rainy: lightning_rainy_lg
+      partlycloudy: partlycloudy_lg
+      pouring: pouring_lg
+      rainy: rainy_lg
+      snowy: snowy_lg
+      snowy-rainy: snowy_rainy_lg
+      sunny: sunny_lg
+      
+  - id: weather_icon_sm
+    from: string
+    to: image
+    default_value: sunny_sm # FIX
+    entries:
+      clear-night: clear_night_sm
+      cloudy: cloudy_sm
+      fog: fog_sm
+      lightning-rainy: lightning_rainy_sm
+      partlycloudy: partlycloudy_sm
+      pouring: pouring_sm
+      rainy: rainy_sm
+      snowy: snowy_sm
+      snowy-rainy: snowy_rainy_sm
+      sunny: sunny_sm
+

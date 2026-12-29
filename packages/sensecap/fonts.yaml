@@ -1,0 +1,64 @@
+substitutions:
+  glyphs: [
+      "\uf6a9", # volume-xmark
+      "\uf027", # volume-low
+      "\uf028", # volume-high
+      "\uf048", # backward-step
+      "\uf051", # forward-step
+      "\uf04b", # play
+      "\uf04c", # pause
+      "\uF1EB", # WiFi
+      "\uf004", # heart
+      "\uf5fd", # layer-group
+      "\uf068", # Minus
+      "\uF067", # Plus
+      "\uf053", # chevron-left
+    ]
+
+font:
+  - file: gfonts://Montserrat@Medium
+    size: 14
+    bpp: 4
+    id: f_14
+    glyphsets:
+      - GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 24
+    bpp: 4
+    id: f_28
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 20
+    bpp: 4
+    id: f_20
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 16
+    bpp: 4
+    id: f_16
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 18
+    bpp: 4
+    id: f_18
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+    size: 36
+    bpp: 4
+    id: f_36
+    glyphs: ${glyphs}

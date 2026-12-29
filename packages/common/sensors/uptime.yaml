@@ -1,5 +1,0 @@
----
-platform: uptime
-name: "Uptime"
-id: uptime_sensor
-device_class: duration

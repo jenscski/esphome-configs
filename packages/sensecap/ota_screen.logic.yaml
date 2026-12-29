@@ -1,0 +1,37 @@
+ota:
+  - platform: esphome
+    # Keep your existing OTA password or encryption settings here.
+    on_begin:
+      - lvgl.widget.show: ota_screen
+      - lvgl.label.update:
+          id: ota_title
+          text: "Updating firmware"
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 0
+      - lambda: 'id(main_lvgl).loop();'
+    on_progress:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: !lambda return x;
+      - lvgl.label.update:
+          id: ota_percent
+          text:
+            format: "%.0f%%"
+            args: [x]
+      - lambda: id(main_lvgl).loop();
+    on_end:
+      - lvgl.bar.update:
+          id: ota_bar
+          value: 100
+      - lvgl.label.update:
+          id: ota_title
+          text: "Restarting..."
+      - lvgl.label.update:
+          id: ota_percent
+          text: '100%'
+      - lambda: id(main_lvgl).loop();
+      - delay: 1s
+    on_error:
+      - lvgl.widget.hide: ota_screen
+      - lambda: id(main_lvgl).loop();

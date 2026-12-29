@@ -4,11 +4,46 @@ esphome:
   comment: ${comment}
   friendly_name: ${friendly_name}
 
-packages:
-  wifi: !include common/wifi.yaml
-  sensors: !include common/sensors.yaml
-  text_sensor: !include common/text_sensors.yaml
-  binary_sensors: !include common/binary_sensors.yaml
-  logger: !include common/logger.yaml
-  switches: !include common/switches.yaml
-  buttons: !include common/buttons.yaml
+substitutions:
+  wifi_reboot_timeout: 5min
+
+binary_sensor:
+  - platform: status
+    name: "Node Status"
+    id: system_status
+
+button:
+  - platform: restart
+    name: "Restart"
+    id: restart_button
+
+sensor:
+  - platform: uptime
+    name: Uptime
+    id: uptime_sensor
+    device_class: duration
+  - platform: wifi_signal
+    name: WiFi Signal
+    update_interval: 60s
+    id: wifi_signal_sensor
+    filters:
+      - median:
+
+text_sensor:
+  - platform: version
+    name: "Version"
+    hide_timestamp: true
+  - platform: wifi_info
+    ip_address:
+        name: "IP Address"
+    ssid:
+        name: SSID
+
+wifi:
+  reboot_timeout: $wifi_reboot_timeout
+  fast_connect: true
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  min_auth_mode: WPA2
+
+logger:
