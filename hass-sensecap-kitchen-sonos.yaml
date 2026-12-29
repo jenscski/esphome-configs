@@ -371,7 +371,7 @@ lvgl:
 
       widgets:
         - image:
-            src: snowy
+            src: img_test
             x: 20
             y: 20
 
