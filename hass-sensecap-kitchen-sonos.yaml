@@ -10,7 +10,7 @@ packages:
   sensecap: !include packages/sensecap.yaml
   ota_screen: !include { file: packages/sensecap/ota_screen.logic.yaml }
   snow: !include { file: packages/sensecap/snow.logic.yaml }
-  font: !include { file: packages/sensecap/font.yaml }
+  fonts: !include { file: packages/sensecap/fonts.yaml }
 
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
