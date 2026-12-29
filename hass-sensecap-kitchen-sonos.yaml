@@ -16,6 +16,11 @@ packages:
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
 
+esp32:
+  framework:
+    advanced:
+      flash_chip: winbond
+
 http_request:
 
 image:
