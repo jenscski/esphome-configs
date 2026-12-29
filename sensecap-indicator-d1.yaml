@@ -60,7 +60,10 @@ lvgl:
   bg_color: c_background
   bg_opa: COVER
 
-  theme: 
+  theme:
+
+#    page:
+#      bg_opa: COVER
 
     label:
       text_color: c_text_color
