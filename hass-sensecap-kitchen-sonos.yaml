@@ -94,13 +94,8 @@ ota:
           id: ota_percent
           text: '100%'
       - lambda: id(main_lvgl).loop();
-#     on_error:
-#       - lvgl.label.update:
-#           id: ota_label
-#           text:
-#             format: "Update failed (error %u)"
-#             args: [x]
-#       - lambda: id(main_lvgl).loop();
+    on_error:
+      - lambda: id(main_lvgl).loop();
 
 #color:
 #  - id: c_background
