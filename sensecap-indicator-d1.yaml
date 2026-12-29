@@ -80,9 +80,7 @@ lvgl:
   style_definitions:
 
     - id: style_button_round
-      #bg_opa: TRANSP
-      bg_opa: COVER
-      bg_color: c_button_dark
+      bg_opa: TRANSP
       radius: 65535
       height: 64
       width: 64
