@@ -121,7 +121,7 @@ lvgl:
               - label:
                   align: CENTER
                   text_font: f_36
-                  text: "\uF04B" # Heart
+                  text: "\uF068" # Heart
         - button:
             align: CENTER
             x: 76
@@ -131,7 +131,7 @@ lvgl:
               - label:
                   align: CENTER
                   text_font: montserrat_36
-                  text: "\uF04B" # Heart
+                  text: "\uF068" # Heart
     - id: main_page
             
       widgets:
