@@ -114,6 +114,7 @@ lvgl:
   pages:
 
     - id: test
+      bg_opa: COVER
 
     - id: main_page
             
