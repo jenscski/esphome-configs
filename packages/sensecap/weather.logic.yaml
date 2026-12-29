@@ -4,41 +4,49 @@ image:
     file: images/shadows/svg/01n.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: cloudy_lg
     file: images/shadows/svg/04.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: fog_lg
     file: images/shadows/svg/15.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: lightning_rainy_lg
     file: images/shadows/svg/30.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: partlycloudy_lg
     file: images/shadows/svg/03d.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: pouring_lg
     file: images/shadows/svg/10.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: rainy_lg
     file: images/shadows/svg/09.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: snowy_rainy_lg
     file: images/shadows/svg/48.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: snowy_lg
     file: images/shadows/svg/50.svg
@@ -50,46 +58,55 @@ image:
     file: images/shadows/svg/01d.svg
     type: RGB565
     resize: 220x220
+    transparency: alpha_channel
   - platform: file
     id: clear_night_sm
     file: images/shadows/svg/01n.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: cloudy_sm
     file: images/shadows/svg/04.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: fog_sm
     file: images/shadows/svg/15.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: lightning_rainy_sm
     file: images/shadows/svg/30.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: partlycloudy_sm
     file: images/shadows/svg/03d.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: pouring_sm
     file: images/shadows/svg/10.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: rainy_sm
     file: images/shadows/svg/09.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: snowy_rainy_sm
     file: images/shadows/svg/48.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
   - platform: file
     id: snowy_sm
     file: images/shadows/svg/50.svg
@@ -101,6 +118,7 @@ image:
     file: images/shadows/svg/01d.svg
     type: RGB565
     resize: 110x110
+    transparency: alpha_channel
 
 mapping:
 
