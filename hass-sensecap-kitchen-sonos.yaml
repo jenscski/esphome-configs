@@ -1047,30 +1047,30 @@ lvgl:
                   data:
                     entity_id: ${sonos_2}
 
-    - id: ota_page
-      skip: true
-      bg_color: 0x000000
-      bg_opa: COVER
-      widgets:
-        - label:
-            id: ota_label
-            text_color: 0xffffff
-            align: CENTER
-            text_font: montserrat_24
-            text: "Updating firmware..."
-        - bar:
-            id: ota_bar
-            align: bottom_mid
-            width: 440
-            height: 24
-            y: -20
-            min_value: 0
-            max_value: 100
-            value: 0
-            bg_color: 0x777777
-            bg_opa: COVER
-            indicator:
-              bg_color: 0xffffff
+    # - id: ota_page
+    #   skip: true
+    #   bg_color: 0x000000
+    #   bg_opa: COVER
+    #   widgets:
+    #     - label:
+    #         id: ota_label
+    #         text_color: 0xffffff
+    #         align: CENTER
+    #         text_font: montserrat_24
+    #         text: "Updating firmware..."
+    #     - bar:
+    #         id: ota_bar
+    #         align: bottom_mid
+    #         width: 440
+    #         height: 24
+    #         y: -20
+    #         min_value: 0
+    #         max_value: 100
+    #         value: 0
+    #         bg_color: 0x777777
+    #         bg_opa: COVER
+    #         indicator:
+    #           bg_color: 0xffffff
 
 font:
   - file: gfonts://Montserrat@Medium
