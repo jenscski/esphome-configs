@@ -24,7 +24,6 @@ packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
   ota_screen: !include { file: packages/sensecap/ota_screen.logic.yaml }
-  boot_screen: !include { file: packages/sensecap/boot_screen.logic.yaml }
   snow: !include { file: packages/sensecap/snow.logic.yaml }
 
 esphome:
@@ -362,7 +361,6 @@ lvgl:
           hidden: true
       - <<: !include { file: packages/sensecap/snow.yaml }
       - <<: !include { file: packages/sensecap/ota_screen.yaml } # firmware update progress, over everything
-      - <<: !include { file: packages/sensecap/boot_screen.yaml }
 
   on_idle:
     - timeout: 30s
