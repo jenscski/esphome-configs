@@ -114,6 +114,7 @@ lvgl:
       widgets:
         - button:
             align: CENTER
+            x: -160
             height: 72
             width: 150
             widgets:
@@ -121,7 +122,16 @@ lvgl:
                   align: CENTER
                   text_font: f_36
                   text: "\uf004" # Heart
-                  
+        - button:
+            align: CENTER
+            x: 160
+            height: 72
+            width: 150
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: f_36
+                  text: "\uf004" # Heart
     - id: main_page
             
       widgets:
