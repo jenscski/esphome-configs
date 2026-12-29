@@ -72,7 +72,8 @@ lvgl:
       outline_width: 0
       shadow_width: 0
       pad_all: 0
-      
+      pressed: 
+        bg_color: c_button_dark
 
   style_definitions:
 
