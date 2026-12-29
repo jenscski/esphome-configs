@@ -27,6 +27,7 @@ esphome:
   friendly_name: ${friendly_name}
   
 esp32:
+  variant: ESP32S3
   framework:
     type: esp-idf
     version: latest
