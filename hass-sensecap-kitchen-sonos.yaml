@@ -24,7 +24,7 @@ image:
     id: alert
     type: RGB565
     transparency: alpha_channel
-    resize: 80x80
+    resize: 220x220
   - platform: online_image
     id: cover_art
     type: RGB565
