@@ -19,24 +19,23 @@ substitutions:
     ]
  
 packages:
+  common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
-  
+
 esphome:
-  name: ${name}
-  comment: ${comment}
-  friendly_name: ${friendly_name}
+  build_path: "/config/esphome/.esphome/build/${name}"
   
-esp32:
-  variant: esp32s3
-  flash_size: 8MB
-  framework:
-    type: esp-idf
-    sdkconfig_options:
-      CONFIG_ESPTOOLPY_FLASHSIZE_8MB: y
-      CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240: y
-      CONFIG_ESP32S3_DATA_CACHE_64KB: y
-      CONFIG_SPIRAM_FETCH_INSTRUCTIONS: y
-      CONFIG_SPIRAM_RODATA: y
+#esp32:
+#  variant: esp32s3
+#  flash_size: 8MB
+#  framework:
+#    type: esp-idf
+#    sdkconfig_options:
+#      CONFIG_ESPTOOLPY_FLASHSIZE_8MB: y
+#      CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240: y
+#      CONFIG_ESP32S3_DATA_CACHE_64KB: y
+#      CONFIG_SPIRAM_FETCH_INSTRUCTIONS: y
+#      CONFIG_SPIRAM_RODATA: y
     
 color:
   - id: c_background
