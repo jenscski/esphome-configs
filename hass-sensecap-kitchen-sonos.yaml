@@ -459,7 +459,7 @@ lvgl:
           - obj: { id: flake_8, width: 8, height: 8, radius: 4, bg_color: 0xFFFFFF, bg_opa: 90%, border_width: 0, clickable: false, x: 405, y: -70 }
           - obj: { id: flake_9, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 80%, border_width: 0, clickable: false, x: 440, y: -210 }
           - obj: { id: flake_10, width: 7, height: 7, radius: 3, bg_color: 0xFFFFFF, bg_opa: 85%, border_width: 0, clickable: false, x: 180, y: -370 }
-      - <<: !include { file: ../common/ota_screen.yaml } # firmware update progress, over everything
+      - <<: !include { file: packages/sensecap/ota_screen.yaml } # firmware update progress, over everything
 
   on_idle:
     - timeout: 30s
