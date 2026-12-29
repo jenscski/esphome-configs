@@ -63,6 +63,7 @@ lvgl:
   theme:
 
     label:
+      text_font: f_16
       text_color: c_text_color
 
     button:
