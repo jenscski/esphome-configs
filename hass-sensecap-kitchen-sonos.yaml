@@ -64,8 +64,7 @@ ota:
     # Keep your existing OTA password or encryption settings here.
     on_begin:
       - lvgl.widget.hide: header
-      - lvgl.widget.show:
-          id: ota_screen
+      - lvgl.widget.show: ota_screen
       - lvgl.label.update:
           id: ota_title
           text: "Updating firmware"
