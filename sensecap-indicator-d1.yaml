@@ -115,6 +115,7 @@ lvgl:
 
     - id: test
       bg_opa: COVER
+      bg_color: 0x00ff00
 
     - id: main_page
             
