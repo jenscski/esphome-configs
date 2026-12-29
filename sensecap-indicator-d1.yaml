@@ -130,7 +130,7 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: f_36
+                  text_font: montserrat_36
                   text: "\uF04B" # Heart
     - id: main_page
             
