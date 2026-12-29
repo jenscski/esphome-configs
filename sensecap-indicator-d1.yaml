@@ -109,6 +109,8 @@ lvgl:
           
   pages:
 
+    - id: test
+
     - id: main_page
             
       widgets:
