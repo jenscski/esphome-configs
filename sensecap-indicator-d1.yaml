@@ -138,6 +138,8 @@ lvgl:
                   text_font: f_36
                   text: "\uF068" # Heart
         - button:
+            styles:
+              - style_button_round
             align: CENTER
             x: 76
             height: 72
