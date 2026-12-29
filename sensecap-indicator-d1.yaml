@@ -77,6 +77,8 @@ lvgl:
 
   style_definitions:
 
+    - id: style_button_round
+
     - id: music_player_button_style
       radius: 65535
       border_width: 0
