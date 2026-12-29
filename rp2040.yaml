@@ -56,7 +56,7 @@ interval:
   - interval: 1s
     then:
       - logger.log:
-          level: DEBUG
+          level: INFO
           tag: heartbeat
           format: "RP2040 is running"
 #      - lambda: id(binary1).publish_state(false);
