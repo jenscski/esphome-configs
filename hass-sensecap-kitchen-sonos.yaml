@@ -11,7 +11,7 @@ packages:
   ota_screen: !include { file: packages/sensecap/ota_screen.logic.yaml }
   snow: !include { file: packages/sensecap/snow.logic.yaml }
   fonts: !include { file: packages/sensecap/fonts.yaml }
-  weather: !include { file: packages/sensecap/weather.logic.yaml }
+  #weather: !include { file: packages/sensecap/weather.logic.yaml }
 
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
