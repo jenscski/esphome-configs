@@ -20,10 +20,11 @@ http_request:
 
 image:
   - platform: file
-    id: img_test
-    file: mdi:weather-snowy
-    resize: 220x220
-    type: RGB565
+    file: mdi:alert-outline
+    id: alert
+    type: GRAYSCALE
+    transparency: alpha_channel
+    resize: 80x80
   - platform: online_image
     id: cover_art
     type: RGB565
@@ -371,7 +372,7 @@ lvgl:
 
       widgets:
         - image:
-            src: img_test
+            src: alert
             x: 20
             y: 20
 
