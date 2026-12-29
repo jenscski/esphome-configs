@@ -364,7 +364,8 @@ lvgl:
   pages:
 
     - id: weather_page
-
+      bg_color: 0xffffff
+      bg_opa: COVER
       widgets:
         - image:
             src: sunny_lg
