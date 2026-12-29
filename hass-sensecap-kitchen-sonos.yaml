@@ -391,16 +391,6 @@ lvgl:
               y: 12
               text_align: right
               hidden: true
-#          - obj: { id: flake_1, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 80%, border_width: 0, clickable: false, x: 35, y: -10 }
-#          - obj: { id: flake_2, width: 8, height: 8, radius: 4, bg_color: 0xFFFFFF, bg_opa: 90%, border_width: 0, clickable: false, x: 95, y: -90 }
-#          - obj: { id: flake_3, width: 5, height: 5, radius: 2, bg_color: 0xFFFFFF, bg_opa: 70%, border_width: 0, clickable: false, x: 145, y: -180 }
-#          - obj: { id: flake_4, width: 9, height: 9, radius: 4, bg_color: 0xFFFFFF, bg_opa: 95%, border_width: 0, clickable: false, x: 210, y: -45 }
-#          - obj: { id: flake_5, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 75%, border_width: 0, clickable: false, x: 265, y: -250 }
-#          - obj: { id: flake_6, width: 7, height: 7, radius: 3, bg_color: 0xFFFFFF, bg_opa: 85%, border_width: 0, clickable: false, x: 315, y: -130 }
-#          - obj: { id: flake_7, width: 5, height: 5, radius: 2, bg_color: 0xFFFFFF, bg_opa: 65%, border_width: 0, clickable: false, x: 360, y: -310 }
-#          - obj: { id: flake_8, width: 8, height: 8, radius: 4, bg_color: 0xFFFFFF, bg_opa: 90%, border_width: 0, clickable: false, x: 405, y: -70 }
-#          - obj: { id: flake_9, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 80%, border_width: 0, clickable: false, x: 440, y: -210 }
-#          - obj: { id: flake_10, width: 7, height: 7, radius: 3, bg_color: 0xFFFFFF, bg_opa: 85%, border_width: 0, clickable: false, x: 180, y: -370 }
       - <<: !include { file: packages/sensecap/snow.yaml }
       - <<: !include { file: packages/sensecap/ota_screen.yaml } # firmware update progress, over everything
       - <<: !include { file: packages/sensecap/boot_screen.yaml }
