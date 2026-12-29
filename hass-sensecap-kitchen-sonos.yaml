@@ -100,18 +100,6 @@ api:
 #             args: [x]
 #       - lambda: id(main_lvgl).loop();
 
-uart:
-  - id: rp2040_serial
-    tx_pin: GPIO20
-    rx_pin: GPIO19
-    baud_rate: 115200
-
-packet_transport:
-  - platform: uart
-    uart_id: rp2040_serial
-    providers:
-      - name: sensecap-rp2040
-
 #color:
 #  - id: c_background
 #    hex: 101820 #101820
@@ -156,10 +144,6 @@ color:
     hex: E8B94F #E8B94F Golden indicator
 
 binary_sensor:
-  - platform: packet_transport
-    provider: sensecap-rp2040
-    id: binary1
-    internal: true
   - platform: gpio
     name: Physical button
 #    internal: true
