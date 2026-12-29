@@ -23,7 +23,7 @@ image:
     file: images/shadows/svg/13.svg
     id: alert
     type: RGB565
-    transparency: alpha_channel
+    #transparency: alpha_channel
     resize: 220x220
   - platform: online_image
     id: cover_art
