@@ -123,8 +123,7 @@ lvgl:
 
       widgets:
         - button:
-            styles:
-              - style_button_round
+            styles: style_button_round
             align: CENTER
             x: -76
             height: 64
