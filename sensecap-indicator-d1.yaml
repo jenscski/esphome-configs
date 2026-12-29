@@ -1,42 +1,1011 @@
-# Board: ESPHome Starter Kit By Apollo (Apollo Automation)
-# Definition: definitions/boards/apollo-esk-1/manifest.yaml
-
-esphome:
+substitutions:
   name: sensecap-indicator-d1
   friendly_name: SenseCAP Indicator D1
+  comment: Seeed SenseCap D1 Indicator
+  glyphs: [
+      "\uf6a9", # volume-xmark
+      "\uf027", # volume-low
+      "\uf028", # volume-high
+      "\uf048", # backward-step
+      "\uf051", # forward-step
+      "\uf04b", # play
+      "\uf04c", # pause
+      "\uF1EB", # WiFi
+      "\uf004", # heart
+      "\uf5fd", # layer-group
+      "\uf068", # Minus
+      "\uF067", # Plus
+      "\uf053", # chevron-left
+    ]
+ 
+packages:
+  sensecap: !include packages/sensecap.yaml
 
-esp32:
-  variant: esp32c6
-  flash_size: 8MB
-  framework:
-    type: esp-idf
+color:
+  - id: c_background
+    hex: 0B2418 #0B2418 Deep Christmas green
 
-logger:
+  - id: c_button_dark
+    hex: A51C30 #A51C30 Christmas red
 
-api:
-  encryption:
-    key: "z5l9cWlsxtNkWkk1zC14AnawUGin4OeSUmvhq3ZaQuU="
+  - id: c_button_pressed_light
+    hex: D83A45 #D83A45 Bright festive red
 
-ota:
-  - platform: esphome
+  - id: c_button_pressed
+    hex: 641020 #641020 Dark cranberry red
 
-wifi:
-  ssid: !secret wifi_ssid
-  password: !secret wifi_password
-  ap:
-    ssid: SenseCAP Indica Fallback Hotspot
-    password: "LxZx3oHQNKvl"
+  - id: c_meta_color
+    hex: F4C95D #F4C95D Warm Christmas gold
 
-captive_portal:
+  - id: c_text_color
+    hex: FFF8E7 #FFF8E7 Warm snow white
 
-switch:
-  - platform: gpio
-    name: Accessory Power
-    id: accessory_power
+  - id: c_bar_bg
+    hex: 244735 #244735 Muted pine green
+
+  - id: c_bar_indicator
+    hex: E8B94F #E8B94F Golden indicator
+
+binary_sensor:
+  - platform: packet_transport
+    provider: sensecap-rp2040
+    id: binary1
     internal: true
-    pin: 4
-    restore_mode: ALWAYS_ON
-    setup_priority: 2000
+  - platform: gpio
+    name: Physical button
+#    internal: true
+    pin:
+      number: GPIO38
+      inverted: true
+      mode:
+        input: true
+        pullup: true
+  - platform: lvgl
+    widget: button_nrk_p3
+    name: 'NRK P3'
+  - platform: lvgl
+    widget: button_nrk_p1
+    name: 'NRK P1'
+  - platform: lvgl
+    widget: button_nrk_p2
+    name: "NRK P2"
+  - platform: lvgl
+    widget: button_nrk_p1_plus
+    name: "NRK P1+"
+  - platform: lvgl
+    widget: button_p7
+    name: "P7 Klem"
 
-web_server:
-  version: "3"
+# ============================================
+# HOME ASSISTANT SENSORS
+# ============================================
+
+sensor:
+  # Speaker volume (0.0 - 1.0)
+  - platform: homeassistant
+    id: speaker_volume
+    entity_id: ${sonos_1}
+    attribute: volume_level
+
+    on_value:
+      then:
+        - lvgl.bar.update:
+            id: volume_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
+
+        - lvgl.label.update:
+            id: volume_label
+            text:
+              format: "%.0f%%"
+              args:
+                - 'x * 100.0f'
+                  
+        - lvgl.bar.update:
+            id: sonos_1_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
+
+        - lvgl.label.update:
+            id: sonos_1_percent
+            text:
+              format: "%.0f%%"
+              args:
+                - 'x * 100.0f'
+
+  # Speaker volume (0.0 - 1.0)
+  - platform: homeassistant
+    id: sonos_2_volume
+    entity_id: ${sonos_2}
+    attribute: volume_level
+
+    on_value:
+      then:
+        - lvgl.bar.update:
+            id: sonos_2_bar
+            value: !lambda |-
+              return (int)(x * 100.0f + 0.5f);
+
+        - lvgl.label.update:
+            id: sonos_2_percent
+            text:
+              format: "%.0f%%"
+              args:
+               - 'x * 100.0f'
+
+interval:
+  - interval: 60ms
+    then:
+      - lambda: |-
+          lv_obj_t* flakes[] = {
+            id(flake_1), id(flake_2), id(flake_3), id(flake_4), id(flake_5),
+            id(flake_6), id(flake_7), id(flake_8), id(flake_9), id(flake_10)
+          };
+          // Individual fall speeds (pixels per 60ms tick)
+          const int speeds[] = {3, 5, 2, 6, 3, 4, 2, 5, 3, 4};
+
+          for (int i = 0; i < 10; i++) {
+            int y = lv_obj_get_y(flakes[i]) + speeds[i];
+            int x = lv_obj_get_x(flakes[i]);
+
+            if (y > 485) {
+              y = -15;
+              x = rand() % 470;
+            } else {
+              // Subtle horizontal drift (-1, 0, or +1 px)
+              x += (rand() % 3) - 1;
+              if (x < 0) x = 0;
+              if (x > 470) x = 470;
+            }
+
+            lv_obj_set_pos(flakes[i], x, y);
+          }
+          
+# ============================================
+# GLOBAL STATE
+# ============================================
+
+globals:
+  
+  - id: speaker_muted
+    type: bool
+    restore_value: no
+    initial_value: 'false'
+
+  - id: speaker_grouped
+    type: bool
+    restore_value: no
+    initial_value: 'false'
+
+# ============================================
+# MUSIC METADATA
+# ============================================
+
+text_sensor:
+
+  # Song title
+  - platform: homeassistant
+    id: media_title
+    entity_id: ${sonos_1}
+    attribute: media_title
+
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: song_label
+            text: !lambda |-
+              return x.empty() ? "Not playing" : x;
+
+  # Artist
+  - platform: homeassistant
+    id: media_artist
+    entity_id: ${sonos_1}
+    attribute: media_artist
+
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: artist_label
+            text: !lambda |-
+              return x.empty() || x == "None" ? "" : x;
+
+  # Album
+  - platform: homeassistant
+    id: media_album
+    entity_id: ${sonos_1}
+    attribute: media_album_name
+
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: album_label
+            text: !lambda |-
+              return x.empty() || x == "None" ? "" : x;
+
+  # Playback state
+  - platform: homeassistant
+    id: playback_state
+    entity_id: ${sonos_1}
+    
+    on_value:
+      then:
+        - lvgl.label.update:
+            id: music_player_play_icon
+            text:
+              format: "%s"
+              args:
+                - 'x == "playing" ? "\uf04c" : "\uf04b"'
+
+  # Mute state
+  - platform: homeassistant
+    id: mute_state
+    entity_id: ${sonos_1}
+    attribute: is_volume_muted
+    
+    on_value:
+      then:
+        - lambda: |-
+            id(speaker_muted) = (x == "on");
+            
+#        - lvgl.label.update:
+#            id: mute_icon
+#            text:
+#              format: "%s"
+#              args:
+#                - 'id(speaker_muted) ? "\uf6a9" : "\uf028"'
+
+  # cover art
+  - id: media_url
+    platform: homeassistant
+    entity_id: ${sonos_1}
+    attribute: entity_picture
+    filters:
+      - prepend: "http://192.168.2.10:8123"
+    on_value:
+      - lvgl.widget.hide: cover_widget
+      - if:
+          lambda: return x.empty() || x == "http://192.168.2.10:8123None";
+          then:
+            - logger.log: 'Skipping cover_art'
+          else:
+            - logger.log: 'Updating cover_art'
+            - online_image.set_url:
+                id: cover_art
+                url: !lambda 'return x;'
+
+  # group_members
+  - id: group_members
+    platform: homeassistant
+    entity_id: ${sonos_1}
+    attribute: group_members
+    on_value:
+      - lambda: |-
+          id(speaker_grouped) = x.find(",") != std::string::npos;
+      - lvgl.widget.update:
+          id: button_group
+          hidden: !lambda return id(speaker_grouped);
+      - lvgl.widget.update:
+          id: button_ungroup
+          hidden: !lambda return !id(speaker_grouped);
+
+# ============================================
+# LVGL INTERFACE
+# ============================================
+
+lvgl:
+  id: my_lvgl
+
+  bg_color: c_background
+  bg_opa: COVER
+
+  theme: 
+
+    label:
+      text_color: c_text_color
+
+    button:
+      bg_color: 0x344452
+
+  style_definitions:
+
+    - id: music_player_button_style
+      radius: 65535
+      border_width: 0
+      outline_width: 0
+      shadow_width: 0
+      pad_all: 0
+      
+    - id: music_player_meta_style
+      text_align: CENTER
+      text_color: c_meta_color
+      align: TOP_MID
+      width: 100%
+      height: 20
+      text_font: f_16
+      
+  top_layer:
+    widgets:
+      - container:
+          id: header
+          width: 100%
+          height: 100%
+          widgets:
+          - label:
+              text: "\uF1EB"
+              id: lbl_hastatus
+              align: top_right
+              text_font: f_14
+              x: -20
+              y: 12
+              text_align: right
+              hidden: true
+          - obj: { id: flake_1, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 80%, border_width: 0, clickable: false, x: 35, y: -10 }
+          - obj: { id: flake_2, width: 8, height: 8, radius: 4, bg_color: 0xFFFFFF, bg_opa: 90%, border_width: 0, clickable: false, x: 95, y: -90 }
+          - obj: { id: flake_3, width: 5, height: 5, radius: 2, bg_color: 0xFFFFFF, bg_opa: 70%, border_width: 0, clickable: false, x: 145, y: -180 }
+          - obj: { id: flake_4, width: 9, height: 9, radius: 4, bg_color: 0xFFFFFF, bg_opa: 95%, border_width: 0, clickable: false, x: 210, y: -45 }
+          - obj: { id: flake_5, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 75%, border_width: 0, clickable: false, x: 265, y: -250 }
+          - obj: { id: flake_6, width: 7, height: 7, radius: 3, bg_color: 0xFFFFFF, bg_opa: 85%, border_width: 0, clickable: false, x: 315, y: -130 }
+          - obj: { id: flake_7, width: 5, height: 5, radius: 2, bg_color: 0xFFFFFF, bg_opa: 65%, border_width: 0, clickable: false, x: 360, y: -310 }
+          - obj: { id: flake_8, width: 8, height: 8, radius: 4, bg_color: 0xFFFFFF, bg_opa: 90%, border_width: 0, clickable: false, x: 405, y: -70 }
+          - obj: { id: flake_9, width: 6, height: 6, radius: 3, bg_color: 0xFFFFFF, bg_opa: 80%, border_width: 0, clickable: false, x: 440, y: -210 }
+          - obj: { id: flake_10, width: 7, height: 7, radius: 3, bg_color: 0xFFFFFF, bg_opa: 85%, border_width: 0, clickable: false, x: 180, y: -370 }
+
+
+  on_idle:
+    - timeout: 30s
+      then:
+        - lvgl.page.show: main_page
+          
+  pages:
+
+    - id: main_page
+            
+      widgets:
+        
+        - image:
+            id: cover_widget
+            src: cover_art
+            align: TOP_MID
+            y: 12
+
+        - button: # favorites
+            styles: music_player_button_style
+            align: TOP_RIGHT
+            x: -20
+            y: 40
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: c_button_dark
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: f_36
+                  text: "\uf004" # Heart
+            on_click:
+              then:
+                - lvgl.page.show: favourites_page
+                  
+        - button: # sonos group
+            styles: music_player_button_style
+            align: TOP_RIGHT
+            x: -20
+            y: 110
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: c_button_dark
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: f_36
+                  text: "\uf5fd" # layer-group
+            on_click:
+              then:
+                - lvgl.page.show: sonos_group_page
+                  
+        - label:
+            id: song_label
+            align: TOP_MID
+            y: 271
+            width: 100%
+            height: 29
+            long_mode: SCROLL_CIRCULAR
+            text_align: CENTER
+            text_font: f_28
+            
+        - label:
+            id: album_label
+            styles: music_player_meta_style
+            y: 303
+            long_mode: SCROLL_CIRCULAR
+            
+        - label:
+            id: artist_label
+            styles: music_player_meta_style
+            y: 326
+            long_mode: SCROLL_CIRCULAR
+            
+        - button:
+            styles: music_player_button_style
+            x: 87
+            y: 349
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: c_button_pressed
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_36
+                  text: "\uF048" # Previous
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_previous_track
+                  data:
+                    entity_id: "${sonos_1}"
+                    
+        - button:
+            styles: music_player_button_style
+            x: 204
+            y: 349
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: c_button_pressed
+            widgets:
+              - label:
+                  id: music_player_play_icon
+                  align: CENTER
+                  text_font: montserrat_36
+                  text: "\uF04B" # Play; replaced by Pause when HA reports playing
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_play_pause
+                  data:
+                    entity_id: "${sonos_1}"
+                    
+        - button:
+            styles: music_player_button_style
+            x: 329
+            y: 349
+            width: 64
+            height: 64
+            bg_opa: TRANSP
+            pressed:
+              bg_opa: COVER
+              bg_color: c_button_pressed
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_36
+                  text: "\uF051" # Next
+            on_click:
+              - homeassistant.action:
+                  action: media_player.media_next_track
+                  data:
+                    entity_id: "${sonos_1}"
+                    
+        - button:
+            styles: music_player_button_style
+            x: 39
+            y: 413
+            width: 40
+            height: 40
+            bg_color: c_button_dark
+            bg_opa: COVER
+            pressed:
+              bg_color: c_button_pressed_light
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_18
+                  text: "\uF068" # Minus
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_down
+                  data:
+                    entity_id: "${sonos_1}"
+                    
+        # Volume bar
+        - bar:
+            id: volume_bar
+            x: 99
+            y: 423
+            width: 282
+            height: 20
+            min_value: 0
+            max_value: 100
+            value: 0
+            radius: 10
+            bg_color: c_bar_bg
+            bg_opa: COVER
+            indicator:
+              bg_color: c_bar_indicator
+              bg_opa: COVER
+              radius: 10
+
+        - label:
+            id: volume_label
+            x: 99
+            y: 424
+            width: 282
+            text: "--%"
+            text_font: f_14
+            text_align: CENTER
+                                  
+        - button:
+            styles: music_player_button_style
+            x: 401
+            y: 413
+            width: 40
+            height: 40
+            bg_color: c_button_dark
+            bg_opa: COVER
+            pressed:
+              bg_color: c_button_pressed_light
+            widgets:
+              - label:
+                  align: CENTER
+                  text_font: montserrat_18
+                  text: "\uF067" # Plus
+            on_click:
+              - homeassistant.action:
+                  action: media_player.volume_up
+                  data:
+                    entity_id: "${sonos_1}"
+
+    - id: favourites_page
+
+      widgets:
+        # =====================================
+        # HEADER
+        # =====================================
+
+        - label:
+            x: 20
+            y: 15
+            text: "< FAVORITTER"
+            text_font: f_28
+            text_color: 0xFFFFFF
+            on_click:
+              then:
+                - lvgl.page.show: main_page
+
+        - label:
+            x: 20
+            y: 52
+            hidden: true
+            text: "Speaker grouping & volume"
+            text_font: f_14
+            text_color: 0xAABBCD
+
+        - container:
+            x: 20
+            y: 85
+            width: 440
+            height: 320
+            layout: # enable the GRID layout for the children widgets
+              type: GRID # split the rows and the columns proportionally
+              grid_columns: [FR(1), FR(1)] # equal
+              grid_rows: [FR(1), FR(1), FR(1), FR(1)]
+              pad_column: 20px
+              pad_row: 20px
+              grid_cell_x_align: STRETCH
+              grid_cell_y_align: STRETCH
+            widgets:
+              # row 1
+              - button: # P1
+                  id: button_nrk_p1
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0x8bb5eb
+                        text: "P1"
+                        
+              - button: # P1+
+                  id: button_nrk_p1_plus
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0x85e6d6
+                        text: "P1+"
+                        
+              - button: #P2
+                  id: button_nrk_p2
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xfb84c1
+                        text: "P2"
+                        
+              - button: # P3
+                  id: button_nrk_p3
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xffe100
+                        text: "P3"
+                        
+              - button:
+                  id: button_p7
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xf34531
+                        text: "NRK Sport"
+
+              - button:
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xf34531
+                        text: "Button #1"
+                        
+              - button:
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xf34531
+                        text: "Button #1"
+                        
+              - button:
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: f_28
+                        text_color: 0xf34531
+                        text: "Button #1"
+
+    - id: sonos_group_page
+
+      widgets:
+
+        # =====================================
+        # HEADER
+        # =====================================
+
+        - label:
+            x: 20
+            y: 15
+            text: "< SONOS SPEAKERS"
+            text_font: f_28
+            text_color: 0xFFFFFF
+            on_click:
+              then:
+                - lvgl.page.show: main_page
+
+        - label:
+            x: 20
+            y: 52
+            text: "Speaker grouping & volume"
+            text_font: f_14
+            text_color: 0xAABBCD
+
+        # =====================================
+        # SPEAKER 1 - LIVING ROOM
+        # =====================================
+
+        - obj:
+            x: 15
+            y: 85
+            width: 450
+            height: 125
+            bg_color: 0x222D38
+            bg_opa: COVER
+            radius: 14
+            border_width: 0
+            pad_all: 0
+            scrollable: false
+
+            widgets:
+
+              - label:
+                  x: 15
+                  y: 12
+                  text: "Kjøkken"
+                  text_font: f_20
+                  text_color: 0xFFFFFF
+
+              - label:
+                  id: sonos_1_percent
+                  x: 355
+                  y: 14
+                  width: 75
+                  text: "--%"
+                  text_font: f_18
+                  text_align: RIGHT
+                  text_color: 0xFFFFFF
+
+              # Volume down
+              - button:
+                  x: 15
+                  y: 58
+                  width: 55
+                  height: 50
+                  bg_color: 0x344452
+                  radius: 10
+
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text: "-"
+                        text_font: f_28
+
+                  on_click:
+                    - homeassistant.action:
+                        action: media_player.volume_down
+                        data:
+                          entity_id: ${sonos_1}
+
+              # Volume bar
+              - bar:
+                  id: sonos_1_bar
+                  x: 85
+                  y: 73
+                  width: 280
+                  height: 20
+                  min_value: 0
+                  max_value: 100
+                  value: 0
+                  radius: 6
+                  bg_color: 0x344452
+                  bg_opa: COVER
+
+                  indicator:
+                    bg_color: 0x20CFC7
+                    bg_opa: COVER
+
+              # Volume up
+              - button:
+                  x: 380
+                  y: 58
+                  width: 55
+                  height: 50
+                  bg_color: 0x344452
+                  radius: 10
+
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text: "+"
+                        text_font: f_28
+
+                  on_click:
+                    - homeassistant.action:
+                        action: media_player.volume_up
+                        data:
+                          entity_id: ${sonos_1}
+
+        # =====================================
+        # SPEAKER 2 - STUA
+        # =====================================
+
+        - obj:
+            x: 15
+            y: 220
+            width: 450
+            height: 125
+            bg_color: 0x222D38
+            bg_opa: COVER
+            radius: 14
+            border_width: 0
+            pad_all: 0
+            scrollable: false
+
+            widgets:
+
+              - label:
+                  x: 15
+                  y: 12
+                  text: "Stua"
+                  text_font: f_20
+                  text_color: 0xFFFFFF
+
+              - label:
+                  id: sonos_2_percent
+                  x: 355
+                  y: 14
+                  width: 75
+                  text: "--%"
+                  text_font: f_18
+                  text_align: RIGHT
+                  text_color: 0xFFFFFF
+
+              # Volume down
+              - button:
+                  x: 15
+                  y: 58
+                  width: 55
+                  height: 50
+                  bg_color: 0x344452
+                  radius: 10
+
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text: "-"
+                        text_font: f_28
+
+                  on_click:
+                    - homeassistant.action:
+                        action: media_player.volume_down
+                        data:
+                          entity_id: ${sonos_2}
+
+              # Volume bar
+              - bar:
+                  id: sonos_2_bar
+                  x: 85
+                  y: 73
+                  width: 280
+                  height: 20
+                  min_value: 0
+                  max_value: 100
+                  value: 0
+                  radius: 6
+                  bg_color: 0x344452
+                  bg_opa: COVER
+
+                  indicator:
+                    bg_color: 0x20CFC7
+                    bg_opa: COVER
+
+              # Volume up
+              - button:
+                  x: 380
+                  y: 58
+                  width: 55
+                  height: 50
+                  bg_color: 0x344452
+                  radius: 10
+
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text: "+"
+                        text_font: f_28
+
+                  on_click:
+                    - homeassistant.action:
+                        action: media_player.volume_up
+                        data:
+                          entity_id: ${sonos_2}
+
+        # =====================================
+        # GROUPING CONTROLS
+        # =====================================
+
+        # Group speakers
+        - button:
+            id: button_group
+            align: TOP_MID
+            y: 360
+            width: 210
+            height: 58
+            bg_color: 0x344452
+            radius: 12
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "GROUP"
+                  text_font: f_20
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.join
+                  data:
+                    entity_id: ${sonos_1}
+                  data_template:
+                    group_members: ${sonos_2}
+
+        # Ungroup speakers
+        - button:
+            id: button_ungroup
+            align: TOP_MID
+            y: 360
+            width: 210
+            height: 58
+            bg_color: 0x344452
+            radius: 12
+
+            widgets:
+              - label:
+                  align: CENTER
+                  text: "UNGROUP"
+                  text_font: f_20
+
+            on_click:
+              - homeassistant.action:
+                  action: media_player.unjoin
+                  data:
+                    entity_id: ${sonos_2}
+
+    - id: ota_page
+      skip: true
+      bg_color: 0x000000
+      bg_opa: COVER
+      widgets:
+        - label:
+            id: ota_label
+            text_color: 0xffffff
+            align: CENTER
+            text_font: montserrat_24
+            text: "Updating firmware..."
+        - bar:
+            id: ota_bar
+            align: bottom_mid
+            width: 440
+            height: 24
+            y: -20
+            min_value: 0
+            max_value: 100
+            value: 0
+            bg_color: 0x777777
+            bg_opa: COVER
+            indicator:
+              bg_color: 0xffffff
+
+font:
+  - file: gfonts://Montserrat@Medium
+    size: 14
+    bpp: 4
+    id: f_14
+    glyphsets:
+      - GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 24
+    bpp: 4
+    id: f_28
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 20
+    bpp: 4
+    id: f_20
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 16
+    bpp: 4
+    id: f_16
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: gfonts://Montserrat@Medium
+    size: 18
+    bpp: 4
+    id: f_18
+    glyphsets: GF_Latin_Core
+    extras: 
+      - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+        glyphs: ${glyphs}
+  - file: 'https://github.com/FortAwesome/Font-Awesome/raw/refs/heads/7.x/otfs/Font%20Awesome%207%20Free-Solid-900.otf'
+    size: 36
+    bpp: 4
+    id: f_36
+    glyphs: ${glyphs}
