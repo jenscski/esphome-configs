@@ -27,10 +27,16 @@ esphome:
   friendly_name: ${friendly_name}
   
 esp32:
-  variant: ESP32S3
+  variant: esp32s3
+  flash_size: 8MB
   framework:
     type: esp-idf
-    version: latest
+    sdkconfig_options:
+      CONFIG_ESPTOOLPY_FLASHSIZE_8MB: y
+      CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240: y
+      CONFIG_ESP32S3_DATA_CACHE_64KB: y
+      CONFIG_SPIRAM_FETCH_INSTRUCTIONS: y
+      CONFIG_SPIRAM_RODATA: y
     
 color:
   - id: c_background
