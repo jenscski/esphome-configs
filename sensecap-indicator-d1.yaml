@@ -57,7 +57,7 @@ color:
 lvgl:
   id: my_lvgl
 
-  bg_color: c_background
+  bg_color: 0xff0000
   bg_opa: COVER
 
   theme:
