@@ -15,7 +15,7 @@ packages:
 
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
-
+ 
 http_request:
 
 image:
