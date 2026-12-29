@@ -126,6 +126,7 @@ binary_sensor:
 # ============================================
 
 sensor:
+  
   # Speaker volume (0.0 - 1.0)
   - platform: homeassistant
     id: speaker_volume
