@@ -4,21 +4,6 @@ substitutions:
   sonos_2: media_player.stua
   friendly_name: "SenseCAP Kitchen Sonos"
   comment: Seeed SenseCap D1 Indicator
-  glyphs: [
-      "\uf6a9", # volume-xmark
-      "\uf027", # volume-low
-      "\uf028", # volume-high
-      "\uf048", # backward-step
-      "\uf051", # forward-step
-      "\uf04b", # play
-      "\uf04c", # pause
-      "\uF1EB", # WiFi
-      "\uf004", # heart
-      "\uf5fd", # layer-group
-      "\uf068", # Minus
-      "\uF067", # Plus
-      "\uf053", # chevron-left
-    ]
  
 packages:
   common: !include packages/common-32-api.yaml
