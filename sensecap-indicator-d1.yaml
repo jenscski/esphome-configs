@@ -132,6 +132,7 @@ lvgl:
                   align: CENTER
                   text_font: montserrat_36
                   text: "\uF068" # Heart
+
     - id: main_page
             
       widgets:
