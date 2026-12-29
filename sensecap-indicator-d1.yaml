@@ -57,266 +57,299 @@ color:
 lvgl:
   id: my_lvgl
 
-  bg_color: c_background
-  bg_opa: COVER
-
-  theme:
-
-    label:
-      text_font: f_16
-      text_color: c_text_color
-
-    button:
-      bg_opa: COVER
-      bg_color: 0x344452
-      border_width: 0
-      outline_width: 0
-      shadow_width: 0
-      pad_all: 0
-      pressed:
-        bg_opa: COVER
-        bg_color: c_button_dark
-
-  style_definitions:
-
-    - id: style_button_round_transp
-      bg_opa: TRANSP
-      radius: 65535
-      height: 64
-      width: 64
-
-    - id: music_player_button_style
-      radius: 65535
-      border_width: 0
-      outline_width: 0
-      shadow_width: 0
-      pad_all: 0
-      
-    - id: music_player_meta_style
-      text_align: CENTER
-      text_color: c_meta_color
-      align: TOP_MID
-      width: 100%
-      height: 20
-      text_font: f_16
-      
-  top_layer:
-    widgets:
-      - container:
-          id: header
-          width: 100%
-          height: 100%
-          widgets:
-          - label:
-              text: "\uF1EB"
-              id: lbl_hastatus
-              align: top_right
-              text_font: f_14
-              x: -20
-              y: 12
-              text_align: right
-              hidden: true
-
- # on_idle:
- #   - timeout: 30s
- #     then:
- #       - lvgl.page.show: main_page
-          
   pages:
-
-    - id: test
-
+    - id: weather_page
+      bg_color: 0x101827
       widgets:
-        - button:
-            styles:
-              - style_button_round_transp
-            align: CENTER
-            x: -76
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: f_36
-                  text: "\uF068" # Heart
-        - button:
-            styles:
-              - style_button_round_transp
-            align: CENTER
-            x: 76
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: montserrat_36
-                  text: "\uF068" # Heart
 
-    - id: main_page
-            
-      widgets:
-        
-        - button: # favorites
-            styles: music_player_button_style
-            align: TOP_RIGHT
-            x: -20
-            y: 40
-            width: 64
-            height: 64
-            bg_opa: TRANSP
-            pressed:
-              bg_opa: COVER
-              bg_color: c_button_dark
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: f_36
-                  text: "\uf004" # Heart
-                  
-        - button: # sonos group
-            styles: music_player_button_style
-            align: TOP_RIGHT
-            x: -20
-            y: 110
-            width: 64
-            height: 64
-            bg_opa: TRANSP
-            pressed:
-              bg_opa: COVER
-              bg_color: c_button_dark
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: f_36
-                  text: "\uf5fd" # layer-group
-                  
+        # LOCATION
         - label:
-            id: song_label
-            align: TOP_MID
-            y: 271
-            width: 100%
-            height: 29
-            long_mode: SCROLL_CIRCULAR
-            text_align: CENTER
-            text_font: f_28
-            
-        - label:
-            id: album_label
-            styles: music_player_meta_style
-            y: 303
-            long_mode: SCROLL_CIRCULAR
-            
-        - label:
-            id: artist_label
-            styles: music_player_meta_style
-            y: 326
-            long_mode: SCROLL_CIRCULAR
-            
-        - button:
-            styles: music_player_button_style
-            x: 87
-            y: 349
-            width: 64
-            height: 64
-            bg_opa: TRANSP
-            pressed:
-              bg_opa: COVER
-              bg_color: c_button_pressed
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: montserrat_36
-                  text: "\uF048" # Previous
-                    
-        - button:
-            styles: music_player_button_style
-            x: 204
-            y: 349
-            width: 64
-            height: 64
-            bg_opa: TRANSP
-            pressed:
-              bg_opa: COVER
-              bg_color: c_button_pressed
-            widgets:
-              - label:
-                  id: music_player_play_icon
-                  align: CENTER
-                  text_font: montserrat_36
-                  text: "\uF04B" # Play; replaced by Pause when HA reports playing
-                    
-        - button:
-            styles: music_player_button_style
-            x: 329
-            y: 349
-            width: 64
-            height: 64
-            bg_opa: TRANSP
-            pressed:
-              bg_opa: COVER
-              bg_color: c_button_pressed
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: montserrat_36
-                  text: "\uF051" # Next
-                    
-        - button:
-            styles: music_player_button_style
-            x: 39
-            y: 413
-            width: 40
-            height: 40
-            bg_color: c_button_dark
-            bg_opa: COVER
-            pressed:
-              bg_color: c_button_pressed_light
-            widgets:
-              - label:
-                  align: CENTER
-                  text_font: montserrat_18
-                  text: "\uF068" # Minus
-                    
-        # Volume bar
-        - bar:
-            id: volume_bar
-            x: 99
-            y: 423
-            width: 282
-            height: 20
-            min_value: 0
-            max_value: 100
-            value: 0
-            radius: 10
-            bg_color: c_bar_bg
-            bg_opa: COVER
-            indicator:
-              bg_color: c_bar_indicator
-              bg_opa: COVER
-              radius: 10
+            id: weather_location
+            x: 24
+            y: 18
+            text: "Kløfta"
+            text_font: weather_font_large
+            text_color: 0xFFFFFF
 
+        # DATE
         - label:
-            id: volume_label
-            x: 99
-            y: 424
-            width: 282
-            text: "--%"
-            text_font: f_14
+            id: weather_date
+            x: 24
+            y: 60
+            text: "TUESDAY, 29 DEC"
+            text_font: weather_font_small
+            text_color: 0xB8D9F5
+
+        # CURRENT TEMPERATURE
+        - label:
+            id: weather_temperature
+            x: 20
+            y: 90
+            width: 240
+            text: "-3°"
+            text_font: weather_font_temperature
+            text_color: 0xFFFFFF
+
+        # CURRENT WEATHER ICON
+        - label:
+            id: weather_icon
+            x: 300
+            y: 125
+            width: 150
+            text: "\U0000F0595"
+            text_font: weather_icon_large
+            text_color: 0xFFD23F
             text_align: CENTER
-                                  
-        - button:
-            styles: music_player_button_style
-            x: 401
-            y: 413
-            width: 40
-            height: 40
-            bg_color: c_button_dark
-            bg_opa: COVER
-            pressed:
-              bg_color: c_button_pressed_light
+
+        # WEATHER DESCRIPTION
+        - label:
+            id: weather_condition
+            x: 24
+            y: 222
+            width: 430
+            text: "Partly cloudy"
+            text_font: weather_font_large
+            text_color: 0xFFFFFF
+
+        # FEELS LIKE
+        - label:
+            id: weather_feels_like
+            x: 24
+            y: 280
+            text: "Feels like -7°"
+            text_font: weather_font_medium
+            text_color: 0xB8D9F5
+
+        # WIND
+        - label:
+            id: weather_wind
+            x: 270
+            y: 280
+            width: 190
+            text: "Wind 12 km/h"
+            text_font: weather_font_medium
+            text_color: 0xB8D9F5
+            text_align: RIGHT
+
+        # FORECAST PANEL
+        - obj:
+            x: 10
+            y: 330
+            width: 460
+            height: 140
+            radius: 16
+            bg_color: 0x1B2639
+            border_width: 0
+            pad_all: 0
+
             widgets:
+
               - label:
-                  align: CENTER
-                  text_font: montserrat_18
-                  text: "\uF067" # Plus
+                  x: 16
+                  y: 10
+                  text: "5-DAY FORECAST"
+                  text_font: weather_font_medium
+                  text_color: 0xFFFFFF
+
+              # DAY 1
+              - label:
+                  id: forecast_day_1
+                  x: 8
+                  y: 42
+                  width: 88
+                  text: "WED"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_icon_1
+                  x: 8
+                  y: 64
+                  width: 88
+                  text: "\U0000F0F36"
+                  text_font: weather_icon_small
+                  text_color: 0xB8D9F5
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_temp_1
+                  x: 8
+                  y: 104
+                  width: 88
+                  text: "-2° / -6°"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              # DAY 2
+              - label:
+                  id: forecast_day_2
+                  x: 96
+                  y: 42
+                  width: 88
+                  text: "THU"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_icon_2
+                  x: 96
+                  y: 64
+                  width: 88
+                  text: "\U0000F0590"
+                  text_font: weather_icon_small
+                  text_color: 0xB8D9F5
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_temp_2
+                  x: 96
+                  y: 104
+                  width: 88
+                  text: "-1° / -5°"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              # DAY 3
+              - label:
+                  id: forecast_day_3
+                  x: 184
+                  y: 42
+                  width: 88
+                  text: "FRI"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_icon_3
+                  x: 184
+                  y: 64
+                  width: 88
+                  text: "\U0000F0599"
+                  text_font: weather_icon_small
+                  text_color: 0xFFD23F
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_temp_3
+                  x: 184
+                  y: 104
+                  width: 88
+                  text: "-4° / -8°"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              # DAY 4
+              - label:
+                  id: forecast_day_4
+                  x: 272
+                  y: 42
+                  width: 88
+                  text: "SAT"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_icon_4
+                  x: 272
+                  y: 64
+                  width: 88
+                  text: "\U0000F0F36"
+                  text_font: weather_icon_small
+                  text_color: 0xB8D9F5
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_temp_4
+                  x: 272
+                  y: 104
+                  width: 88
+                  text: "-3° / -7°"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              # DAY 5
+              - label:
+                  id: forecast_day_5
+                  x: 360
+                  y: 42
+                  width: 88
+                  text: "SUN"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_icon_5
+                  x: 360
+                  y: 64
+                  width: 88
+                  text: "\U0000F0595"
+                  text_font: weather_icon_small
+                  text_color: 0xFFD23F
+                  text_align: CENTER
+
+              - label:
+                  id: forecast_temp_5
+                  x: 360
+                  y: 104
+                  width: 88
+                  text: "0° / -4°"
+                  text_font: weather_font_small
+                  text_color: 0xFFFFFF
+                  text_align: CENTER
 
 font:
+  - file: "fonts/materialdesignicons-webfont.ttf"
+    id: weather_icon_large
+    size: 110
+    bpp: 4
+    glyphs:
+      - "\U000F0595"  # Partly cloudy
+      - "\U000F0590"  # Cloudy
+      - "\U000F0599"  # Sunny
+      - "\U000F0F36"  # Snowy
+
+  - file: "fonts/materialdesignicons-webfont.ttf"
+    id: weather_icon_small
+    size: 36
+    bpp: 4
+    glyphs:
+      - "\U000F0595"
+      - "\U000F0590"
+      - "\U000F0599"
+      - "\U000F0F36"
+  - file: "gfonts://Roboto"
+    id: weather_font_small
+    size: 16
+    bpp: 4
+
+  - file: "gfonts://Roboto"
+    id: weather_font_medium
+    size: 22
+    bpp: 4
+
+  - file: "gfonts://Roboto"
+    id: weather_font_large
+    size: 34
+    bpp: 4
+
+  - file: "gfonts://Roboto"
+    id: weather_font_temperature
+    size: 112
+    bpp: 4
+
+  - file: "gfonts://Roboto"
+    id: weather_font_forecast
+    size: 28
+    bpp: 4
   - file: gfonts://Montserrat@Medium
     size: 14
     bpp: 4
