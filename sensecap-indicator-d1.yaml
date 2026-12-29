@@ -111,6 +111,12 @@ lvgl:
 
     - id: test
 
+      widgets:
+        - button:
+            align: CENTER
+            height: 72
+            width: 150
+
     - id: main_page
             
       widgets:
