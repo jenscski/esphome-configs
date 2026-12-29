@@ -74,7 +74,7 @@ ota:
       - lvgl.bar.update:
           id: ota_bar
           value: 0
-      - lambda: 'id(my_lvgl).loop();'
+      - lambda: 'id(main_lvgl).loop();'
     on_progress:
       - lvgl.bar.update:
           id: ota_bar
@@ -84,7 +84,7 @@ ota:
           text:
             format: "Updating... %.0f%%"
             args: [x]
-      - lambda: id(my_lvgl).loop();
+      - lambda: id(main_lvgl).loop();
     on_end:
       - lvgl.bar.update:
           id: ota_bar
@@ -92,14 +92,14 @@ ota:
       - lvgl.label.update:
           id: ota_label
           text: "Update complete, rebooting"
-      - lambda: id(my_lvgl).loop();
+      - lambda: id(main_lvgl).loop();
     on_error:
       - lvgl.label.update:
           id: ota_label
           text:
             format: "Update failed (error %u)"
             args: [x]
-      - lambda: id(my_lvgl).loop();
+      - lambda: id(main_lvgl).loop();
 
 uart:
   - id: rp2040_serial
@@ -403,7 +403,7 @@ text_sensor:
 # ============================================
 
 lvgl:
-  id: my_lvgl
+  id: main_lvgl
 
   bg_color: c_background
   bg_opa: COVER
