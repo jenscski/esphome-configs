@@ -94,6 +94,7 @@ ota:
           text: '100%'
       - lambda: id(main_lvgl).loop();
     on_error:
+      - lvgl.widget.hide: ota_screen
       - lambda: id(main_lvgl).loop();
 
 #color:
