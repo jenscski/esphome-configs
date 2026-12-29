@@ -67,12 +67,14 @@ lvgl:
       text_color: c_text_color
 
     button:
+      bg_opa: COVER
       bg_color: 0x344452
       border_width: 0
       outline_width: 0
       shadow_width: 0
       pad_all: 0
-      pressed: 
+      pressed:
+        bg_opa: COVER
         bg_color: c_button_dark
 
   style_definitions:
