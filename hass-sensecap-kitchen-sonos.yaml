@@ -417,6 +417,7 @@ lvgl:
                   widgets:
                     - label:
                         text: LØR
+                        text_font: f_18
 
     - id: main_page
             
