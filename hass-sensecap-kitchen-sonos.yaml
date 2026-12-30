@@ -684,6 +684,7 @@ lvgl:
 
     - id: main_page
       <<: !include packages/sensecap/swipe_navigation.yaml
+      
       widgets:
         
         - image:
