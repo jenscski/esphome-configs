@@ -366,6 +366,9 @@ lvgl:
     - id: weather_page
       
       widgets:
+        - label:
+            text: 'Fredag 31. desember'
+            align: TOP_LEFT
         - image:
             src: sunny_lg
             x: 20
