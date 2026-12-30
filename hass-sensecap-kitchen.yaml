@@ -2,13 +2,24 @@ substitutions:
   name: hass-sensecap-kitchen
   friendly_name: "SenseCAP Kitchen"
   comment: Seeed SenseCap D1 Indicator
+  glyphs: [
+      "\uf26c", # Tv
+      "\uf0eb", # Lightbulb
+      "\uf001", # Music
+      "\uf6a9", # volume-xmark
+      "\uf026", # volume-off
+      "\uf027", # volume-low
+      "\uf028", # volume-high
+      "\uf048", # backward-step
+      "\uf051", # forward-step
+      "\uf1bb", # tree
+    ]
 
 packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
   ota_screen: !include { file: packages/sensecap/ota_screen.logic.yaml }
   snow: !include { file: packages/sensecap/snow.logic.yaml }
-  fonts: !include { file: packages/sensecap/fonts.yaml }
   
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
