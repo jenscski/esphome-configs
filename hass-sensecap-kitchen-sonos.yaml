@@ -1066,13 +1066,6 @@ lvgl:
 
               # Volume down
               - button:
-                  styles: music_player_button_style
-                  x: 401
-                  y: 413
-                  width: 40
-                  height: 40
-
-              - button:
                   x: 15
                   y: 58
                   width: 55
