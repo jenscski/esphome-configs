@@ -1016,7 +1016,7 @@ lvgl:
             y: 15
             text: "< SONOS SPEAKERS"
             text_font: f_28
-            text_color: 0xFFFFFF
+            
             on_click:
               then:
                 - lvgl.page.show: main_page
@@ -1026,7 +1026,7 @@ lvgl:
             y: 52
             text: "Speaker grouping & volume"
             text_font: f_14
-            text_color: 0xAABBCD
+            text_color: c_text_secondary
 
         # =====================================
         # SPEAKER 1 - LIVING ROOM
@@ -1051,7 +1051,6 @@ lvgl:
                   y: 12
                   text: "Kjøkken"
                   text_font: f_20
-                  text_color: 0xFFFFFF
 
               - label:
                   id: sonos_1_percent
@@ -1061,7 +1060,6 @@ lvgl:
                   text: "--%"
                   text_font: f_18
                   text_align: RIGHT
-                  text_color: 0xFFFFFF
 
               # Volume down
               - button:
@@ -1154,7 +1152,6 @@ lvgl:
                   y: 12
                   text: "Stua"
                   text_font: f_20
-                  text_color: 0xFFFFFF
 
               - label:
                   id: sonos_2_percent
@@ -1164,7 +1161,6 @@ lvgl:
                   text: "--%"
                   text_font: f_18
                   text_align: RIGHT
-                  text_color: 0xFFFFFF
 
               # Volume down
               - button:
