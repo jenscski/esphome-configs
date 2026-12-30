@@ -426,7 +426,7 @@ lvgl:
                         widgets:
                           - label:
                               text: LØR
-                              text_font: f_18
+                              text_font: f_20
                           - image:
                               src: sunny_sm
                     - label:
