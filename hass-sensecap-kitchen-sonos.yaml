@@ -438,7 +438,7 @@ lvgl:
                               text: '-10°'
                               text_font: f_20
                     - container:
-                        width: 86
+                        #width: 86
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
