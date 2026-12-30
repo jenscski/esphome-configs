@@ -1072,6 +1072,7 @@ lvgl:
                   height: 40
                   bg_color: c_button_1
                   bg_opa: COVER
+                  styles: music_player_button_style
                   
                   pressed:
                     bg_color: c_button_1_pressed
@@ -1170,6 +1171,7 @@ lvgl:
                   height: 40
                   bg_color: c_button_1
                   bg_opa: COVER
+                  styles: music_player_button_style
                   
                   pressed:
                     bg_color: c_button_1_pressed
