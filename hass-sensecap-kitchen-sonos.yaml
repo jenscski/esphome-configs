@@ -422,7 +422,13 @@ lvgl:
                         bg_color: 0xff0000
                         bg_opa: COVER
                         width: 86
-                        #layout: vertical
+                        layout:
+                          type: grid
+                          grid_rows: [fr(1), fr(1), fr(1), fr(1)]
+                          grid_columns: [fr(1)]
+                          pad_column: 2px
+                          grid_cell_x_align: center
+                          #grid_cell_y_align: center
                         widgets:
                           - label:
                               text: LØR
