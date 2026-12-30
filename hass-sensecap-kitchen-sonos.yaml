@@ -705,7 +705,8 @@ lvgl:
             y: 40
             width: 64
             height: 64
-            bg_opa: TRANSP
+            bg_opa: COVER
+            bg_color: c_button_2
             pressed:
               bg_opa: COVER
               bg_color: c_button_2_pressed
