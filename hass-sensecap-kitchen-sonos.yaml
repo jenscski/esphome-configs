@@ -383,7 +383,7 @@ lvgl:
             
         - image:
             src: sunny_lg
-            align: TOP_LEFT
+            align: TOP_RIGHT
 
         - obj:
             align: BOTTOM_MID
