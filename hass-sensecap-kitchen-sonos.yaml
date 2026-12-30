@@ -418,10 +418,13 @@ lvgl:
                     grid_cell_x_align: center
                     #grid_cell_y_align: center
                   widgets:
-                    - label:
-                        text: LØR
-                        text_font: f_18
-                        align: TOP_MID
+                    - container:
+                        layout: vertical
+                        widgets:
+                          - label:
+                              text: LØR
+                              text_font: f_18
+                              align: TOP_MID
                     - label:
                         text: LØR
                         text_font: f_18
