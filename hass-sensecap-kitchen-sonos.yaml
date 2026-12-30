@@ -428,19 +428,19 @@ lvgl:
                           - image:
                               src: sunny_sm
                     - label:
-                        text: LØR
+                        text: SØN
                         text_font: f_18
                         align: TOP_MID
                     - label:
-                        text: LØR
+                        text: MAN
                         text_font: f_18
                         align: TOP_MID
                     - label:
-                        text: LØR
+                        text: TIR
                         text_font: f_18
                         align: TOP_MID
                     - label:
-                        text: LØR
+                        text: ONS
                         text_font: f_18
                         align: TOP_MID
 
