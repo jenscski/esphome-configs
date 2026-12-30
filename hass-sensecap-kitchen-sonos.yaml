@@ -421,7 +421,7 @@ lvgl:
                     - container:
                         bg_color: 0xff0000
                         bg_opa: COVER
-                        width: SIZE_CONTENT
+                        width: 86
                         layout: vertical
                         widgets:
                           - label:
