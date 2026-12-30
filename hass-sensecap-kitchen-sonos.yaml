@@ -1048,7 +1048,7 @@ lvgl:
               - label:
                   id: sonos_1_percent
                   align: TOP_MID
-                  y: 83
+                  y: 73
                   width: 280
                   height: 20
                   text: "--%"
