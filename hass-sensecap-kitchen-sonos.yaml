@@ -422,7 +422,7 @@ lvgl:
                         bg_color: 0xff0000
                         bg_opa: COVER
                         width: SIZE_CONTENT
-                        layout: horizontal
+                        layout: vertical
                         widgets:
                           - label:
                               text: LØR
