@@ -662,7 +662,8 @@ lvgl:
                           grid_cell_x_align: center
                         widgets:
                           - label:
-                              text: LØR
+                              id: forecast_5_wday
+                              text: '---'
                               text_font: f_20
                           - image:
                               id: forecast_5_image
