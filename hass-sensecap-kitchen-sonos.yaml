@@ -888,7 +888,8 @@ lvgl:
                     entity_id: "${sonos_1}"
 
     - id: favourites_page
-
+      <<: !include packages/sensecap/swipe_navigation.yaml
+      
       widgets:
         # =====================================
         # HEADER
