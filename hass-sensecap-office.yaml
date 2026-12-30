@@ -19,8 +19,8 @@ packages:
   common: !include packages/common-32-api.yaml
   sensecap: !include packages/sensecap.yaml
 
-#esphome:
-#  build_path: "/config/esphome/.esphome/build/${name}"
+esphome:
+  build_path: "/config/esphome/.esphome/build/${name}"
 
 globals:
   - id: forecast
