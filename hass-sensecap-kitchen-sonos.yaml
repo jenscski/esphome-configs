@@ -1037,23 +1037,14 @@ lvgl:
                   text: "Kjøkken"
                   text_font: f_20
 
-#              - label:
-#                  id: sonos_1_percent
-#                  x: 355
-#                  y: 14
-#                  width: 75
-#                  text: "--%"
-#                  text_font: f_18
-#                  text_align: RIGHT
               - label:
                   id: sonos_1_percent
-                  align: TOP_MID
-                  y: 73
-                  width: 280
-                  height: 20
+                  x: 355
+                  y: 14
+                  width: 75
                   text: "--%"
-                  text_font: f_14
-                  text_align: CENTER
+                  text_font: f_18
+                  text_align: RIGHT
 
               # Volume down
               - button:
