@@ -1000,6 +1000,7 @@ lvgl:
                         text: "Button #1"
 
     - id: sonos_group_page
+      <<: !include packages/sensecap/swipe_navigation.yaml
 
       widgets:
 
