@@ -400,6 +400,13 @@ lvgl:
               - label:
                   text: 'Femdagersvarsel'
                   text_font: f_28
+                  
+              - container:
+                  bg_color: 0x333333
+                  bg_opa: COVER
+                  width: 438
+                  height: 160
+                  align: BOTTOM_MID
 
     - id: main_page
             
