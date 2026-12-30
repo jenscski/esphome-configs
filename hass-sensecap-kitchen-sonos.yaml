@@ -368,8 +368,9 @@ lvgl:
       widgets:
         
         - label:
-            text: 'Fredag 31. desember'
             align: TOP_LEFT
+            text: 'Fredag 31. desember'
+            text_font: f_20
             
         - image:
             src: sunny_lg
