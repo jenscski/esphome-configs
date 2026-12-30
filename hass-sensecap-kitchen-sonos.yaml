@@ -1007,18 +1007,11 @@ lvgl:
             x: 20
             y: 15
             text: "< SONOS SPEAKERS"
-            text_font: f_28
+            text_font: f_36
             
             on_click:
               then:
                 - lvgl.page.show: main_page
-
-        - label:
-            x: 20
-            y: 52
-            text: "Speaker grouping & volume"
-            text_font: f_14
-            text_color: c_text_secondary
 
         # =====================================
         # SPEAKER 1 - LIVING ROOM
