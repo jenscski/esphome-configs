@@ -1246,8 +1246,11 @@ lvgl:
             y: 360
             width: 210
             height: 58
-            bg_color: 0x344452
+            bg_color: c_button_1
             radius: 12
+            
+            pressed: 
+              bg_color: c_button_1_pressed
 
             widgets:
               - label:
