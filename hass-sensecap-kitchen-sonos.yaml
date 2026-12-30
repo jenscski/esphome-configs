@@ -394,6 +394,7 @@ lvgl:
             shadow_width: 0
             pad_all: 15
             radius: 10
+            scrollable: false
             
             widgets:
               
