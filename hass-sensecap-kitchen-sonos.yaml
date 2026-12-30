@@ -180,150 +180,150 @@ sensor:
               args:
                - 'x * 100.0f'
 
-  - platform: homeassistant
-    id: weather_hjem
-    entity_id: weather.hjem
-    internal: true
-    on_value:
-      then:
-        - delay: 2s
-        - homeassistant.action:
-            action: weather.get_forecasts
-            data:
-              entity_id: weather.hjem
-              type: daily
-            capture_response: true
-            on_success:
-              - lambda: |-
-                  id(forecast0) = response["response"]["weather.hjem"]["forecast"][0];
-                  id(forecast1) = response["response"]["weather.hjem"]["forecast"][1];
-                  id(forecast2) = response["response"]["weather.hjem"]["forecast"][2];
-                  id(forecast3) = response["response"]["weather.hjem"]["forecast"][3];
-                  id(forecast4) = response["response"]["weather.hjem"]["forecast"][4];
-                  id(forecast5) = response["response"]["weather.hjem"]["forecast"][5];
+  # - platform: homeassistant
+  #   id: weather_hjem
+  #   entity_id: weather.hjem
+  #   internal: true
+  #   on_value:
+  #     then:
+  #       - delay: 2s
+  #       - homeassistant.action:
+  #           action: weather.get_forecasts
+  #           data:
+  #             entity_id: weather.hjem
+  #             type: daily
+  #           capture_response: true
+  #           on_success:
+  #             - lambda: |-
+  #                 id(forecast0) = response["response"]["weather.hjem"]["forecast"][0];
+  #                 id(forecast1) = response["response"]["weather.hjem"]["forecast"][1];
+  #                 id(forecast2) = response["response"]["weather.hjem"]["forecast"][2];
+  #                 id(forecast3) = response["response"]["weather.hjem"]["forecast"][3];
+  #                 id(forecast4) = response["response"]["weather.hjem"]["forecast"][4];
+  #                 id(forecast5) = response["response"]["weather.hjem"]["forecast"][5];
 
-                  //auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
-                  //auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
-                  //auto min_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_0, max_temp_0, condition_0.c_str());
+  #                 //auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
+  #                 //auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
+  #                 //auto min_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_0, max_temp_0, condition_0.c_str());
                   
-                  //auto condition_1 = response["response"]["weather.hjem"]["forecast"][1]["condition"].as<std::string>();
-                  //auto max_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
-                  //auto min_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_1, max_temp_1, condition_1.c_str());
+  #                 //auto condition_1 = response["response"]["weather.hjem"]["forecast"][1]["condition"].as<std::string>();
+  #                 //auto max_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["temperature"].as<float>();
+  #                 //auto min_temp_1 =  response["response"]["weather.hjem"]["forecast"][1]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_1, max_temp_1, condition_1.c_str());
                   
-                  //auto condition_2 = response["response"]["weather.hjem"]["forecast"][2]["condition"].as<std::string>();
-                  //auto max_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["temperature"].as<float>();
-                  //auto min_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_2, max_temp_2, condition_2.c_str());
+  #                 //auto condition_2 = response["response"]["weather.hjem"]["forecast"][2]["condition"].as<std::string>();
+  #                 //auto max_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["temperature"].as<float>();
+  #                 //auto min_temp_2 =  response["response"]["weather.hjem"]["forecast"][2]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_2, max_temp_2, condition_2.c_str());
                   
-                  //auto condition_3 = response["response"]["weather.hjem"]["forecast"][3]["condition"].as<std::string>();
-                  //auto max_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["temperature"].as<float>();
-                  //auto min_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_3, max_temp_3, condition_3.c_str());
+  #                 //auto condition_3 = response["response"]["weather.hjem"]["forecast"][3]["condition"].as<std::string>();
+  #                 //auto max_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["temperature"].as<float>();
+  #                 //auto min_temp_3 =  response["response"]["weather.hjem"]["forecast"][3]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_3, max_temp_3, condition_3.c_str());
                   
-                  //auto condition_4 = response["response"]["weather.hjem"]["forecast"][4]["condition"].as<std::string>();
-                  //auto max_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["temperature"].as<float>();
-                  //auto min_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_4, max_temp_4, condition_4.c_str());
+  #                 //auto condition_4 = response["response"]["weather.hjem"]["forecast"][4]["condition"].as<std::string>();
+  #                 //auto max_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["temperature"].as<float>();
+  #                 //auto min_temp_4 =  response["response"]["weather.hjem"]["forecast"][4]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_4, max_temp_4, condition_4.c_str());
                   
-                  //auto condition_5 = response["response"]["weather.hjem"]["forecast"][5]["condition"].as<std::string>();
-                  //auto max_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["temperature"].as<float>();
-                  //auto min_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["templow"].as<float>();
-                  //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
+  #                 //auto condition_5 = response["response"]["weather.hjem"]["forecast"][5]["condition"].as<std::string>();
+  #                 //auto max_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["temperature"].as<float>();
+  #                 //auto min_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["templow"].as<float>();
+  #                 //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
 
-                  auto datetime = id(forecast0)["datetime"].as<const char*>();
-                  struct tm time{};
-                  strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
+  #                 auto datetime = id(forecast0)["datetime"].as<const char*>();
+  #                 struct tm time{};
+  #                 strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
 
-                  ESP_LOGI("weather", "%s, year = %d", datetime, time.tm_wday);
+  #                 ESP_LOGI("weather", "%s, year = %d", datetime, time.tm_wday);
 
-              - lvgl.image.update: 
-                  id: forecast_0_image
-                  src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
+  #             - lvgl.image.update: 
+  #                 id: forecast_0_image
+  #                 src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
                   
-              - lvgl.image.update: 
-                  id: forecast_1_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
-              - lvgl.label.update: 
-                  id: forecast_1_min
-                  text: !lambda |-
-                    float temp = id(forecast1)["templow"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
-              - lvgl.label.update: 
-                  id: forecast_1_max
-                  text: !lambda |-
-                    float temp = id(forecast1)["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.image.update: 
+  #                 id: forecast_1_image
+  #                 src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
+  #             - lvgl.label.update: 
+  #                 id: forecast_1_min
+  #                 text: !lambda |-
+  #                   float temp = id(forecast1)["templow"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.label.update: 
+  #                 id: forecast_1_max
+  #                 text: !lambda |-
+  #                   float temp = id(forecast1)["temperature"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
                     
-              - lvgl.image.update: 
-                  id: forecast_2_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast2)["condition"].as<std::string>()];         
-              - lvgl.label.update: 
-                  id: forecast_2_min
-                  text: !lambda |-
-                    float temp = id(forecast2)["templow"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
-              - lvgl.label.update: 
-                  id: forecast_2_max
-                  text: !lambda |-
-                    float temp = id(forecast2)["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.image.update: 
+  #                 id: forecast_2_image
+  #                 src: !lambda return id(weather_icon_sm)[id(forecast2)["condition"].as<std::string>()];         
+  #             - lvgl.label.update: 
+  #                 id: forecast_2_min
+  #                 text: !lambda |-
+  #                   float temp = id(forecast2)["templow"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.label.update: 
+  #                 id: forecast_2_max
+  #                 text: !lambda |-
+  #                   float temp = id(forecast2)["temperature"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
                     
-              - lvgl.image.update: 
-                  id: forecast_3_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast3)["condition"].as<std::string>()]; 
-              - lvgl.label.update: 
-                  id: forecast_3_min
-                  text: !lambda |-
-                    float temp = id(forecast3)["templow"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
-              - lvgl.label.update: 
-                  id: forecast_3_max
-                  text: !lambda |-
-                    float temp = id(forecast3)["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.image.update: 
+  #                 id: forecast_3_image
+  #                 src: !lambda return id(weather_icon_sm)[id(forecast3)["condition"].as<std::string>()]; 
+  #             - lvgl.label.update: 
+  #                 id: forecast_3_min
+  #                 text: !lambda |-
+  #                   float temp = id(forecast3)["templow"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.label.update: 
+  #                 id: forecast_3_max
+  #                 text: !lambda |-
+  #                   float temp = id(forecast3)["temperature"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
                  
-              - lvgl.image.update: 
-                  id: forecast_4_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast4)["condition"].as<std::string>()];             
-              - lvgl.label.update: 
-                  id: forecast_4_min
-                  text: !lambda |-
-                    float temp = id(forecast4)["templow"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
-              - lvgl.label.update: 
-                  id: forecast_4_max
-                  text: !lambda |-
-                    float temp = id(forecast4)["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.image.update: 
+  #                 id: forecast_4_image
+  #                 src: !lambda return id(weather_icon_sm)[id(forecast4)["condition"].as<std::string>()];             
+  #             - lvgl.label.update: 
+  #                 id: forecast_4_min
+  #                 text: !lambda |-
+  #                   float temp = id(forecast4)["templow"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.label.update: 
+  #                 id: forecast_4_max
+  #                 text: !lambda |-
+  #                   float temp = id(forecast4)["temperature"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
      
-              - lvgl.image.update: 
-                  id: forecast_5_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast5)["condition"].as<std::string>()];
-              - lvgl.label.update: 
-                  id: forecast_5_min
-                  text: !lambda |-
-                    float temp = id(forecast5)["templow"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
-              - lvgl.label.update: 
-                  id: forecast_5_max
-                  text: !lambda |-
-                    float temp = id(forecast5)["temperature"].as<float>();
-                    return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.image.update: 
+  #                 id: forecast_5_image
+  #                 src: !lambda return id(weather_icon_sm)[id(forecast5)["condition"].as<std::string>()];
+  #             - lvgl.label.update: 
+  #                 id: forecast_5_min
+  #                 text: !lambda |-
+  #                   float temp = id(forecast5)["templow"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
+  #             - lvgl.label.update: 
+  #                 id: forecast_5_max
+  #                 text: !lambda |-
+  #                   float temp = id(forecast5)["temperature"].as<float>();
+  #                   return str_sprintf("%.1f°C", temp).c_str();
                     
-              - lambda: |-
-                  id(forecast0) = {};
-                  id(forecast1) = {};
-                  id(forecast2) = {};
-                  id(forecast3) = {};
-                  id(forecast4) = {};
-                  id(forecast5) = {};
-            on_error:
-              - logger.log:
-                  level: WARN
-                  format: "Failed to fetch forecast: %s"
-                  args: ["error.c_str()"]
+  #             - lambda: |-
+  #                 id(forecast0) = {};
+  #                 id(forecast1) = {};
+  #                 id(forecast2) = {};
+  #                 id(forecast3) = {};
+  #                 id(forecast4) = {};
+  #                 id(forecast5) = {};
+  #           on_error:
+  #             - logger.log:
+  #                 level: WARN
+  #                 format: "Failed to fetch forecast: %s"
+  #                 args: ["error.c_str()"]
                   
 # ============================================
 # GLOBAL STATE
