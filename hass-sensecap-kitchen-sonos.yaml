@@ -252,16 +252,60 @@ sensor:
                     
               - lvgl.image.update: 
                   id: forecast_2_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast2)["condition"].as<std::string>()];                  
+                  src: !lambda return id(weather_icon_sm)[id(forecast2)["condition"].as<std::string>()];         
+              - lvgl.label.update: 
+                  id: forecast_2_min
+                  text: !lambda |-
+                    float temp = id(forecast2)["templow"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+              - lvgl.label.update: 
+                  id: forecast_2_max
+                  text: !lambda |-
+                    float temp = id(forecast2)["temperature"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+                    
               - lvgl.image.update: 
                   id: forecast_3_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast3)["condition"].as<std::string>()];                  
+                  src: !lambda return id(weather_icon_sm)[id(forecast3)["condition"].as<std::string>()]; 
+              - lvgl.label.update: 
+                  id: forecast_3_min
+                  text: !lambda |-
+                    float temp = id(forecast3)["templow"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+              - lvgl.label.update: 
+                  id: forecast_3_max
+                  text: !lambda |-
+                    float temp = id(forecast3)["temperature"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+                 
               - lvgl.image.update: 
                   id: forecast_4_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast4)["condition"].as<std::string>()];                  
+                  src: !lambda return id(weather_icon_sm)[id(forecast4)["condition"].as<std::string>()];             
+              - lvgl.label.update: 
+                  id: forecast_4_min
+                  text: !lambda |-
+                    float temp = id(forecast4)["templow"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+              - lvgl.label.update: 
+                  id: forecast_4_max
+                  text: !lambda |-
+                    float temp = id(forecast4)["temperature"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+     
               - lvgl.image.update: 
                   id: forecast_5_image
-                  src: !lambda return id(weather_icon_sm)[id(forecast5)["condition"].as<std::string>()];                  
+                  src: !lambda return id(weather_icon_sm)[id(forecast5)["condition"].as<std::string>()];
+              - lvgl.label.update: 
+                  id: forecast_5_min
+                  text: !lambda |-
+                    float temp = id(forecast5)["templow"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+              - lvgl.label.update: 
+                  id: forecast_5_max
+                  text: !lambda |-
+                    float temp = id(forecast5)["temperature"].as<float>();
+                    return str_sprintf("%.1f°C", temp).c_str();
+                  
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
@@ -560,9 +604,11 @@ lvgl:
                               id: forecast_2_image
                               src: sunny_sm
                           - label:
+                              id: forecast_2_max
                               text: '--.-°'
                               text_font: f_20
                           - label:
+                              id: forecast_2_min
                               text: '--.-°'
                               text_font: f_20
                     - container:
@@ -580,9 +626,11 @@ lvgl:
                               id: forecast_3_image
                               src: sunny_sm
                           - label:
+                              id: forecast_3_max
                               text: '--.-°'
                               text_font: f_20
                           - label:
+                              id: forecast_3_min
                               text: '--.-°'
                               text_font: f_20
                     - container:
@@ -600,9 +648,11 @@ lvgl:
                               id: forecast_4_image
                               src: sunny_sm
                           - label:
+                              id: forecast_4_max
                               text: '--.-°'
                               text_font: f_20
                           - label:
+                              id: forecast_4_min
                               text: '--.-°'
                               text_font: f_20
                     - container:
@@ -620,9 +670,11 @@ lvgl:
                               id: forecast_5_image
                               src: sunny_sm
                           - label:
+                              id: forecast_5_max
                               text: '--.-°'
                               text_font: f_20
                           - label:
+                              id: forecast_5_min
                               text: '--.-°'
                               text_font: f_20
 
