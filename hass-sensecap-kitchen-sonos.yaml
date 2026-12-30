@@ -236,7 +236,7 @@ sensor:
                   struct tm time{};
                   strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
 
-                  ESP_LOGI("weather", "%s, year = %d", datetime, time.wk_day);
+                  ESP_LOGI("weather", "%s, year = %d", datetime, time.tm_wday);
 
               - lvgl.image.update: 
                   id: forecast_0_image
@@ -246,10 +246,9 @@ sensor:
                   id: forecast_1_wday
                   text: !lambda |-
                     auto datetime = id(forecast0)["datetime"].as<const char*>();
-                    //struct tm time{};
-                    //strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
-                    //auto asldf = time.wk_day;
-                    return "ups"; //id(weekday_abbr)[asldf];
+                    struct tm time{};
+                    strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
+                    return id(weekday_abbr)[time.tm_wday];
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
