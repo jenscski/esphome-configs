@@ -235,6 +235,8 @@ sensor:
                   struct tm tm_finish{};
                   strptime(id(forecast0)["datetime"].c_str(), "%Y-%m-%dT%H:%M:%S%z", &tm_finish); // Convert string to time struct
 
+                  ESP_LOGI("weather", "date = %d", tm_finish.tm_wday)
+
               - lvgl.image.update: 
                   id: forecast_0_image
                   src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
