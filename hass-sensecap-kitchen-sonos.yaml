@@ -195,7 +195,7 @@ sensor:
             capture_response: true
             on_success:
               - lambda: |-
-                  id(forecast) = response["response"]["weather.hjem"]["forecast"][0];
+                  id(forecast0) = response["response"]["weather.hjem"]["forecast"][0];
 
                   auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
                   auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
@@ -229,7 +229,7 @@ sensor:
                   
               - lvgl.image.update: 
                   id: forecast_0_image
-                  src: !lambda return id(weather_icon_lg)[id(forecast)["condition"].as<std::string>()];
+                  src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
@@ -243,7 +243,7 @@ sensor:
 #                   auto asdf = id(forecast).as<std::string>();
 #                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
               - lambda: |-
-                  id(forecast) = {};
+                  id(forecast0) = {};
             on_error:
               - logger.log:
                   level: WARN
