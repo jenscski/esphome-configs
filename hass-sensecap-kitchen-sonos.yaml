@@ -1067,7 +1067,7 @@ lvgl:
               # Volume down
               - button:
                   x: 15
-                  y: 58
+                  y: 63
                   width: 40
                   height: 40
                   bg_color: c_button_1
