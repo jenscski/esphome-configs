@@ -229,6 +229,7 @@ sensor:
                   
               - lvgl.image.update: 
                   id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast)["condition"].as<std::string>()];
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
