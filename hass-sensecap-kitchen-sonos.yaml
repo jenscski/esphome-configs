@@ -405,7 +405,7 @@ lvgl:
                   
               - container:
                   width: 438
-                  height: 130
+                  height: 140
                   align: BOTTOM_MID
                   scrollable: false
                   layout:
