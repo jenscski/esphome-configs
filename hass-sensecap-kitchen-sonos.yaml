@@ -501,10 +501,10 @@ lvgl:
       - <<: !include { file: packages/sensecap/snow.yaml }
       - <<: !include { file: packages/sensecap/ota_screen.yaml } # firmware update progress, over everything
 
-#  on_idle:
-#    - timeout: 30s
-#      then:
-#        - lvgl.page.show: main_page
+  on_idle:
+    - timeout: 30s
+      then:
+        - lvgl.page.show: main_page
           
   pages:
 
