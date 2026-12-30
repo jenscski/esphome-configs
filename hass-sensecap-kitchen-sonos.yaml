@@ -245,7 +245,7 @@ sensor:
                   id: forecast_3_image
                   src: !lambda return id(weather_icon_sm)[id(forecast3)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
-                  id: forecast_1_image
+                  id: forecast_4_image
                   src: !lambda return id(weather_icon_sm)[id(forecast4)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
                   id: forecast_5_image
