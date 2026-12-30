@@ -239,17 +239,20 @@ sensor:
                   id: forecast_0_image
                   src: !lambda return id(weather_icon_lg)[id(forecast1)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
-                  id: forecast_0_image
+                  id: forecast_1_image
                   src: !lambda return id(weather_icon_lg)[id(forecast2)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
-                  id: forecast_0_image
+                  id: forecast_2_image
                   src: !lambda return id(weather_icon_lg)[id(forecast3)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
-                  id: forecast_0_image
+                  id: forecast_3_image
                   src: !lambda return id(weather_icon_lg)[id(forecast4)["condition"].as<std::string>()];                  
               - lvgl.image.update: 
-                  id: forecast_0_image
-                  src: !lambda return id(weather_icon_lg)[id(forecast4)["condition"].as<std::string>()];
+                  id: forecast_4_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast4)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_5_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast5)["condition"].as<std::string>()];
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
@@ -523,6 +526,7 @@ lvgl:
                               text: LØR
                               text_font: f_20
                           - image:
+                              id: forecast_1_image
                               src: sunny_sm
                           - label:
                               text: '-2°'
@@ -542,6 +546,7 @@ lvgl:
                               text: LØR
                               text_font: f_20
                           - image:
+                              id: forecast_2_image
                               src: sunny_sm
                           - label:
                               text: '-2°'
@@ -561,6 +566,7 @@ lvgl:
                               text: LØR
                               text_font: f_20
                           - image:
+                              id: forecast_3_image
                               src: sunny_sm
                           - label:
                               text: '-2°'
@@ -580,6 +586,7 @@ lvgl:
                               text: LØR
                               text_font: f_20
                           - image:
+                              id: forecast_4_image
                               src: sunny_sm
                           - label:
                               text: '-2°'
@@ -599,6 +606,7 @@ lvgl:
                               text: LØR
                               text_font: f_20
                           - image:
+                              id: forecast_5_image
                               src: sunny_sm
                           - label:
                               text: '-2°'
