@@ -1047,8 +1047,7 @@ lvgl:
 #                  text_align: RIGHT
               - label:
                   id: sonos_1_percent
-                  x: 355
-                  y: 14
+                  align: TOP_MID
                   width: 280
                   text: "--%"
                   text_font: f_14
