@@ -375,8 +375,7 @@ lvgl:
             
         - image:
             src: sunny_lg
-            x: 20
-            y: 20
+            align: TOP_LEFT
 
         - obj:
             align: BOTTOM_MID
