@@ -1038,7 +1038,7 @@ lvgl:
             y: 85
             width: 450
             height: 125
-            bg_color: 0x222D38
+            bg_color: c_info_background
             bg_opa: COVER
             radius: 14
             border_width: 0
