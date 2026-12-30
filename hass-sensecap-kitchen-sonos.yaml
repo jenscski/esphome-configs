@@ -584,6 +584,7 @@ lvgl:
                               id: forecast_1_min
                               text: '--.-°'
                               text_font: f_20
+                              text_color: 0xB9DBFB
                     - container:
                         layout:
                           type: grid
@@ -607,6 +608,7 @@ lvgl:
                               id: forecast_2_min
                               text: '--.-°'
                               text_font: f_20
+                              text_color: 0xB9DBFB
                     - container:
                         layout:
                           type: grid
@@ -630,6 +632,7 @@ lvgl:
                               id: forecast_3_min
                               text: '--.-°'
                               text_font: f_20
+                              text_color: 0xB9DBFB
                     - container:
                         layout:
                           type: grid
@@ -653,6 +656,7 @@ lvgl:
                               id: forecast_4_min
                               text: '--.-°'
                               text_font: f_20
+                              text_color: 0xB9DBFB
                     - container:
                         layout:
                           type: grid
