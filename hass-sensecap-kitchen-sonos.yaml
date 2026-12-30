@@ -234,7 +234,22 @@ sensor:
                   
               - lvgl.image.update: 
                   id: forecast_0_image
-                  src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
+                  src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast1)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast2)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast3)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast4)["condition"].as<std::string>()];                  
+              - lvgl.image.update: 
+                  id: forecast_0_image
+                  src: !lambda return id(weather_icon_lg)[id(forecast4)["condition"].as<std::string>()];
 #              - lvgl.label.update: 
 #                  id: lbl_temperature_outdoor
 #                  text: !lambda |-
