@@ -1066,6 +1066,21 @@ lvgl:
 
               # Volume down
               - button:
+                  styles: music_player_button_style
+                  x: 401
+                  y: 413
+                  width: 40
+                  height: 40
+                  bg_color: c_button_1
+                  bg_opa: COVER
+                  pressed:
+                    bg_color: c_button_1_pressed
+                  widgets:
+                    - label:
+                        align: CENTER
+                        text_font: montserrat_18
+                        text: "\uF067" # Plus
+              - button:
                   x: 15
                   y: 58
                   width: 55
@@ -1115,8 +1130,8 @@ lvgl:
                   widgets:
                     - label:
                         align: CENTER
-                        text: "+"
-                        text_font: f_28
+                        text_font: montserrat_18
+                        text: "\uF067" # Plus
 
                   on_click:
                     - homeassistant.action:
