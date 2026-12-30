@@ -1,123 +1,123 @@
 image:
   - platform: file
     id: clear_night_lg
-    file: images/shadows/svg/01n.svg
+    file: images/darkmode/svg/01n.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: cloudy_lg
-    file: images/shadows/svg/04.svg
+    file: images/darkmode/svg/04.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: fog_lg
-    file: images/shadows/svg/15.svg
+    file: images/darkmode/svg/15.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: lightning_rainy_lg
-    file: images/shadows/svg/30.svg
+    file: images/darkmode/svg/30.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: partlycloudy_lg
-    file: images/shadows/svg/03d.svg
+    file: images/darkmode/svg/03d.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: pouring_lg
-    file: images/shadows/svg/10.svg
+    file: images/darkmode/svg/10.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: rainy_lg
-    file: images/shadows/svg/09.svg
+    file: images/darkmode/svg/09.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: snowy_rainy_lg
-    file: images/shadows/svg/48.svg
+    file: images/darkmode/svg/48.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: snowy_lg
-    file: images/shadows/svg/50.svg
+    file: images/darkmode/svg/50.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: sunny_lg
-    file: images/shadows/svg/01d.svg
+    file: images/darkmode/svg/01d.svg
     type: RGB565
-    resize: 220x220
+    resize: 150x150
     transparency: alpha_channel
   - platform: file
     id: clear_night_sm
-    file: images/shadows/svg/01n.svg
+    file: images/darkmode/svg/01n.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: cloudy_sm
-    file: images/shadows/svg/04.svg
+    file: images/darkmode/svg/04.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: fog_sm
-    file: images/shadows/svg/15.svg
+    file: images/darkmode/svg/15.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: lightning_rainy_sm
-    file: images/shadows/svg/30.svg
+    file: images/darkmode/svg/30.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: partlycloudy_sm
-    file: images/shadows/svg/03d.svg
+    file: images/darkmode/svg/03d.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: pouring_sm
-    file: images/shadows/svg/10.svg
+    file: images/darkmode/svg/10.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: rainy_sm
-    file: images/shadows/svg/09.svg
+    file: images/darkmode/svg/09.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: snowy_rainy_sm
-    file: images/shadows/svg/48.svg
+    file: images/darkmode/svg/48.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: snowy_sm
-    file: images/shadows/svg/50.svg
+    file: images/darkmode/svg/50.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
   - platform: file
     id: sunny_sm
-    file: images/shadows/svg/01d.svg
+    file: images/darkmode/svg/01d.svg
     type: RGB565
-    resize: 110x110
+    resize: 55x55
     transparency: alpha_channel
 
 mapping:
@@ -153,4 +153,29 @@ mapping:
       snowy: snowy_sm
       snowy-rainy: snowy_rainy_sm
       sunny: sunny_sm
+  - id: weekday_abbr
+    from: int
+    to: string
+    default_value: '---'
+    entries:
+      0: SØN
+      1: MAN
+      2: TIR
+      3: ONS
+      4: TOR
+      5: FRE
+      6: LØR
 
+globals:
+  - id: forecast0
+    type: JsonVariantConst
+  - id: forecast1
+    type: JsonVariantConst
+  - id: forecast2
+    type: JsonVariantConst
+  - id: forecast3
+    type: JsonVariantConst
+  - id: forecast4
+    type: JsonVariantConst
+  - id: forecast5
+    type: JsonVariantConst

@@ -1,0 +1,24 @@
+color:
+  - id: c_background #1A3028 🌲 Midnight Pine
+    hex: "1A3028"
+
+  - id: c_button_1 #B32632🔴 Christmas Red
+    hex: "B32632"
+
+  - id: c_button_1_pressed #D9434F🔴 Bright Holly Red
+    hex: "D9434F"
+
+  - id: c_button_2 #246B4A🟢 Evergreen
+    hex: "246B4A"
+
+  - id: c_button_2_pressed #348F64🟢 Bright Evergreen
+    hex: "348F64"
+
+  - id: c_text #F5F5ED❄️ Snow White
+    hex: "F5F5ED"
+
+  - id: c_text_secondary #E8C878 🟡 Champagne Gold
+    hex: "E8C878"
+
+  - id: c_info_background #203A32 🌲 Frosted Pine
+    hex: "203A32"
