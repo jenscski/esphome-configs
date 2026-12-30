@@ -242,19 +242,6 @@ sensor:
                   id: forecast_0_image
                   src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
                   
-              - lvgl.label.update: 
-                  id: forecast_1_wday
-                  text: !lambda |-
-                    auto datetime = id(forecast1)["datetime"].as<const char*>();
-
-                    ESP_LOGI("weather", "datetime=%s", datetime);
-                    
-                    struct tm time{};
-                    strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
-
-                    ESP_LOGI("weather", "year=%d, wday=%d", time.tm_year, time.tm_wday);
-                    
-                    return id(weekday_abbr)[time.tm_wday];
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
