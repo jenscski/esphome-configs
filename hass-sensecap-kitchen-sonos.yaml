@@ -1110,7 +1110,7 @@ lvgl:
               # Volume up
               - button:
                   x: 380
-                  y: 58
+                  y: 63
                   width: 40
                   height: 40
                   bg_color: c_button_1
