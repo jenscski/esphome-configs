@@ -906,7 +906,6 @@ lvgl:
             y: 15
             text: "< FAVORITTER"
             text_font: f_28
-            text_color: 0xFFFFFF
             on_click:
               then:
                 - lvgl.page.show: main_page
@@ -917,7 +916,7 @@ lvgl:
             hidden: true
             text: "Speaker grouping & volume"
             text_font: f_14
-            text_color: 0xAABBCD
+            text_color: c_text_secondary
 
         - container:
             x: 20
