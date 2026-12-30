@@ -12,7 +12,7 @@ packages:
   snow: !include { file: packages/sensecap/snow.logic.yaml }
   fonts: !include { file: packages/sensecap/fonts.yaml }
   colors: !include { file: packages/sensecap/colors.yaml }
-#  weather: !include { file: packages/sensecap/weather.logic.yaml }
+  weather: !include { file: packages/sensecap/weather.logic.yaml }
 
 esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
@@ -469,7 +469,7 @@ lvgl:
   theme: 
 
     label:
-      text_color: c_text_color
+      text_color: c_text
 
     button:
       bg_color: 0x344452
@@ -485,7 +485,7 @@ lvgl:
       
     - id: music_player_meta_style
       text_align: CENTER
-      text_color: c_meta_color
+      text_color: c_text_secondary
       align: TOP_MID
       width: 100%
       height: 20
@@ -708,7 +708,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: c_button_dark
+              bg_color: c_button_2_pressed
             widgets:
               - label:
                   align: CENTER
@@ -728,7 +728,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: c_button_dark
+              bg_color: c_button_2_pressed
             widgets:
               - label:
                   align: CENTER
@@ -769,7 +769,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: c_button_pressed
+              bg_color: c_button_2_pressed
             widgets:
               - label:
                   align: CENTER
@@ -790,7 +790,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: c_button_pressed
+              bg_color: c_button_2_pressed
             widgets:
               - label:
                   id: music_player_play_icon
@@ -812,7 +812,7 @@ lvgl:
             bg_opa: TRANSP
             pressed:
               bg_opa: COVER
-              bg_color: c_button_pressed
+              bg_color: c_button_2_pressed
             widgets:
               - label:
                   align: CENTER
@@ -830,10 +830,10 @@ lvgl:
             y: 413
             width: 40
             height: 40
-            bg_color: c_button_dark
+            bg_color: c_button_1
             bg_opa: COVER
             pressed:
-              bg_color: c_button_pressed_light
+              bg_color: c_button_1_pressed
             widgets:
               - label:
                   align: CENTER
@@ -856,10 +856,10 @@ lvgl:
             max_value: 100
             value: 0
             radius: 10
-            bg_color: c_bar_bg
+            bg_color: c_info_background
             bg_opa: COVER
             indicator:
-              bg_color: c_bar_indicator
+              bg_color: c_text_secondary
               bg_opa: COVER
               radius: 10
 
@@ -878,10 +878,10 @@ lvgl:
             y: 413
             width: 40
             height: 40
-            bg_color: c_button_dark
+            bg_color: c_button_1
             bg_opa: COVER
             pressed:
-              bg_color: c_button_pressed_light
+              bg_color: c_button_1_pressed
             widgets:
               - label:
                   align: CENTER
