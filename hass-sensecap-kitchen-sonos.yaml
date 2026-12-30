@@ -66,30 +66,30 @@ api:
 #  - id: c_bar_indicator
 #    hex: B46EFB
 
-color:
-  - id: c_background
-    hex: 0B2418 #0B2418 Deep Christmas green
+# color:
+#   - id: c_background
+#     hex: 0B2418 #0B2418 Deep Christmas green
 
-  - id: c_button_dark
-    hex: A51C30 #A51C30 Christmas red
+#   - id: c_button_dark
+#     hex: A51C30 #A51C30 Christmas red
 
-  - id: c_button_pressed_light
-    hex: D83A45 #D83A45 Bright festive red
+#   - id: c_button_pressed_light
+#     hex: D83A45 #D83A45 Bright festive red
 
-  - id: c_button_pressed
-    hex: 641020 #641020 Dark cranberry red
+#   - id: c_button_pressed
+#     hex: 641020 #641020 Dark cranberry red
 
-  - id: c_meta_color
-    hex: F4C95D #F4C95D Warm Christmas gold
+#   - id: c_meta_color
+#     hex: F4C95D #F4C95D Warm Christmas gold
 
-  - id: c_text_color
-    hex: FFF8E7 #FFF8E7 Warm snow white
+#   - id: c_text_color
+#     hex: FFF8E7 #FFF8E7 Warm snow white
 
-  - id: c_bar_bg
-    hex: 244735 #244735 Muted pine green
+#   - id: c_bar_bg
+#     hex: 244735 #244735 Muted pine green
 
-  - id: c_bar_indicator
-    hex: E8B94F #E8B94F Golden indicator
+#   - id: c_bar_indicator
+#     hex: E8B94F #E8B94F Golden indicator
 
 binary_sensor:
   
