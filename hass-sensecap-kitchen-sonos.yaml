@@ -388,6 +388,7 @@ lvgl:
             pad_all: 0
             
             widgets:
+              
               - label:
                   text: 'Femdagersvarsel'
                   text_font: f_28
