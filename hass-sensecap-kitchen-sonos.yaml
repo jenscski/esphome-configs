@@ -379,7 +379,7 @@ lvgl:
         - label:
             align: TOP_LEFT
             text: 'Fredag 31. desember 09:50'
-            text_font: f_20
+            text_font: f_28
             
         - image:
             src: sunny_lg
