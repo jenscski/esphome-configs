@@ -837,8 +837,10 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_18
-                  text: "\uF068" # Minus
+                  text_font: f_18
+                  text: '-'
+                  #text_font: montserrat_18
+                  #text: "\uF068" # Minus
             on_click:
               - homeassistant.action:
                   action: media_player.volume_down
