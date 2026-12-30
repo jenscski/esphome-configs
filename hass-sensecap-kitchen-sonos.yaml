@@ -414,7 +414,6 @@ lvgl:
                     grid_columns: [fr(1), fr(1), fr(1), fr(1), fr(1)]
                     pad_column: 2px
                     grid_cell_x_align: center
-                    #grid_cell_y_align: center
                   widgets:
                     - container:
                         width: 86
