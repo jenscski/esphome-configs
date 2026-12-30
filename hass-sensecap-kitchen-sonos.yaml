@@ -1068,20 +1068,19 @@ lvgl:
               - button:
                   x: 15
                   y: 58
-                  width: 55
-                  height: 50
+                  width: 40
+                  height: 40
                   bg_color: c_button_1
                   bg_opa: COVER
-                  styles: music_player_button_style
-
+                  
                   pressed:
                     bg_color: c_button_1_pressed
-
+                  
                   widgets:
                     - label:
                         align: CENTER
-                        text: "-"
-                        text_font: f_28
+                        text_font: montserrat_18
+                        text: "\uF068" # Minus
 
                   on_click:
                     - homeassistant.action:
