@@ -246,8 +246,8 @@ sensor:
                   id: forecast_1_wday
                   text: !lambda |-
                     auto datetime = id(forecast0)["datetime"].as<const char*>();
-                    struct tm time{};
-                    strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
+                    struct tm timeinfo{};
+                    strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &timeinfo); // Convert string to time struct
                     return id(weekday_abbr)[timeinfo.wk_day];
               - lvgl.image.update: 
                   id: forecast_1_image
