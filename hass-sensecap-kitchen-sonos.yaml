@@ -404,8 +404,6 @@ lvgl:
                   text_font: f_28
                   
               - container:
-                  bg_color: 0x333333
-                  bg_opa: COVER
                   width: 438
                   height: 130
                   align: BOTTOM_MID
@@ -419,8 +417,6 @@ lvgl:
                     #grid_cell_y_align: center
                   widgets:
                     - container:
-                        bg_color: 0xff0000
-                        bg_opa: COVER
                         width: 86
                         layout:
                           type: grid
