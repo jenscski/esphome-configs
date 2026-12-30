@@ -420,7 +420,7 @@ text_sensor:
 lvgl:
   id: main_lvgl
 
-  bg_color: 0xdddddd #c_background
+  bg_color: c_background
   bg_opa: COVER
 
   theme: 
