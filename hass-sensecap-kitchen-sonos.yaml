@@ -242,7 +242,7 @@ sensor:
               - lvgl.label.update: 
                   id: forecast_1_min
                   text: !lambda |-
-                    float temp = id(forecast1)["temperature"].as<float>();
+                    float temp = id(forecast1)["templow"].as<float>();
                     return str_sprintf("%.1f°C", temp).c_str();
               - lvgl.label.update: 
                   id: forecast_1_max
