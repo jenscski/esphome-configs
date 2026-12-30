@@ -244,6 +244,11 @@ sensor:
 #                   ESP_LOGI("weather", "Temperature next hour: %s", asdf.c_str());
               - lambda: |-
                   id(forecast0) = {};
+                  id(forecast1) = {};
+                  id(forecast2) = {};
+                  id(forecast3) = {};
+                  id(forecast4) = {};
+                  id(forecast5) = {};
             on_error:
               - logger.log:
                   level: WARN
