@@ -424,7 +424,6 @@ lvgl:
                           - label:
                               text: LØR
                               text_font: f_18
-                              align: TOP_MID
                           - image:
                               src: sunny_sm
                     - label:
