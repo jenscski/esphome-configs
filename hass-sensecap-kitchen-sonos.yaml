@@ -404,8 +404,6 @@ lvgl:
                   text_font: f_28
                   
               - container:
-                  bg_color: 0xffcccc
-                  bg_opa: COVER
                   width: 448
                   height: 140
                   align: BOTTOM_MID
