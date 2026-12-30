@@ -428,7 +428,7 @@ lvgl:
                           grid_columns: [fr(1)]
                           pad_row: 2px
                           grid_cell_x_align: center
-                          grid_cell_y_align: center
+                          #grid_cell_y_align: center
                         widgets:
                           - label:
                               text: LØR
