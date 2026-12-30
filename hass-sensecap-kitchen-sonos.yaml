@@ -539,11 +539,11 @@ lvgl:
                               src: sunny_sm
                           - label:
                               id: forecast_1_max
-                              text: '-2°'
+                              text: '--.-°'
                               text_font: f_20
                           - label:
                               id: forecast_1_min
-                              text: '-10°'
+                              text: '--.-°'
                               text_font: f_20
                     - container:
                         layout:
@@ -560,10 +560,10 @@ lvgl:
                               id: forecast_2_image
                               src: sunny_sm
                           - label:
-                              text: '-2°'
+                              text: '--.-°'
                               text_font: f_20
                           - label:
-                              text: '-10°'
+                              text: '--.-°'
                               text_font: f_20
                     - container:
                         layout:
@@ -580,10 +580,10 @@ lvgl:
                               id: forecast_3_image
                               src: sunny_sm
                           - label:
-                              text: '-2°'
+                              text: '--.-°'
                               text_font: f_20
                           - label:
-                              text: '-10°'
+                              text: '--.-°'
                               text_font: f_20
                     - container:
                         layout:
@@ -600,10 +600,10 @@ lvgl:
                               id: forecast_4_image
                               src: sunny_sm
                           - label:
-                              text: '-2°'
+                              text: '--.-°'
                               text_font: f_20
                           - label:
-                              text: '-10°'
+                              text: '--.-°'
                               text_font: f_20
                     - container:
                         layout:
@@ -620,10 +620,10 @@ lvgl:
                               id: forecast_5_image
                               src: sunny_sm
                           - label:
-                              text: '-2°'
+                              text: '--.-°'
                               text_font: f_20
                           - label:
-                              text: '-10°'
+                              text: '--.-°'
                               text_font: f_20
 
     - id: main_page
