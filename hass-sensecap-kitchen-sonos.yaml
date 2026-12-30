@@ -1082,7 +1082,7 @@ lvgl:
                   max_value: 100
                   value: 0
                   radius: 10
-                  bg_color: c_info_background
+                  bg_color: c_background
                   bg_opa: COVER
                   indicator:
                     bg_color: c_text_secondary
@@ -1183,7 +1183,7 @@ lvgl:
                   max_value: 100
                   value: 0
                   radius: 10
-                  bg_color: c_info_background
+                  bg_color: c_background
                   bg_opa: COVER
                   indicator:
                     bg_color: c_text_secondary
