@@ -564,7 +564,7 @@ lvgl:
                     - container:
                         layout:
                           type: grid
-                          grid_rows: [fr(22), fr(55), fr(22), fr(22)]
+                          grid_rows: [fr(22), fr(55), fr(25), fr(25)]
                           grid_columns: [fr(1)]
                           pad_row: 2px
                           grid_cell_x_align: center
