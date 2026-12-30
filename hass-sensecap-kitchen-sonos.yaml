@@ -249,7 +249,7 @@ sensor:
                     struct tm time{};
                     strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
                     auto asldf = time.wk_day;
-                    return id(weekday_abbr)[asldf];
+                    return "ups"; //id(weekday_abbr)[asldf];
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
