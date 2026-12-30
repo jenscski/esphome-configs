@@ -410,10 +410,9 @@ lvgl:
                   scrollable: false
                   layout:
                     type: grid
-                    grid_columns: [fr(1), fr(1)]
-                    pad_column: 20px
-                    pad_row: 20px
-                    grid_rows: [fr(1), fr(1)]
+                    grid_columns: [fr(1), fr(1), fr(1), fr(1), fr(1)]
+                    pad_column: 2px
+                    grid_rows: [fr(1)]
                   widgets:
                     - label:
                         text: LØR
