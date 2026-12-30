@@ -885,8 +885,10 @@ lvgl:
             widgets:
               - label:
                   align: CENTER
-                  text_font: montserrat_18
-                  text: "\uF067" # Plus
+                  text_font: f_18
+                  text: '+'
+                  #text_font: montserrat_18
+                  #text: "\uF067" # Plus
             on_click:
               - homeassistant.action:
                   action: media_player.volume_up
