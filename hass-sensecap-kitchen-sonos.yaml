@@ -676,6 +676,7 @@ lvgl:
                               id: forecast_5_min
                               text: '--.-°'
                               text_font: f_20
+                              text_color: 0xB9DBFB
 
     - id: main_page
             
