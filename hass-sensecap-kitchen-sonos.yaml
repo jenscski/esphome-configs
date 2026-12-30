@@ -393,6 +393,7 @@ lvgl:
             border_width: 0
             shadow_width: 0
             pad_all: 15
+            radius: 10
             
             widgets:
               
