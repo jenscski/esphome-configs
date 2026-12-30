@@ -904,8 +904,8 @@ lvgl:
         - label:
             x: 20
             y: 15
-            text: "< FAVORITTER"
-            text_font: f_36
+            text: "\uf8a2 FAVORITTER"
+            text_font: montserrat_36
             on_click:
               then:
                 - lvgl.page.show: main_page
