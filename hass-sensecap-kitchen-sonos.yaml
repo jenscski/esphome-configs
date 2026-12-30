@@ -233,13 +233,10 @@ sensor:
                   //ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
 
                   auto datetime = id(forecast0)["datetime"].as<const char*>();
+                  struct tm time{};
+                  strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
 
-                  ESP_LOGI("weather", "date = %s", datetime);
-                  
-                  struct tm tm_finish{};
-                  strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &tm_finish); // Convert string to time struct
-
-                  ESP_LOGI("weather", "%s, year = %d", datetime, tm_finish.tm_year);
+                  ESP_LOGI("weather", "%s, year = %d", datetime, time.wk_day);
 
               - lvgl.image.update: 
                   id: forecast_0_image
