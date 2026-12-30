@@ -236,7 +236,7 @@ sensor:
                   struct tm tm_finish{};
                   strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &tm_finish); // Convert string to time struct
 
-                  ESP_LOGI("weather", "date = %d", tm_finish.tm_wday)
+                  ESP_LOGI("weather", "date = %d", tm_finish.tm_wday);
 
               - lvgl.image.update: 
                   id: forecast_0_image
