@@ -1006,8 +1006,8 @@ lvgl:
         - label:
             x: 20
             y: 15
-            text: "< SONOS SPEAKERS"
-            text_font: f_36
+            text: "\uf8a2 SONOS SPEAKERS"
+            text_font: montserrat_36
             
             on_click:
               then:
