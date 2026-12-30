@@ -429,21 +429,27 @@ lvgl:
                               text_font: f_20
                           - image:
                               src: sunny_sm
+                          - label:
+                              text: '-2'
+                              text_font: f_20
+                          - label:
+                              text: '-10'
+                              text_font: f_20
                     - label:
                         text: SØN
-                        text_font: f_18
+                        text_font: f_20
                         align: TOP_MID
                     - label:
                         text: MAN
-                        text_font: f_18
+                        text_font: f_20
                         align: TOP_MID
                     - label:
                         text: TIR
-                        text_font: f_18
+                        text_font: f_20
                         align: TOP_MID
                     - label:
                         text: ONS
-                        text_font: f_18
+                        text_font: f_20
                         align: TOP_MID
 
     - id: main_page
