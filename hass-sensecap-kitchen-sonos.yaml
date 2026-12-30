@@ -392,7 +392,7 @@ lvgl:
             bg_color: 0x19263a
             border_width: 0
             shadow_width: 0
-            pad_all: 0
+            pad_all: 15
             
             widgets:
               
