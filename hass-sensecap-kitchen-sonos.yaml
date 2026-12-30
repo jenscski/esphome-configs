@@ -435,22 +435,86 @@ lvgl:
                           - label:
                               text: '-10°'
                               text_font: f_20
-                    - label:
-                        text: SØN
-                        text_font: f_20
-                        align: TOP_MID
-                    - label:
-                        text: MAN
-                        text_font: f_20
-                        align: TOP_MID
-                    - label:
-                        text: TIR
-                        text_font: f_20
-                        align: TOP_MID
-                    - label:
-                        text: ONS
-                        text_font: f_20
-                        align: TOP_MID
+                    - container:
+                        width: 86
+                        layout:
+                          type: grid
+                          grid_rows: [fr(22), fr(55), fr(22), fr(22)]
+                          grid_columns: [fr(1)]
+                          pad_row: 2px
+                          grid_cell_x_align: center
+                        widgets:
+                          - label:
+                              text: LØR
+                              text_font: f_20
+                          - image:
+                              src: sunny_sm
+                          - label:
+                              text: '-2°'
+                              text_font: f_20
+                          - label:
+                              text: '-10°'
+                              text_font: f_20
+                    - container:
+                        width: 86
+                        layout:
+                          type: grid
+                          grid_rows: [fr(22), fr(55), fr(22), fr(22)]
+                          grid_columns: [fr(1)]
+                          pad_row: 2px
+                          grid_cell_x_align: center
+                        widgets:
+                          - label:
+                              text: LØR
+                              text_font: f_20
+                          - image:
+                              src: sunny_sm
+                          - label:
+                              text: '-2°'
+                              text_font: f_20
+                          - label:
+                              text: '-10°'
+                              text_font: f_20
+                    - container:
+                        width: 86
+                        layout:
+                          type: grid
+                          grid_rows: [fr(22), fr(55), fr(22), fr(22)]
+                          grid_columns: [fr(1)]
+                          pad_row: 2px
+                          grid_cell_x_align: center
+                        widgets:
+                          - label:
+                              text: LØR
+                              text_font: f_20
+                          - image:
+                              src: sunny_sm
+                          - label:
+                              text: '-2°'
+                              text_font: f_20
+                          - label:
+                              text: '-10°'
+                              text_font: f_20
+                    - container:
+                        width: 86
+                        layout:
+                          type: grid
+                          grid_rows: [fr(22), fr(55), fr(22), fr(22)]
+                          grid_columns: [fr(1)]
+                          pad_row: 2px
+                          grid_cell_x_align: center
+                        widgets:
+                          - label:
+                              text: LØR
+                              text_font: f_20
+                          - image:
+                              src: sunny_sm
+                          - label:
+                              text: '-2°'
+                              text_font: f_20
+                          - label:
+                              text: '-10°'
+                              text_font: f_20
 
     - id: main_page
             
