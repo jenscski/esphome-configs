@@ -246,6 +246,9 @@ sensor:
                   id: forecast_1_wday
                   text: !lambda |-
                     auto datetime = id(forecast1)["datetime"].as<const char*>();
+
+                    ESP_LOGI("weather", "datetime=%s", datetime);
+                    
                     struct tm time{};
                     strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
                     return id(weekday_abbr)[time.tm_wday];
