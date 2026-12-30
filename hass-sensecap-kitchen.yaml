@@ -62,12 +62,6 @@ script:
           text: !lambda |-
             return id(hass_time).now().strftime("%d.%m.%Y").c_str();
 
-uart:
-  tx_pin: GPIO19
-  rx_pin: GPIO20
-  baud_rate: 115200
-  debug:
-
 binary_sensor:
   - platform: gpio
     id: user_button
