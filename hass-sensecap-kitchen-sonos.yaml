@@ -407,6 +407,7 @@ lvgl:
                   width: 438
                   height: 160
                   align: BOTTOM_MID
+                  scrollable: false
 
     - id: main_page
             
