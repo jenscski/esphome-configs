@@ -242,6 +242,13 @@ sensor:
                   id: forecast_0_image
                   src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];
                   
+              - lvgl.label.update: 
+                  id: forecast_1_wday
+                  text: !lambda |-
+                    char weekday[4];
+                    strftime(weekday, sizeof(weekday), "%a", &timeinfo);
+                    return weekday;
+                    
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
@@ -570,7 +577,8 @@ lvgl:
                           grid_cell_x_align: center
                         widgets:
                           - label:
-                              text: LØR
+                              id: forecast_1_wday
+                              text: '---'
                               text_font: f_20
                           - image:
                               id: forecast_1_image
