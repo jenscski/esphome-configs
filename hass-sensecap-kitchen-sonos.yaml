@@ -364,6 +364,7 @@ lvgl:
   pages:
 
     - id: weather_page
+      pad_all: 20
       
       widgets:
         
