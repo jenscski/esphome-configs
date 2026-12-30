@@ -510,6 +510,7 @@ lvgl:
 
     # - id: weather_page
     #   pad_all: 10
+    #   <<: !include packages/sensecap/swipe_navigation.yaml
       
     #   widgets:
     #     - obj:
