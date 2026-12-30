@@ -407,7 +407,7 @@ lvgl:
                   bg_color: 0x333333
                   bg_opa: COVER
                   width: 438
-                  height: 160
+                  height: 130
                   align: BOTTOM_MID
                   scrollable: false
                   layout:
