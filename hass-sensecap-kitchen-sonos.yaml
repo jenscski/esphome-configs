@@ -421,15 +421,19 @@ lvgl:
                     - label:
                         text: LØR
                         text_font: f_18
+                        align: TOP_MID
                     - label:
                         text: LØR
                         text_font: f_18
+                        align: TOP_MID
                     - label:
                         text: LØR
                         text_font: f_18
+                        align: TOP_MID
                     - label:
                         text: LØR
                         text_font: f_18
+                        align: TOP_MID
 
     - id: main_page
             
