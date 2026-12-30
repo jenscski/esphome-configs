@@ -195,7 +195,7 @@ sensor:
             capture_response: true
             on_success:
               - lambda: |-
-                  id(forecast) = response["response"]["weather.hjem"]["forecast"][1];
+                  id(forecast) = response["response"]["weather.hjem"]["forecast"][0];
 
                   auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
                   auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
