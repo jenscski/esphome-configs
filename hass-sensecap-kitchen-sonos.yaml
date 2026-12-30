@@ -418,7 +418,6 @@ lvgl:
                     grid_cell_x_align: center
                   widgets:
                     - container:
-                        width: 100%
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
@@ -438,7 +437,6 @@ lvgl:
                               text: '-10°'
                               text_font: f_20
                     - container:
-                        #width: 86
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
@@ -458,7 +456,6 @@ lvgl:
                               text: '-10°'
                               text_font: f_20
                     - container:
-                        width: 86
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
@@ -478,7 +475,6 @@ lvgl:
                               text: '-10°'
                               text_font: f_20
                     - container:
-                        width: 86
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
@@ -498,7 +494,6 @@ lvgl:
                               text: '-10°'
                               text_font: f_20
                     - container:
-                        width: 86
                         layout:
                           type: grid
                           grid_rows: [fr(22), fr(55), fr(22), fr(22)]
