@@ -910,14 +910,6 @@ lvgl:
               then:
                 - lvgl.page.show: main_page
 
-        - label:
-            x: 20
-            y: 52
-            hidden: true
-            text: "Speaker grouping & volume"
-            text_font: f_14
-            text_color: c_text_secondary
-
         - container:
             x: 20
             y: 85
