@@ -25,8 +25,6 @@ esphome:
   build_path: "/config/esphome/.esphome/build/${name}"
 
 api:
-  batch_delay: 0ms  # Disable batching delay for immediate state updates  
-
   on_client_connected:
     - lvgl.widget.show: lbl_hastatus
 
