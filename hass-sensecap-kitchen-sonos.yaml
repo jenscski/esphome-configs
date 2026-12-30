@@ -245,9 +245,10 @@ sensor:
               - lvgl.label.update: 
                   id: forecast_1_wday
                   text: !lambda |-
-                    char weekday[4];
-                    strftime(weekday, sizeof(weekday), "%a", &timeinfo);
-                    return weekday;
+                    auto datetime = id(forecast0)["datetime"].as<const char*>();
+                    struct tm time{};
+                    strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time); // Convert string to time struct
+                    return id(weekday_abbr)[timeinfo.wk_day];
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
