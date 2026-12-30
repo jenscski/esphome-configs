@@ -196,6 +196,11 @@ sensor:
             on_success:
               - lambda: |-
                   id(forecast0) = response["response"]["weather.hjem"]["forecast"][0];
+                  id(forecast1) = response["response"]["weather.hjem"]["forecast"][1];
+                  id(forecast2) = response["response"]["weather.hjem"]["forecast"][2];
+                  id(forecast3) = response["response"]["weather.hjem"]["forecast"][3];
+                  id(forecast4) = response["response"]["weather.hjem"]["forecast"][4];
+                  id(forecast5) = response["response"]["weather.hjem"]["forecast"][5];
 
                   auto condition_0 = response["response"]["weather.hjem"]["forecast"][0]["condition"].as<std::string>();
                   auto max_temp_0 =  response["response"]["weather.hjem"]["forecast"][0]["temperature"].as<float>();
