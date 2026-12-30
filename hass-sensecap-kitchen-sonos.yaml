@@ -426,8 +426,7 @@ lvgl:
                               text_font: f_18
                               align: TOP_MID
                           - image:
-                              src: sunny_lg
-                              align: TOP_RIGHT
+                              src: sunny_sm
                     - label:
                         text: LØR
                         text_font: f_18
