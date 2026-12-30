@@ -248,7 +248,6 @@ sensor:
                     char weekday[4];
                     strftime(weekday, sizeof(weekday), "%a", &timeinfo);
                     return weekday;
-                    
               - lvgl.image.update: 
                   id: forecast_1_image
                   src: !lambda return id(weather_icon_sm)[id(forecast1)["condition"].as<std::string>()];
