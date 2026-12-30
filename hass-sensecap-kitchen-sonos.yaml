@@ -683,7 +683,7 @@ lvgl:
     #                           text_color: 0xB9DBFB
 
     - id: main_page
-            
+      <<: !include packages/sensecap/swipe_navigation.yaml
       widgets:
         
         - image:
