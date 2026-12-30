@@ -101,6 +101,9 @@ binary_sensor:
       mode:
         input: true
         pullup: true
+    on_click:
+      then:
+        - lvgl.page.show: main_page
         
   - platform: lvgl
     widget: button_nrk_p3
