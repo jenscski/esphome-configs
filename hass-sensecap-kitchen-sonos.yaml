@@ -418,7 +418,7 @@ lvgl:
                     grid_cell_x_align: center
                     #grid_cell_y_align: center
                   widgets:
-                    - container:
+                    - obj:
                         bg_color: 0xff0000
                         bg_opa: COVER
                         widgets:
