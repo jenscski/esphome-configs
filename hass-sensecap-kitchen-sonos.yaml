@@ -231,10 +231,6 @@ sensor:
                   auto max_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["temperature"].as<float>();
                   auto min_temp_5 =  response["response"]["weather.hjem"]["forecast"][5]["templow"].as<float>();
                   ESP_LOGI("weather", "min=%0.1f, max=%0.1f, condition=%s", min_temp_5, max_temp_5, condition_5.c_str());
-              - logger.log:
-                  format: 'Condition 0: %s'
-                  args:
-                    - id(forecast0)["condition"].as<std::string>().c_str()
               - lvgl.image.update: 
                   id: forecast_0_image
                   src: !lambda return id(weather_icon_lg)[id(forecast0)["condition"].as<std::string>()];                  
