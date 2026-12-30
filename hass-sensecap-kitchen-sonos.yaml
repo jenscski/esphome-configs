@@ -376,6 +376,10 @@ lvgl:
             x: 20
             y: 20
 
+        - obj:
+            align: BOTTOM_MID
+            width: 100%
+
     - id: main_page
             
       widgets:
