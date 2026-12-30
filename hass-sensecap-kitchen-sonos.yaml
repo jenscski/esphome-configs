@@ -1006,7 +1006,7 @@ lvgl:
         - label:
             x: 20
             y: 15
-            text: "\uf8a2 SONOS SPEAKERS"
+            text: "\uf8a2 SONOS-KONTROLL"
             text_font: montserrat_36
             
             on_click:
