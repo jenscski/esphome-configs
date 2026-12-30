@@ -251,6 +251,9 @@ sensor:
                     
                     struct tm time{};
                     strptime(datetime, "%Y-%m-%dT%H:%M:%S%z", &time);
+
+                    ESP_LOGI("weather", "year=%d, wday=%d", time.tm_year, time.tm_wday)
+                    
                     return id(weekday_abbr)[time.tm_wday];
               - lvgl.image.update: 
                   id: forecast_1_image
