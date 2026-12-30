@@ -246,6 +246,7 @@ sensor:
                   level: WARN
                   format: "Failed to fetch forecast: %s"
                   args: ["error.c_str()"]
+                  
 # ============================================
 # GLOBAL STATE
 # ============================================
