@@ -385,7 +385,8 @@ lvgl:
             bg_color: 0x19263a
             widgets:
               - label:
-                  text: 'Hello'
+                  text: 'Femdagersvarsel'
+                  text_font: f_28
 
     - id: main_page
             
