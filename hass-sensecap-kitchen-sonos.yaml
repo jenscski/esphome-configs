@@ -102,7 +102,7 @@ binary_sensor:
       mode:
         input: true
         pullup: true
-    on_click:
+    on_state:
       then:
         - lvgl.page.show: main_page
         
