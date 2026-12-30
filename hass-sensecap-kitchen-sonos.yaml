@@ -404,7 +404,7 @@ lvgl:
                   text_font: f_28
                   
               - container:
-                  width: 438
+                  width: 458
                   height: 140
                   align: BOTTOM_MID
                   scrollable: false
