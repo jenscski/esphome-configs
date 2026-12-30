@@ -419,7 +419,7 @@ lvgl:
                     #grid_cell_y_align: center
                   widgets:
                     - container:
-                        layout: vertical
+                        layout: horizontal 
                         widgets:
                           - label:
                               text: LØR
